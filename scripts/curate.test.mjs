@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  assignJobs, dedicatedJobs, growth30, linkedRepos, metadataGate, renderIndex, score, topPerJob,
+  assignJobs, dedicatedJobs, growth30, linkedRepos, localMcp, metadataGate, renderIndex, score, topPerJob,
   validFrontmatter,
 } from './curate.mjs';
 
@@ -75,6 +75,14 @@ test('score applies the star, list mention and risk weights', () => {
   assert.equal(baseline, 3);
   assert.equal(baseline - score({ ...repo, hooks: true, mcp: true }), 1.5);
   assert.equal(score({ ...repo, mentions: 2 }) - baseline, 3);
+});
+
+test('localMcp counts only servers that run a local command', () => {
+  assert.equal(localMcp('{"mcpServers":{"supabase":{"type":"http","url":"https://mcp.supabase.com/mcp?features=docs"}}}'), false);
+  assert.equal(localMcp('{"mcpServers":{"x":{"command":"npx","args":["-y","x"]}}}'), true);
+  assert.equal(localMcp('{"mcpServers":{"a":{"url":"https://a"},"b":{"command":"node"}}}'), true);
+  assert.equal(localMcp('{}'), false);
+  assert.equal(localMcp('not json'), true);
 });
 
 test('topPerJob caps each job independently and keeps shared repos', () => {

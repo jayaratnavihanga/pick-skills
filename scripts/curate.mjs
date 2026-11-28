@@ -58,6 +58,16 @@ export function growth30(repo, stars, history, now) {
   return Math.max(0, stars - (previousStars ?? stars));
 }
 
+// A hosted MCP server (url only) runs nothing on the user's machine; only a local command counts as risk.
+export function localMcp(text) {
+  try {
+    const servers = Object.values(JSON.parse(text)?.mcpServers ?? {});
+    return servers.some((server) => typeof server?.command === 'string');
+  } catch {
+    return true;
+  }
+}
+
 export function score(r) {
   const risk = (r.hooks ? 1 : 0) + (r.mcp ? 0.5 : 0);
   return Math.log10(r.stars) + 2 * Math.log10(1 + r.growth) + 1.5 * r.mentions

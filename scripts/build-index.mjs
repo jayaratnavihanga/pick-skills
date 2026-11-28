@@ -5,7 +5,7 @@ import { pathToFileURL } from 'node:url';
 import { promisify } from 'node:util';
 import { contentFlags } from '../skills/pick-skills/scripts/inspect-repos.mjs';
 import {
-  assignJobs, dedicatedJobs, growth30, linkedRepos, metadataGate, renderIndex, score, topPerJob,
+  assignJobs, dedicatedJobs, growth30, linkedRepos, localMcp, metadataGate, renderIndex, score, topPerJob,
   validFrontmatter,
 } from './curate.mjs';
 
@@ -188,7 +188,16 @@ async function inspectCandidate(row, commitsSince) {
   const commits = await gh([`${endpoint}/commits?since=${commitsSince}&per_page=100`], true);
   if (!commits) return null;
 
-  const { hooks, mcp } = contentFlags(tree);
+  const { hooks, mcp: hasMcpFile } = contentFlags(tree);
+  let mcp = hasMcpFile;
+  if (hasMcpFile) {
+    const mcpFiles = tree.tree.filter((entry) => entry.type === 'blob' && /(^|\/)\.mcp\.json$/.test(entry.path));
+    const files = await Promise.all(mcpFiles.map((entry) => {
+      const mcpPath = entry.path.split('/').map(encodeURIComponent).join('/');
+      return gh([`${endpoint}/contents/${mcpPath}`], true);
+    }));
+    mcp = files.some((mcpFile) => !mcpFile?.content || localMcp(Buffer.from(mcpFile.content, 'base64').toString('utf8')));
+  }
   const enriched = { ...row, hooks, mcp, commits90: Math.min(100, commits.length) };
   return { ...enriched, score: score(enriched) };
 }
