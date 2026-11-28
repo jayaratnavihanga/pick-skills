@@ -41,7 +41,7 @@ for (const r of rows) {
 }
 
 const date = new Date().toISOString().slice(0, 10);
-let md = `# Skill index\n\nGenerated ${date} by \`scripts/build-index.js\`. Repo list based on the brochbuilds.com/skills database; descriptions are each repo's own GitHub description.\nOrder inside a category: most-starred first at the time the list was taken. **Unvetted third-party code: read a repo before you install it.**\n\nInstall any skill repo with \`npx skills add <owner>/<repo>\` unless its README says otherwise. Rows marked _stale_ have had no push in over a year.\n`;
+let md = `# Skill index\n\nGenerated ${date} by \`scripts/build-index.js\`. Repo list based on the brochbuilds.com/skills database and VoltAgent/awesome-agent-skills; descriptions are each repo's own GitHub description.\nOrder inside a category: Broch Builds repos first (most-starred first when taken), then VoltAgent additions in list order. **Unvetted third-party code: read a repo before you install it.**\n\nInstall any skill repo with \`npx skills add <owner>/<repo>\` unless its README says otherwise. Rows marked _stale_ have had no push in over a year.\n`;
 const cats = [...byCat.keys()].sort((a, b) => (READING.has(a) - READING.has(b)) || a.localeCompare(b));
 for (const cat of cats) {
   md += `\n## ${cat}${READING.has(cat) ? ' (reading lists, not installs)' : ''}\n\n`;

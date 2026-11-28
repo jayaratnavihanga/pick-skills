@@ -11,7 +11,7 @@ Stop spending the first hour of every project choosing agent skills.
 3. Fills **exactly one skill per job** from:
    - the skills you already have installed,
    - a **curated catalog** of about 24 proven skill packs, with the jobs each one fills, pick/skip rules and install commands copied from each repo's README,
-   - an **index of 330+ skill repos** in 15 categories, with each repo's own GitHub description.
+   - an **index of 650+ skill repos** in 15 categories, with each repo's own GitHub description.
 4. Searches GitHub's `agent-skills` topic only when a stack item has no match yet.
 5. **Checks every pick you don't have yet**: stars, last push, license, renamed or archived repos, and whether it ships hooks, scripts or an MCP server. It can also scan them locally first.
 6. Shows at most 5 core picks and 5 optional ones and waits for your yes.
@@ -123,7 +123,7 @@ claude plugin eval . --scaffold --allow-tools Write Edit
 
   It needs the GitHub CLI, signed in (`gh auth login`).
 
-The repo list in `data/repos.json` is based on the [Broch Builds skills database](https://brochbuilds.com/skills).
+The repo list in `data/repos.json` is based on the [Broch Builds skills database](https://brochbuilds.com/skills) and [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills).
 
 ## License
 

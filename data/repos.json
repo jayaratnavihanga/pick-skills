@@ -1326,5 +1326,1321 @@
  {
   "repo": "JimLiu/open-artifact",
   "category": "Design & UI"
+ },
+ {
+  "repo": "serpapi/serpapi-search-tools-python",
+  "category": "Browser & automation"
+ },
+ {
+  "repo": "serpapi/serpapi-cli",
+  "category": "Browser & automation"
+ },
+ {
+  "repo": "crawlbase/crawlbase-mcp",
+  "category": "Browser & automation"
+ },
+ {
+  "repo": "crawlbase/langchain-crawlbase",
+  "category": "Browser & automation"
+ },
+ {
+  "repo": "crawlbase/n8n-nodes-crawlbase",
+  "category": "Browser & automation"
+ },
+ {
+  "repo": "LambdaTest/agent-skills",
+  "category": "Browser & automation"
+ },
+ {
+  "repo": "modem-dev/skills",
+  "category": "Frameworks & platforms"
+ },
+ {
+  "repo": "officialzeroxyz/zero-plugins",
+  "category": "Frameworks & platforms"
+ },
+ {
+  "repo": "angular/skills",
+  "category": "Frameworks & platforms"
+ },
+ {
+  "repo": "trycourier/courier-skills",
+  "category": "Frameworks & platforms"
+ },
+ {
+  "repo": "firecrawl/cli",
+  "category": "Browser & automation"
+ },
+ {
+  "repo": "veniceai/skills",
+  "category": "Frameworks & platforms"
+ },
+ {
+  "repo": "realkimbarrett/advertising-skills",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "resend/resend-skills",
+  "category": "Frameworks & platforms"
+ },
+ {
+  "repo": "redis/agent-skills",
+  "category": "Frameworks & platforms"
+ },
+ {
+  "repo": "cypress-io/ai-toolkit",
+  "category": "Frameworks & platforms"
+ },
+ {
+  "repo": "qdrant/skills",
+  "category": "Frameworks & platforms"
+ },
+ {
+  "repo": "zilliztech/milvus-skill",
+  "category": "Frameworks & platforms"
+ },
+ {
+  "repo": "BrianRWagner/ai-marketing-claude-code-skills",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "wshuyi/x-article-publisher-skill",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "CosmoBlk/email-marketing-bible",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "smixs/creative-director-skill",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "Xquik-dev/x-twitter-scraper",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "Xquik-dev/tweetclaw",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "SHADOWPR0/beautiful_prose",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "MohamedAbdallah-14/unslop",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "degausai/wonda",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "gitroomhq/postiz-agent",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "taisly/agent",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "indranilbanerjee/digital-marketing-pro",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "infrasity-labs/dev-gtm-claude-skills",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "gooseworks-ai/goose-skills",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "Vladimir-Human/humanizer-ru",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "Bomx/distribb-skill",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "citlyze/citlyze-skills",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "AIDevGTM/gtm-cofounder",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "mailtrap/mailtrap-skills",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "YannisKiefer/dark-psychology-skills",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "SupercmoHQ/superCMO-skills",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "sandbaseai/sandbase-skills",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "ilyautov/humanizer-ru",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "vanshyadav1408/Omentir",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "socai-io/jev-social",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "explorium-ai/vibeprospecting-plugin",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "nagameTW/formosa-humanizer",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "Upload-Post/upload-post-skill",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "AbubakrChan/product-launch-motion",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "yuwen-cool/yuwen-publish-precheck",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "publora/skills",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "posteyai/skills",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "Hyacehila/humanizer-zh-next",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "open-salesblink/skill",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "dreammis/social-auto-upload",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "checkout-page/ecommerce-skills",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "shalintripathi/saas-marketing-agents",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "emotixco/claude-skills-founder",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "karero/croftweaver",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "apify/awesome-skills",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "coupler-io/skills",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "arcmira/mcp",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "Aboudjem/humanizer-skill",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "zhuyansen/new-term-radar",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "Illyism/seo-skills",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "adkit/ads-skills",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "everyinfra/seo-skills",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "akii-technologies-ltd/akii-seo-ai-search-optimizer",
+  "category": "Marketing, SEO & growth"
+ },
+ {
+  "repo": "PSPDFKit-labs/nutrient-agent-skill",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "op7418/NanoBanana-PPT-Skills",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "sujunmin/agy-ppt",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "gokapso/agent-skills",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "PleasePrompto/notebooklm-skill",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "obra/superpowers-lab",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "op7418/Youtube-clipper-skill",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "ognjengt/founder-skills",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "EveryInc/charlie-cfo-skill",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "openaccountants/openaccountants",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "wrsmith108/linear-claude-skill",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "hanfang/claude-memory-skill",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "xberg-io/xberg",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "bevibing/tutor-skills",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "SeanZoR/claude-speed-reader",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "Charlie85270/Dorothy",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "Digidai/product-manager-skills",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "career-ops-hq/career-ops",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "Linked-API/linkedin-skills",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "pattern-ai-labs/agentcall",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "Sendmux/skills",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "tjboudreaux/cc-thinking-skills",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "JimmySadek/video-fetcher-to-markdown",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "zapier/zapier-mcp",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "Neeeophytee/finding-unknowns-skills",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "kgraph57/mckinsey-style-visualization-skill",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "vaibhavarora14/job-application-agent",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "wgwtest/novel-writing",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "cyperx84/claude-skills-mental-models",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "manavmishra/ZeroSlop",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "Atomic-Mail/atomic-mail-agentic",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "forjd/better-writing",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "OneWave-AI/claude-skills",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "GiaSip/giasip-skills",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "tronghieu/agent-skills",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "dmoshehun-prog/learn-from-materials",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "chrisryugj/kordoc",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "bablobanov/hermes-agent-telegram-checklist",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "siril9/presentation-skill",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "teableio/agent-skills",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "cbrock84/headcount",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "luchasarie/bro-skill",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "radres/call-me",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "ysskrishna/ai-agent-skills",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "AugustusW/audio-tldr-skill",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "voygr-tech/placecall",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "arifszn/slide-wright",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "MSG91/m91-skill",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "kklimuk/docx-cli",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "777genius/agent-notifications",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "kochetkov-ma/claude-brewcode",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "MetcalfSolutions/Satori",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "pachca/openapi",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "QingYunA/answer-me-with-html",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "Koloyaaa/foreign-academic-translator-skill",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "duyunzhoudyz/dyz-gongwen-skills",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "tw93/Mole",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "busabase/busabase",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "Frihet-io/frihet-mcp",
+  "category": "Writing & content"
+ },
+ {
+  "repo": "VoDaiLocz/kilo-kit-mcp",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "hedralab/eskill",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "robzolkos/skill-rails-upgrade",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "zxkane/aws-skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "rootlyhq/rootly-mcp-server",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "conorluddy/ios-simulator-skill",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "ramzesenok/iOS-Accessibility-Audit-Skill",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "truongduy2611/app-store-preflight-skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "coderabbitai/skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "salemalem/npmscan-mcp-plugin",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "sanjay3290/ai-skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "jthack/ffuf_claude_skill",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "woniu9524/open-web-bridge",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "ibelick/ui-skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "muthuishere/hand-drawn-diagrams",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "ehmo/platform-design-skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "Kayforkind/reimagine-it",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "scarletkc/vexor",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "fvadicamo/dev-agent-skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "omkamal/pypict-claude-skill",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "alinaqi/maggy",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "ZhangHanDong/makepad-skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "massimodeluisa/recursive-decomposition-skill",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "efremidze/swift-patterns-skill",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "wendylabsinc/claude-skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "rorkai/app-store-connect-cli-skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "rameerez/claude-code-startup-skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "zscole/model-hierarchy-skill",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "CloudAI-X/threejs-skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "testdino-hq/playwright-skill",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "uucz/moyu",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "wrsmith108/varlock-claude-skill",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "NoizAI/skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "Kevin7Qi/codex-collab",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "ethos-link/rails-conventions",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "mcollina/skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "hqhq1025/skill-optimizer",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "metalbear-co/skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "dembrandt/dembrandt-skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "GanyuanRan/Aegis",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "baskduf/FableCodex",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "csthink/dashmotion",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "plasma-ai/fractal",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "reliefeai/browser-relay",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "squirrelscan/skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "Simon-He95/markstream-vue",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "eduardo-sl/go-agent-skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "drogers0/gh-image",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "agiwhitelist/auteur",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "JasonColapietro/suede-creator-skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "superdesigndev/superdesign-skill",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "krisyangdev/motionboard",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "Maksim-Burtsev/simple-man",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "aeonfun/aeon",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "KhazP/vibe-coding-prompt-template",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "lindblomstefan/skills-library",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "rainmanjam/poka-yoke",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "scarletkc/agents",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "dannwaneri/spec-writer",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "Continuum-AI-Corp/OrcaReplay",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "d1vai/d1v-cli",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "kensaurus/skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "saleh-alhaddad/itqan-engineering",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "hermes-labs-ai/lintlang",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "fishzjp/qa-skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "UiPath/coder_eval",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "lukstei/slop-grader",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "unbrowse-ai/unbrowse",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "fujibee/agmsg",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "exadel-inc/agentic-readiness-assessment",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "hasuwini77/3d-logo-skill",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "ollygarden/opentelemetry-agent-skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "szarkans/multi",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "gongdear/cline-pilot",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "hermes-labs-ai/little-canary",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "allxsmith/bestax",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "marvkr/better-design",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "kulchankas/paranoid",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "gal-a/qikly",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "supercorp-ai/supercov",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "prisma/skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "edonadei/caliper",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "tushaarmehtaa/tushar-skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "oil-oil/oil-ui",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "skymanbp/cc-tree",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "moxno/privacyscrubber-mcp",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "sno-ai/sno-station-skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "rlaope/oh-my-hermes",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "fullselfbrowsing/FSB",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "first-fluke/oh-my-agent",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "Aurite-ai/agent-verifier",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "finom/vovk",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "Cap-go/capgo-skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "beastlabai/multi-llm-plugin",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "EricJujianZou/rederive",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "laolaoshiren/claude-code-skills-zh",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "GAURAV-1313/codecall",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "9929y/mesh-gradient-generation",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "mobbin/skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "celo-org/celopedia-skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "ScrapingBee/scrapingbee-cli",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "0design/unslop-skill",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "swiftlysingh/excalidraw-cli",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "kyy-logs/code-review-gate-skill",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "laulauraluo/ai-code-review-triage",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "thedesignproject/agent-skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "nodemaven/skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "KyungHwanKim-devs/kubegap",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "soba-labs/langchain-agent-skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "izzzzzi/agent-assh",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "speakeasy-api/sdk-generation-skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "buddy/buddy-plugin",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "orwa-mahmoud/nightshift",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "momentic-ai/skills",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "awss1i/assay",
+  "category": "Engineering workflow"
+ },
+ {
+  "repo": "k-kolomeitsev/data-structure-protocol",
+  "category": "Memory & context"
+ },
+ {
+  "repo": "awrshift/agent-memory-kit",
+  "category": "Memory & context"
+ },
+ {
+  "repo": "sametbrr/llm-wiki-manager",
+  "category": "Memory & context"
+ },
+ {
+  "repo": "dankofly/perfectify",
+  "category": "Memory & context"
+ },
+ {
+  "repo": "Panniantong/Agent-Reach",
+  "category": "Memory & context"
+ },
+ {
+  "repo": "zilliztech/mfs",
+  "category": "Memory & context"
+ },
+ {
+  "repo": "ohad6k/emulo",
+  "category": "Memory & context"
+ },
+ {
+  "repo": "Tubo2333/obsidian-knowledge-brain",
+  "category": "Memory & context"
+ },
+ {
+  "repo": "stjbrown/agent-knowledge",
+  "category": "Memory & context"
+ },
+ {
+  "repo": "khendzel/skills-janitor",
+  "category": "Memory & context"
+ },
+ {
+  "repo": "oliver-zehentleitner/keep-the-why",
+  "category": "Memory & context"
+ },
+ {
+  "repo": "chrono-meta/forge-harness",
+  "category": "Memory & context"
+ },
+ {
+  "repo": "thousandflowers/skillreaper",
+  "category": "Memory & context"
+ },
+ {
+  "repo": "orziz/odai",
+  "category": "Memory & context"
+ },
+ {
+  "repo": "thedotmack/claude-mem",
+  "category": "Memory & context"
+ },
+ {
+  "repo": "vshulcz/deja-vu",
+  "category": "Memory & context"
+ },
+ {
+  "repo": "ruslanlap/cavemenko",
+  "category": "Memory & context"
+ },
+ {
+  "repo": "RAKKUNN/vicem",
+  "category": "Memory & context"
+ },
+ {
+  "repo": "amirkiarafiei/subagent-cli-skills",
+  "category": "Memory & context"
+ },
+ {
+  "repo": "archcore-ai/archcore",
+  "category": "Memory & context"
+ },
+ {
+  "repo": "Qiuner/birdview",
+  "category": "Memory & context"
+ },
+ {
+  "repo": "JayPokale/Chisle",
+  "category": "Memory & context"
+ },
+ {
+  "repo": "tinqiao-oss/engramory",
+  "category": "Memory & context"
+ },
+ {
+  "repo": "wrg32786/aigent-os",
+  "category": "Memory & context"
+ },
+ {
+  "repo": "ZeKaiNie/universal-examprep-skill",
+  "category": "Research & science"
+ },
+ {
+  "repo": "shouldnotappearcalm/a-share-skill",
+  "category": "Research & science"
+ },
+ {
+  "repo": "transloadit/skills",
+  "category": "Research & science"
+ },
+ {
+  "repo": "honeydew-ai/honeydew-ai-coding-agents-plugins",
+  "category": "Research & science"
+ },
+ {
+  "repo": "raintree-technology/hig-doctor",
+  "category": "Research & science"
+ },
+ {
+  "repo": "NotMyself/claude-win11-speckit-update-skill",
+  "category": "Research & science"
+ },
+ {
+  "repo": "SHADOWPR0/security-bluebook-builder",
+  "category": "Research & science"
+ },
+ {
+  "repo": "huifer/WellAlly-health",
+  "category": "Research & science"
+ },
+ {
+  "repo": "frmoretto/clarity-gate",
+  "category": "Research & science"
+ },
+ {
+  "repo": "komal-SkyNET/claude-skill-homeassistant",
+  "category": "Research & science"
+ },
+ {
+  "repo": "more-io/claude-apple-bridges",
+  "category": "Research & science"
+ },
+ {
+  "repo": "hanhuark/mechanical-engineering-research-skill",
+  "category": "Research & science"
+ },
+ {
+  "repo": "prompt-security/clawsec",
+  "category": "Research & science"
+ },
+ {
+  "repo": "BehiSecc/VibeSec-Skill",
+  "category": "Research & science"
+ },
+ {
+  "repo": "lawve-ai/awesome-legal-skills",
+  "category": "Research & science"
+ },
+ {
+  "repo": "vmware-skills/VMware-AIops",
+  "category": "Research & science"
+ },
+ {
+  "repo": "video-db/skills",
+  "category": "Research & science"
+ },
+ {
+  "repo": "HeshamFS/materials-simulation-skills",
+  "category": "Research & science"
+ },
+ {
+  "repo": "Ericyoung-183/alpha-insights",
+  "category": "Research & science"
+ },
+ {
+  "repo": "takechanman1228/claude-ecom",
+  "category": "Research & science"
+ },
+ {
+  "repo": "talkstream/ru-text",
+  "category": "Research & science"
+ },
+ {
+  "repo": "helius-labs/core-ai",
+  "category": "Research & science"
+ },
+ {
+  "repo": "meodai/skill.color-expert",
+  "category": "Research & science"
+ },
+ {
+  "repo": "aklofas/kicad-happy",
+  "category": "Research & science"
+ },
+ {
+  "repo": "bitwize-music-studio/claude-ai-music-skills",
+  "category": "Research & science"
+ },
+ {
+  "repo": "Alisa0808/vibe-creating-skill",
+  "category": "Research & science"
+ },
+ {
+  "repo": "HUANGCHIHHUNGLeo/claude-real-video",
+  "category": "Research & science"
+ },
+ {
+  "repo": "Optim-Agent/optim-agent",
+  "category": "Research & science"
+ },
+ {
+  "repo": "Orkas-AI/Orkas-VideoStudio",
+  "category": "Research & science"
+ },
+ {
+  "repo": "perso-ai/perso-dubbing-plugin",
+  "category": "Research & science"
+ },
+ {
+  "repo": "GarethManning/education-agent-skills",
+  "category": "Research & science"
+ },
+ {
+  "repo": "ZeroPointRepo/youtube-skills",
+  "category": "Research & science"
+ },
+ {
+  "repo": "morluto/rea",
+  "category": "Research & science"
+ },
+ {
+  "repo": "apitube/news-api-skills",
+  "category": "Research & science"
+ },
+ {
+  "repo": "zincio/skills",
+  "category": "Research & science"
+ },
+ {
+  "repo": "swaylq/humanize-chinese",
+  "category": "Research & science"
+ },
+ {
+  "repo": "renezander030/capcut-cli",
+  "category": "Research & science"
+ },
+ {
+  "repo": "MartinDelophy/ai-video-editor",
+  "category": "Research & science"
+ },
+ {
+  "repo": "Tencent/AI-Infra-Guard",
+  "category": "Research & science"
+ },
+ {
+  "repo": "ilyautov/small-business-ru",
+  "category": "Research & science"
+ },
+ {
+  "repo": "eatmoreduck/boss-zhipin-scraper",
+  "category": "Research & science"
+ },
+ {
+  "repo": "AceDataCloud/Skills",
+  "category": "Research & science"
+ },
+ {
+  "repo": "yang0/handraw-style",
+  "category": "Research & science"
+ },
+ {
+  "repo": "OptimNow/cloud-finops-skills",
+  "category": "Research & science"
+ },
+ {
+  "repo": "elithril/blender-kiln",
+  "category": "Research & science"
+ },
+ {
+  "repo": "wiltodelta/remove-ai-watermarks",
+  "category": "Research & science"
+ },
+ {
+  "repo": "hyperb1iss/unifly",
+  "category": "Research & science"
+ },
+ {
+  "repo": "MetaMask/agent-skills",
+  "category": "Research & science"
+ },
+ {
+  "repo": "assafkip/claudemy",
+  "category": "Research & science"
+ },
+ {
+  "repo": "verdikta/verdikta-applications",
+  "category": "Research & science"
+ },
+ {
+  "repo": "nexscope-ai/eCommerce-Skills",
+  "category": "Research & science"
+ },
+ {
+  "repo": "jgsystemsconsulting/jgs-se-knowledge-packs",
+  "category": "Research & science"
+ },
+ {
+  "repo": "KalarisLabs/research-agent-skills",
+  "category": "Research & science"
+ },
+ {
+  "repo": "federicodeponte/opendraft",
+  "category": "Research & science"
+ },
+ {
+  "repo": "antvis/AVA",
+  "category": "Research & science"
+ },
+ {
+  "repo": "Kinprove/genealogy-research-recipes",
+  "category": "Research & science"
+ },
+ {
+  "repo": "ChatCut-Inc/agent-plugin",
+  "category": "Research & science"
+ },
+ {
+  "repo": "pashov/skills",
+  "category": "Research & science"
+ },
+ {
+  "repo": "makevoid/motion-graphics-music-video-skill-noimage",
+  "category": "Research & science"
+ },
+ {
+  "repo": "rhiever/evident-charts",
+  "category": "Research & science"
+ },
+ {
+  "repo": "mhfed/vn-law-check",
+  "category": "Research & science"
+ },
+ {
+  "repo": "Vladimir-Human/ru-marketplace-mcp",
+  "category": "Research & science"
+ },
+ {
+  "repo": "everyinfra/everyinfra-agent-plugins",
+  "category": "Research & science"
+ },
+ {
+  "repo": "czlonkowski/n8n-skills",
+  "category": "Browser & automation"
+ },
+ {
+  "repo": "danoszz/penthera",
+  "category": "Browser & automation"
  }
 ]
