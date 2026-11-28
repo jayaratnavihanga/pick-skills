@@ -241,7 +241,7 @@ Install any skill repo with `npx skills add <owner>/<repo>` unless its README sa
 - `UiPath/coder_eval`: Playwright for coding agents. Test that your skills, MCP servers, and CLIs actually work when an agent uses them — sandboxed YAML suites, A/ (last push 2026-11-26)
 - `lukstei/slop-grader`: Jev-powered, rule-based grader for text files. Runs every rule against every line in parallel. No skimming, no missed lines. (last push 2026-10-29)
 - `unbrowse-ai/unbrowse`: Unbrowse - agents use the web faster without a browser (last push 2026-11-28)
-- `fujibee/agmsg`: Cross-vendor messaging for CLI AI coding agents — let Claude Code, Codex, Gemini & Copilot talk to each other in one team. Bash + SQLite, no (last push 2026-11-27)
+- `fujibee/agmsg`: Cross-vendor messaging for CLI AI coding agents — let Claude Code, Codex, Gemini & Copilot talk to each other in one team. Bash + SQLite, no (last push 2026-11-28)
 - `exadel-inc/agentic-readiness-assessment`: Audits a repository for how ready it is for AI coding agents, and returns a prioritized fix backlog with evidence for every finding. (last push 2026-11-23)
 - `hasuwini77/3d-logo-skill`: Agent skill: turn any flat logo into a premium 3D spinning coin (React Three Fiber). One command, try it live in your browser. (last push 2026-10-07)
 - `ollygarden/opentelemetry-agent-skills`: Vendor-neutral OpenTelemetry skills for AI coding agents like Claude Code, Cursor, and Codex, grounded in upstream sources (last push 2026-11-28)
