@@ -38,6 +38,8 @@ Manual: copy `skills/pick-skills/` into `~/.claude/skills/`.
 
 Start a new project and say what you want to build. The skill runs when the project's `CLAUDE.md` has no skills section yet. You can also run it any time with `/pick-skills`, or by asking "which skills should I use for this project?"
 
+**Runs automatically with the plugin install.** The plugin ships a small `SessionStart` hook (`hooks/session-start.mjs`). When `CLAUDE.md` has no `## Skills for this project` section, it tells Claude to run pick-skills before brainstorming or any other workflow skill. When the section exists, the hook does nothing. To silence it for a project, add `<!-- pick-skills: off -->` to `CLAUDE.md`. The `npx skills add` and manual installs get the skill without the hook, so run `/pick-skills` yourself there.
+
 ## Example output
 
 For a Next.js + Supabase + Stripe booking app:

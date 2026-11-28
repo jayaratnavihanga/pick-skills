@@ -1,0 +1,16 @@
+{
+  "description": "Reminds Claude to run pick-skills when the project's CLAUDE.md has no skills section yet.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/session-start.mjs\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
