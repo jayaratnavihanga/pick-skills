@@ -5,27 +5,27 @@
       {
         "repo": "obra/superpowers",
         "description": "An agentic skills framework & software development methodology that works.",
-        "stars": 328773,
+        "stars": 328866,
         "growth": 0,
         "mentions": 3,
         "commits90": 6,
         "pushedAt": "2026-11-28T05:13:56Z",
         "hooks": true,
         "mcp": false,
-        "score": 9.86199418454989,
+        "score": 9.862117016033686,
         "dedicated": true
       },
       {
         "repo": "orwa-mahmoud/nightshift",
         "description": "Brainstorm, compare approaches, and agree on a plan and what evidence to collect. Run it as an autonomous shift with automatic recovery. Get reviewable results with a receipt for each item showing what changed, which checks ran, and what needs your attention. Available for Claude Code, Codex, and Cursor.",
-        "stars": 535,
+        "stars": 536,
         "growth": 0,
         "mentions": 1,
         "commits90": 100,
-        "pushedAt": "2026-11-28T11:38:11Z",
+        "pushedAt": "2026-11-28T15:45:18Z",
         "hooks": true,
         "mcp": false,
-        "score": 5.2326751558038715,
+        "score": 5.233486163475414,
         "dedicated": false
       },
       {
@@ -46,40 +46,40 @@
       {
         "repo": "obra/superpowers",
         "description": "An agentic skills framework & software development methodology that works.",
-        "stars": 328773,
+        "stars": 328866,
         "growth": 0,
         "mentions": 3,
         "commits90": 6,
         "pushedAt": "2026-11-28T05:13:56Z",
         "hooks": true,
         "mcp": false,
-        "score": 9.86199418454989,
+        "score": 9.862117016033686,
         "dedicated": true
       },
       {
         "repo": "backnotprop/plannotator",
         "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
-        "stars": 15504,
+        "stars": 15514,
         "growth": 0,
         "mentions": 1,
         "commits90": 100,
-        "pushedAt": "2026-11-28T13:58:00Z",
+        "pushedAt": "2026-11-28T16:30:16Z",
         "hooks": true,
         "mcp": false,
-        "score": 6.694765133489332,
+        "score": 6.695045160890809,
         "dedicated": true
       },
       {
         "repo": "emotixco/claude-skills-founder",
         "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
-        "stars": 948,
+        "stars": 949,
         "growth": 0,
         "mentions": 1,
         "commits90": 44,
         "pushedAt": "2026-11-03T07:46:57Z",
         "hooks": false,
         "mcp": false,
-        "score": 6.13002085111341,
+        "score": 6.130478726202637,
         "dedicated": false
       }
     ],
@@ -87,14 +87,14 @@
       {
         "repo": "obra/superpowers",
         "description": "An agentic skills framework & software development methodology that works.",
-        "stars": 328773,
+        "stars": 328866,
         "growth": 0,
         "mentions": 3,
         "commits90": 6,
         "pushedAt": "2026-11-28T05:13:56Z",
         "hooks": true,
         "mcp": false,
-        "score": 9.86199418454989,
+        "score": 9.862117016033686,
         "dedicated": true
       },
       {
@@ -128,14 +128,14 @@
       {
         "repo": "obra/superpowers",
         "description": "An agentic skills framework & software development methodology that works.",
-        "stars": 328773,
+        "stars": 328866,
         "growth": 0,
         "mentions": 3,
         "commits90": 6,
         "pushedAt": "2026-11-28T05:13:56Z",
         "hooks": true,
         "mcp": false,
-        "score": 9.86199418454989,
+        "score": 9.862117016033686,
         "dedicated": true
       },
       {
@@ -169,40 +169,40 @@
       {
         "repo": "obra/superpowers",
         "description": "An agentic skills framework & software development methodology that works.",
-        "stars": 328773,
+        "stars": 328866,
         "growth": 0,
         "mentions": 3,
         "commits90": 6,
         "pushedAt": "2026-11-28T05:13:56Z",
         "hooks": true,
         "mcp": false,
-        "score": 9.86199418454989,
+        "score": 9.862117016033686,
         "dedicated": true
       },
       {
         "repo": "alibaba/open-code-review",
         "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-        "stars": 57019,
+        "stars": 57035,
         "growth": 0,
         "mentions": 0,
         "commits90": 100,
         "pushedAt": "2026-11-26T02:19:51Z",
         "hooks": false,
         "mcp": false,
-        "score": 6.760340970160325,
+        "score": 6.760462819665927,
         "dedicated": true
       },
       {
         "repo": "backnotprop/plannotator",
         "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
-        "stars": 15504,
+        "stars": 15514,
         "growth": 0,
         "mentions": 1,
         "commits90": 100,
-        "pushedAt": "2026-11-28T13:58:00Z",
+        "pushedAt": "2026-11-28T16:30:16Z",
         "hooks": true,
         "mcp": false,
-        "score": 6.694765133489332,
+        "score": 6.695045160890809,
         "dedicated": true
       }
     ],
@@ -210,14 +210,14 @@
       {
         "repo": "obra/superpowers",
         "description": "An agentic skills framework & software development methodology that works.",
-        "stars": 328773,
+        "stars": 328866,
         "growth": 0,
         "mentions": 3,
         "commits90": 6,
         "pushedAt": "2026-11-28T05:13:56Z",
         "hooks": true,
         "mcp": false,
-        "score": 9.86199418454989,
+        "score": 9.862117016033686,
         "dedicated": true
       },
       {
@@ -251,14 +251,14 @@
       {
         "repo": "ciembor/agent-rules-books",
         "description": "AGENTS.md rules / skills for AI coding agents: Codex, Cursor & Claude Code. Inspired by Clean Code, Refactoring, DDD, Clean Architecture and DDIA programming books.",
-        "stars": 3380,
+        "stars": 3381,
         "growth": 0,
         "mentions": 0,
         "commits90": 10,
         "pushedAt": "2026-09-10T11:21:47Z",
         "hooks": false,
         "mcp": false,
-        "score": 4.57030938543588,
+        "score": 4.570437855923994,
         "dedicated": false
       },
       {
@@ -292,14 +292,14 @@
       {
         "repo": "ciembor/agent-rules-books",
         "description": "AGENTS.md rules / skills for AI coding agents: Codex, Cursor & Claude Code. Inspired by Clean Code, Refactoring, DDD, Clean Architecture and DDIA programming books.",
-        "stars": 3380,
+        "stars": 3381,
         "growth": 0,
         "mentions": 0,
         "commits90": 10,
         "pushedAt": "2026-09-10T11:21:47Z",
         "hooks": false,
         "mcp": false,
-        "score": 4.57030938543588,
+        "score": 4.570437855923994,
         "dedicated": false
       },
       {
@@ -346,14 +346,14 @@
       {
         "repo": "pascalorg/editor",
         "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
-        "stars": 25855,
+        "stars": 25857,
         "growth": 0,
         "mentions": 0,
         "commits90": 100,
         "pushedAt": "2026-11-28T06:46:10Z",
         "hooks": false,
         "mcp": true,
-        "score": 5.916865915890732,
+        "score": 5.9168995092139145,
         "dedicated": false
       }
     ],
@@ -374,27 +374,27 @@
       {
         "repo": "snyk/agent-scan",
         "description": "Security scanner for AI agents, MCP servers and agent skills.",
-        "stars": 3286,
+        "stars": 3287,
         "growth": 0,
         "mentions": 1,
         "commits90": 100,
         "pushedAt": "2026-11-27T16:31:15Z",
         "hooks": false,
         "mcp": true,
-        "score": 6.520988932881686,
+        "score": 6.521121077864267,
         "dedicated": true
       },
       {
         "repo": "mukul975/Anthropic-Cybersecurity-Skills",
         "description": "817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms · 29 security domains · Apache 2.0",
-        "stars": 36880,
+        "stars": 36888,
         "growth": 0,
         "mentions": 1,
         "commits90": 1,
         "pushedAt": "2026-08-31T04:32:44Z",
         "hooks": false,
         "mcp": false,
-        "score": 6.367820908045573,
+        "score": 6.367915104875332,
         "dedicated": true
       }
     ],
@@ -402,14 +402,14 @@
       {
         "repo": "NVIDIA/SkillSpector",
         "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
-        "stars": 28016,
+        "stars": 28030,
         "growth": 0,
         "mentions": 1,
         "commits90": 100,
         "pushedAt": "2026-11-28T13:38:43Z",
         "hooks": false,
         "mcp": false,
-        "score": 7.951727502522013,
+        "score": 7.951944471542928,
         "dedicated": true
       },
       {
@@ -428,14 +428,14 @@
       {
         "repo": "cloudflare/security-audit-skill",
         "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-        "stars": 79467,
+        "stars": 79495,
         "growth": 0,
         "mentions": 1,
         "commits90": 3,
         "pushedAt": "2026-09-14T19:29:02Z",
         "hooks": false,
         "mcp": false,
-        "score": 7.00224680937772,
+        "score": 7.002399805007103,
         "dedicated": true
       }
     ],
@@ -469,14 +469,14 @@
       {
         "repo": "everyinfra/seo-skills",
         "description": "Free global SEO/GEO skill for Claude Code, Codex & 10 agent hosts — 18 market portals, 56 stdlib scripts, 672 golden tests, self-update intel loop, monitoring daemon, CI gates. Multilingual GEO, pSEO, CWV, penalty recovery.",
-        "stars": 726,
+        "stars": 731,
         "growth": 0,
         "mentions": 1,
         "commits90": 100,
         "pushedAt": "2026-11-28T11:43:35Z",
         "hooks": true,
         "mcp": false,
-        "score": 5.365257994482736,
+        "score": 5.3682387507405025,
         "dedicated": true
       }
     ],
@@ -484,27 +484,27 @@
       {
         "repo": "Leonxlnx/taste-skill",
         "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-        "stars": 122517,
+        "stars": 122546,
         "growth": 0,
         "mentions": 1,
         "commits90": 100,
         "pushedAt": "2026-11-26T23:58:12Z",
         "hooks": false,
         "mcp": false,
-        "score": 8.592517727739924,
+        "score": 8.59262051388091,
         "dedicated": true
       },
       {
         "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
         "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-        "stars": 155423,
+        "stars": 155463,
         "growth": 0,
         "mentions": 1,
-        "commits90": 99,
+        "commits90": 97,
         "pushedAt": "2026-11-27T07:07:41Z",
         "hooks": false,
         "mcp": true,
-        "score": 8.191515287527713,
+        "score": 8.182853119808616,
         "dedicated": true
       },
       {
@@ -525,27 +525,27 @@
       {
         "repo": "Leonxlnx/taste-skill",
         "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-        "stars": 122517,
+        "stars": 122546,
         "growth": 0,
         "mentions": 1,
         "commits90": 100,
         "pushedAt": "2026-11-26T23:58:12Z",
         "hooks": false,
         "mcp": false,
-        "score": 8.592517727739924,
+        "score": 8.59262051388091,
         "dedicated": true
       },
       {
         "repo": "superdesigndev/superdesign-skill",
         "description": "The design skill for Claude Code, Cursor and any coding agent. Stop shipping AI-slop UI: turn it into shippable, tasteful frontend. Install: npx skills add superdesigndev/superdesign-skill. Powered by superdesign.dev",
-        "stars": 1089,
+        "stars": 1091,
         "growth": 0,
         "mentions": 1,
         "commits90": 0,
         "pushedAt": "2026-08-21T05:23:23Z",
         "hooks": false,
         "mcp": false,
-        "score": 4.537027879755775,
+        "score": 4.537824750588342,
         "dedicated": false
       },
       {
@@ -564,83 +564,83 @@
     ],
     "ui-polish": [
       {
+        "repo": "ChatCut-Inc/agent-plugin",
+        "description": "AI video editor for agents. ChatCut plugin and MCP server for Codex, ChatGPT, Claude Code, Cursor, Grok, Gemini CLI, WorkBuddy, Doubao Work and Qwen Work: edit your own footage by chatting, add captions and subtitles, remove silences and filler words, create motion graphics, and export an editable timeline.",
+        "stars": 1099,
+        "growth": 0,
+        "mentions": 1,
+        "commits90": 100,
+        "pushedAt": "2026-11-18T12:00:53Z",
+        "hooks": false,
+        "mcp": false,
+        "score": 6.545319066206133,
+        "dedicated": true
+      },
+      {
         "repo": "alchaincyf/huashu-design",
         "description": "Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent",
-        "stars": 31171,
+        "stars": 31179,
         "growth": 0,
         "mentions": 0,
         "commits90": 58,
         "pushedAt": "2026-11-23T06:13:20Z",
         "hooks": false,
         "mcp": false,
-        "score": 6.264602746787624,
+        "score": 6.264714193648066,
         "dedicated": true
       },
       {
         "repo": "emilkowalski/skills",
         "description": "Skills for Designers and Engineers.",
-        "stars": 60759,
+        "stars": 60788,
         "growth": 0,
         "mentions": 0,
         "commits90": 19,
         "pushedAt": "2026-11-15T12:42:50Z",
         "hooks": false,
         "mcp": false,
-        "score": 6.084640613092127,
+        "score": 6.084847850460621,
         "dedicated": true
-      },
-      {
-        "repo": "pbakaus/impeccable",
-        "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-        "stars": 118345,
-        "growth": 0,
-        "mentions": 0,
-        "commits90": 100,
-        "pushedAt": "2026-11-28T03:53:52Z",
-        "hooks": true,
-        "mcp": false,
-        "score": 6.0774712877732995,
-        "dedicated": false
       }
     ],
     "browser-tests": [
       {
         "repo": "lackeyjb/playwright-skill",
         "description": "General-purpose Playwright automation for coding agents",
-        "stars": 3330,
+        "stars": 3331,
         "growth": 0,
         "mentions": 2,
         "commits90": 0,
         "pushedAt": "2026-11-01T07:36:27Z",
         "hooks": false,
         "mcp": false,
-        "score": 6.52244423350632,
+        "score": 6.522574632691176,
         "dedicated": true
       },
       {
         "repo": "SawyerHood/dev-browser",
         "description": "A Claude Skill to give your agent the ability to use a web browser",
-        "stars": 6762,
+        "stars": 6763,
         "growth": 0,
         "mentions": 1,
         "commits90": 13,
         "pushedAt": "2026-11-03T21:31:14Z",
         "hooks": false,
         "mcp": false,
-        "score": 6.476203202107989,
+        "score": 6.476267423103581,
         "dedicated": true
       },
       {
         "repo": "testdino-hq/playwright-skill",
         "description": "TestDino Playwright Skill: AI-powered guides for Playwright best practices, made by testdino.com.",
-        "stars": 425,
+        "stars": 426,
         "growth": 0,
         "mentions": 1,
         "commits90": 5,
         "pushedAt": "2026-11-25T13:22:04Z",
         "hooks": false,
         "mcp": false,
-        "score": 4.9065401804339555,
+        "score": 4.907560849486362,
         "dedicated": true
       }
     ],
@@ -648,27 +648,27 @@
       {
         "repo": "chrisryugj/kordoc",
         "description": "📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 | Korean documents for AI: HWP, HWPX, PDF, Office and scans to Markdown, and Markdown back to HWPX. Library, CLI and MCP server.",
-        "stars": 3163,
+        "stars": 3162,
         "growth": 0,
         "mentions": 1,
         "commits90": 100,
-        "pushedAt": "2026-11-28T14:21:07Z",
+        "pushedAt": "2026-11-28T15:55:07Z",
         "hooks": false,
         "mcp": false,
-        "score": 7.004420565698366,
+        "score": 7.004283239378832,
         "dedicated": true
       },
       {
         "repo": "alchaincyf/huashu-design",
         "description": "Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent",
-        "stars": 31171,
+        "stars": 31179,
         "growth": 0,
         "mentions": 0,
         "commits90": 58,
         "pushedAt": "2026-11-23T06:13:20Z",
         "hooks": false,
         "mcp": false,
-        "score": 6.264602746787624,
+        "score": 6.264714193648066,
         "dedicated": true
       },
       {
@@ -689,40 +689,40 @@
       {
         "repo": "tt-a1i/archify",
         "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-        "stars": 101159,
+        "stars": 101178,
         "growth": 0,
         "mentions": 2,
         "commits90": 100,
-        "pushedAt": "2026-11-28T03:28:44Z",
+        "pushedAt": "2026-11-28T16:29:10Z",
         "hooks": false,
         "mcp": false,
-        "score": 10.009325901289445,
+        "score": 10.009407464178887,
         "dedicated": true
       },
       {
         "repo": "cathrynlavery/diagram-design",
         "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-        "stars": 74740,
+        "stars": 74790,
         "growth": 0,
         "mentions": 1,
         "commits90": 100,
         "pushedAt": "2026-11-26T19:48:58Z",
         "hooks": false,
         "mcp": false,
-        "score": 8.37787446729626,
+        "score": 8.378164907006079,
         "dedicated": true
       },
       {
         "repo": "nicobailon/visual-explainer",
         "description": "Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables, and project recaps",
-        "stars": 11324,
+        "stars": 11327,
         "growth": 0,
         "mentions": 1,
         "commits90": 43,
         "pushedAt": "2026-11-25T23:24:41Z",
         "hooks": false,
         "mcp": false,
-        "score": 7.197452537179252,
+        "score": 7.197567576996773,
         "dedicated": true
       }
     ],
@@ -730,27 +730,27 @@
       {
         "repo": "tt-a1i/archify",
         "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-        "stars": 101159,
+        "stars": 101178,
         "growth": 0,
         "mentions": 2,
         "commits90": 100,
-        "pushedAt": "2026-11-28T03:28:44Z",
+        "pushedAt": "2026-11-28T16:29:10Z",
         "hooks": false,
         "mcp": false,
-        "score": 10.009325901289445,
+        "score": 10.009407464178887,
         "dedicated": true
       },
       {
         "repo": "Egonex-AI/Understand-Anything",
         "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
-        "stars": 94787,
+        "stars": 94797,
         "growth": 0,
         "mentions": 1,
         "commits90": 100,
         "pushedAt": "2026-11-25T06:30:57Z",
         "hooks": true,
         "mcp": false,
-        "score": 7.48107015188644,
+        "score": 7.481115967406982,
         "dedicated": true
       },
       {
@@ -771,27 +771,27 @@
       {
         "repo": "JuliusBrussee/caveman",
         "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-        "stars": 123451,
+        "stars": 123466,
         "growth": 0,
         "mentions": 1,
         "commits90": 100,
         "pushedAt": "2026-11-28T05:11:31Z",
         "hooks": true,
         "mcp": false,
-        "score": 7.595815986015138,
+        "score": 7.595868752063943,
         "dedicated": true
       },
       {
         "repo": "getagentseal/codeburn",
         "description": "Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn",
-        "stars": 11937,
+        "stars": 11938,
         "growth": 0,
         "mentions": 1,
         "commits90": 100,
         "pushedAt": "2026-11-27T10:51:19Z",
         "hooks": false,
         "mcp": true,
-        "score": 7.081216567648694,
+        "score": 7.081252948338298,
         "dedicated": true
       },
       {
@@ -831,8 +831,8 @@
         "commits90": 5,
         "pushedAt": "2026-11-13T13:41:43Z",
         "hooks": false,
-        "mcp": true,
-        "score": 2.538222638368718,
+        "mcp": false,
+        "score": 3.038222638368718,
         "dedicated": true
       }
     ],
@@ -881,14 +881,14 @@
       {
         "repo": "microsoft/skills",
         "description": "Skills, MCP servers, Custom Agents, Agents.md for SDKs to ground Coding Agents",
-        "stars": 3256,
+        "stars": 3258,
         "growth": 0,
         "mentions": 0,
         "commits90": 100,
         "pushedAt": "2026-11-27T11:03:52Z",
         "hooks": true,
         "mcp": true,
-        "score": 4.017005769999806,
+        "score": 4.017272453755133,
         "dedicated": true
       },
       {
@@ -907,42 +907,42 @@
       {
         "repo": "microsoft/azure-skills",
         "description": "Official agent plugin providing skills and MCP server configurations for Azure scenarios.",
-        "stars": 1682,
+        "stars": 1683,
         "growth": 0,
         "mentions": 0,
         "commits90": 72,
         "pushedAt": "2026-11-27T11:03:36Z",
         "hooks": true,
         "mcp": true,
-        "score": 3.5891488515823493,
+        "score": 3.5894069760962797,
         "dedicated": true
       }
     ],
     "stack:cloudflare": [
       {
+        "repo": "cloudflare/skills",
+        "description": "Skills for teaching agents how to build on Cloudflare.",
+        "stars": 3500,
+        "growth": 0,
+        "mentions": 0,
+        "commits90": 100,
+        "pushedAt": "2026-11-25T19:35:41Z",
+        "hooks": false,
+        "mcp": false,
+        "score": 5.548389418132919,
+        "dedicated": true
+      },
+      {
         "repo": "mikehasa/golive-skill",
         "description": "Take your agent-built product live: hosting, database, domain, email, payments — on your own accounts. Open-source Agent Skill + zero-dependency Node CLI: detect → plan → approve → apply → verify. No GoLive account, backend or telemetry.",
-        "stars": 1621,
+        "stars": 1622,
         "growth": 0,
         "mentions": 0,
         "commits90": 92,
         "pushedAt": "2026-10-11T21:04:01Z",
         "hooks": false,
         "mcp": false,
-        "score": 5.178265963402451,
-        "dedicated": true
-      },
-      {
-        "repo": "cloudflare/skills",
-        "description": "Skills for teaching agents how to build on Cloudflare.",
-        "stars": 3499,
-        "growth": 0,
-        "mentions": 0,
-        "commits90": 100,
-        "pushedAt": "2026-11-25T19:35:41Z",
-        "hooks": false,
-        "mcp": true,
-        "score": 5.0482653162655495,
+        "score": 5.178533798429072,
         "dedicated": true
       },
       {
@@ -997,21 +997,21 @@
         "commits90": 47,
         "pushedAt": "2026-11-27T23:21:55Z",
         "hooks": false,
-        "mcp": true,
-        "score": 4.809630167425899,
+        "mcp": false,
+        "score": 5.309630167425899,
         "dedicated": true
       },
       {
         "repo": "ExpoKit/ExpoKit",
         "description": "Copy-paste UI components, screens and charts for Expo.",
-        "stars": 151,
+        "stars": 152,
         "growth": 0,
         "mentions": 0,
         "commits90": 100,
         "pushedAt": "2026-11-26T12:21:26Z",
         "hooks": false,
         "mcp": true,
-        "score": 3.683298321075812,
+        "score": 3.6861649617274157,
         "dedicated": true
       }
     ],
@@ -1047,27 +1047,27 @@
       {
         "repo": "flutter/agent-plugins",
         "description": null,
-        "stars": 3220,
+        "stars": 3219,
         "growth": 0,
         "mentions": 0,
         "commits90": 23,
         "pushedAt": "2026-11-19T00:23:23Z",
         "hooks": true,
         "mcp": false,
-        "score": 3.8880671134074367,
+        "score": 3.8879322183972196,
         "dedicated": true
       },
       {
         "repo": "evanca/flutter-ai-rules",
         "description": "Flutter AI Skills and Rules for Claude, Codex, Cursor, and Other AI-Powered IDEs",
-        "stars": 675,
+        "stars": 676,
         "growth": 0,
         "mentions": 0,
         "commits90": 10,
         "pushedAt": "2026-11-12T13:16:45Z",
         "hooks": false,
         "mcp": false,
-        "score": 3.8706964579892498,
+        "score": 3.871339381099861,
         "dedicated": true
       }
     ],
@@ -1075,14 +1075,14 @@
       {
         "repo": "google/skills",
         "description": "Agent Skills for Google products and technologies",
-        "stars": 25011,
+        "stars": 25068,
         "growth": 0,
         "mentions": 1,
         "commits90": 100,
         "pushedAt": "2026-11-27T22:22:41Z",
         "hooks": false,
-        "mcp": true,
-        "score": 7.4024524299993395,
+        "mcp": false,
+        "score": 7.903441059810577,
         "dedicated": true
       }
     ],
@@ -1120,14 +1120,14 @@
       {
         "repo": "mikehasa/golive-skill",
         "description": "Take your agent-built product live: hosting, database, domain, email, payments — on your own accounts. Open-source Agent Skill + zero-dependency Node CLI: detect → plan → approve → apply → verify. No GoLive account, backend or telemetry.",
-        "stars": 1621,
+        "stars": 1622,
         "growth": 0,
         "mentions": 0,
         "commits90": 92,
         "pushedAt": "2026-10-11T21:04:01Z",
         "hooks": false,
         "mcp": false,
-        "score": 5.178265963402451,
+        "score": 5.178533798429072,
         "dedicated": true
       }
     ],
@@ -1135,14 +1135,14 @@
       {
         "repo": "vercel-labs/agent-skills",
         "description": "Vercel's official collection of agent skills",
-        "stars": 35066,
+        "stars": 35068,
         "growth": 0,
         "mentions": 1,
         "commits90": 9,
         "pushedAt": "2026-11-20T19:20:13Z",
         "hooks": false,
         "mcp": false,
-        "score": 7.044886228470487,
+        "score": 7.0449109978823,
         "dedicated": true
       },
       {
@@ -1159,16 +1159,16 @@
         "dedicated": true
       },
       {
-        "repo": "kimlawtech/korean-privacy-terms",
-        "description": "한국 법령 기반 개인정보처리방침·이용약관 자동 생성 Claude Code 스킬. 2025.4.21 작성지침 및 2026.3 개정 법령 반영.",
-        "stars": 600,
+        "repo": "cometchat/cometchat-skills",
+        "description": "Add CometChat chat & messaging and voice & video calls to any React, Next.js, React Native, Angular, Android, iOS, or Flutter project through your AI coding agent. Works with Claude Code, Cursor, Codex, VS Code Copilot, Windsurf, Cline, Kiro, and 50+ more agents.",
+        "stars": 182,
         "growth": 0,
         "mentions": 0,
-        "commits90": 0,
-        "pushedAt": "2026-08-29T13:29:17Z",
+        "commits90": 5,
+        "pushedAt": "2026-11-13T13:41:43Z",
         "hooks": false,
         "mcp": false,
-        "score": 2.7781512503836434,
+        "score": 3.038222638368718,
         "dedicated": true
       }
     ],
@@ -1189,14 +1189,14 @@
       {
         "repo": "supabase/agent-skills",
         "description": "Agent Skills to help developers using AI agents with Supabase",
-        "stars": 3150,
+        "stars": 3152,
         "growth": 0,
         "mentions": 0,
         "commits90": 3,
         "pushedAt": "2026-11-12T15:32:31Z",
         "hooks": false,
-        "mcp": true,
-        "score": 3.6003705451175625,
+        "mcp": false,
+        "score": 4.10064620014548,
         "dedicated": true
       }
     ],
@@ -1219,14 +1219,14 @@
       {
         "repo": "vercel-labs/agent-skills",
         "description": "Vercel's official collection of agent skills",
-        "stars": 35066,
+        "stars": 35068,
         "growth": 0,
         "mentions": 1,
         "commits90": 9,
         "pushedAt": "2026-11-20T19:20:13Z",
         "hooks": false,
         "mcp": false,
-        "score": 7.044886228470487,
+        "score": 7.0449109978823,
         "dedicated": true
       },
       {
@@ -1245,14 +1245,14 @@
       {
         "repo": "yikart/AiToEarn",
         "description": "Let's use AI to Earn!",
-        "stars": 28827,
+        "stars": 28831,
         "growth": 0,
         "mentions": 0,
         "commits90": 50,
         "pushedAt": "2026-11-27T13:58:30Z",
         "hooks": false,
         "mcp": true,
-        "score": 5.667369624201083,
+        "score": 5.667429882202761,
         "dedicated": true
       }
     ],
@@ -1279,21 +1279,21 @@
         "commits90": 47,
         "pushedAt": "2026-11-27T23:21:55Z",
         "hooks": false,
-        "mcp": true,
-        "score": 4.809630167425899,
+        "mcp": false,
+        "score": 5.309630167425899,
         "dedicated": true
       },
       {
         "repo": "ExpoKit/ExpoKit",
         "description": "Copy-paste UI components, screens and charts for Expo.",
-        "stars": 151,
+        "stars": 152,
         "growth": 0,
         "mentions": 0,
         "commits90": 100,
         "pushedAt": "2026-11-26T12:21:26Z",
         "hooks": false,
         "mcp": true,
-        "score": 3.683298321075812,
+        "score": 3.6861649617274157,
         "dedicated": true
       }
     ],
@@ -1307,8 +1307,8 @@
         "commits90": 24,
         "pushedAt": "2026-11-05T15:01:14Z",
         "hooks": false,
-        "mcp": true,
-        "score": 4.643452676486188,
+        "mcp": false,
+        "score": 5.143452676486188,
         "dedicated": true
       }
     ],
@@ -1329,6 +1329,19 @@
     ],
     "stack:stripe": [
       {
+        "repo": "stripe/ai",
+        "description": "One-stop shop for building AI-powered products and businesses with Stripe.",
+        "stars": 2100,
+        "growth": 0,
+        "mentions": 0,
+        "commits90": 100,
+        "pushedAt": "2026-11-25T02:41:45Z",
+        "hooks": true,
+        "mcp": false,
+        "score": 4.326540668516562,
+        "dedicated": true
+      },
+      {
         "repo": "hookdeck/webhook-skills",
         "description": "Webhook integration skills for AI coding agents (Claude Code, Cursor, Copilot). Step-by-step guidance for setting up webhook receivers, signature verification, and event handling for Stripe, Shopify, GitHub, and more. Built on the Agent Skills specification.",
         "stars": 104,
@@ -1340,46 +1353,33 @@
         "mcp": false,
         "score": 4.021354713081423,
         "dedicated": true
-      },
-      {
-        "repo": "stripe/ai",
-        "description": "One-stop shop for building AI-powered products and businesses with Stripe.",
-        "stars": 2101,
-        "growth": 0,
-        "mentions": 0,
-        "commits90": 100,
-        "pushedAt": "2026-11-25T02:41:45Z",
-        "hooks": true,
-        "mcp": true,
-        "score": 3.8267474261885948,
-        "dedicated": true
       }
     ],
     "stack:supabase": [
       {
         "repo": "mikehasa/golive-skill",
         "description": "Take your agent-built product live: hosting, database, domain, email, payments — on your own accounts. Open-source Agent Skill + zero-dependency Node CLI: detect → plan → approve → apply → verify. No GoLive account, backend or telemetry.",
-        "stars": 1621,
+        "stars": 1622,
         "growth": 0,
         "mentions": 0,
         "commits90": 92,
         "pushedAt": "2026-10-11T21:04:01Z",
         "hooks": false,
         "mcp": false,
-        "score": 5.178265963402451,
+        "score": 5.178533798429072,
         "dedicated": true
       },
       {
         "repo": "supabase/agent-skills",
         "description": "Agent Skills to help developers using AI agents with Supabase",
-        "stars": 3150,
+        "stars": 3152,
         "growth": 0,
         "mentions": 0,
         "commits90": 3,
         "pushedAt": "2026-11-12T15:32:31Z",
         "hooks": false,
-        "mcp": true,
-        "score": 3.6003705451175625,
+        "mcp": false,
+        "score": 4.10064620014548,
         "dedicated": true
       }
     ],
@@ -1400,14 +1400,14 @@
       {
         "repo": "daveebbelaar/bama",
         "description": "BAMA: Build Any Mac App. Agent skills to research, clone, design, build, optimize, and test native macOS apps with Swift and SwiftUI.",
-        "stars": 1996,
+        "stars": 1995,
         "growth": 0,
         "mentions": 0,
         "commits90": 27,
         "pushedAt": "2026-11-05T13:09:56Z",
         "hooks": false,
         "mcp": false,
-        "score": 4.747318568293571,
+        "score": 4.747100931364987,
         "dedicated": true
       },
       {
@@ -1469,27 +1469,27 @@
       {
         "repo": "vercel-labs/agent-skills",
         "description": "Vercel's official collection of agent skills",
-        "stars": 35066,
+        "stars": 35068,
         "growth": 0,
         "mentions": 1,
         "commits90": 9,
         "pushedAt": "2026-11-20T19:20:13Z",
         "hooks": false,
         "mcp": false,
-        "score": 7.044886228470487,
+        "score": 7.0449109978823,
         "dedicated": true
       },
       {
         "repo": "mikehasa/golive-skill",
         "description": "Take your agent-built product live: hosting, database, domain, email, payments — on your own accounts. Open-source Agent Skill + zero-dependency Node CLI: detect → plan → approve → apply → verify. No GoLive account, backend or telemetry.",
-        "stars": 1621,
+        "stars": 1622,
         "growth": 0,
         "mentions": 0,
         "commits90": 92,
         "pushedAt": "2026-10-11T21:04:01Z",
         "hooks": false,
         "mcp": false,
-        "score": 5.178265963402451,
+        "score": 5.178533798429072,
         "dedicated": true
       }
     ],
@@ -1512,14 +1512,14 @@
       {
         "repo": "WordPress/agent-skills",
         "description": "Expert-level WordPress knowledge for AI coding assistants - blocks, themes, plugins, and best practices",
-        "stars": 2411,
+        "stars": 2412,
         "growth": 0,
         "mentions": 0,
         "commits90": 15,
         "pushedAt": "2026-11-25T13:24:20Z",
         "hooks": false,
         "mcp": false,
-        "score": 4.586317193033379,
+        "score": 4.586497286124039,
         "dedicated": true
       },
       {
