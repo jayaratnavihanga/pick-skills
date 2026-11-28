@@ -15,7 +15,7 @@ Stop spending the first hour of every project choosing agent skills.
    - an **index of the top 3 GitHub skill repos per job**, scored from public signals and rebuilt weekly. No hand-picked favourites.
 4. Searches GitHub's `agent-skills` topic only when a stack item has no match yet.
 5. **Checks every pick you don't have yet**: stars, last push, license, renamed or archived repos, and whether it ships hooks, scripts or an MCP server. It can also scan them locally first.
-6. Shows at most 5 core picks and 5 optional ones and waits for your yes.
+6. Shows at most 5 picks to use, lists the rest as optional, and waits for your yes. Jobs that your `CLAUDE.md` already gives a skill keep that skill and are not re-picked.
 7. Writes a `## Skills for this project` section to `CLAUDE.md` and gives you the install commands for anything missing.
 
 It never installs anything by itself.
@@ -30,15 +30,17 @@ Many skill packs overlap: three test-driven-development skills, four debugging s
 | **Growth** | stars gained in 30 days: ≥10% or ≥1,000 +2, ≥2% or ≥100 +1 |
 | **Credibility** | +1 per curated list that links it (max +2), +3 official vendor for a stack, +1 for ≥10 commits in 90 days |
 | **Fit** | +2 built for this job (not just a word in its description), +3 already installed, +2 same pack as an earlier pick, +1 fills another open job |
-| **Risk** | −1 each for hooks, an MCP server, and no push in 90 days (missing picks only) |
+| **Risk** | −1 each for hooks, an MCP server that runs locally, and no push in 90 days (missing picks only) |
 
+- **Your CLAUDE.md wins.** Skills that your global or project `CLAUDE.md` already tells sessions to use keep their jobs. pick-skills doesn't re-pick those jobs or tell you to stop using those skills.
 - **Signals weigh most.** A popular, credible skill built for the job can beat a little-known installed one, but among equals the installed skill wins.
 - **Minimum bar.** A missing pick needs a total of at least 4. If nothing clears it, the job stays empty: "no strong skill found" beats a weak pick.
-- **Ties** go to the installed skill, then the higher index score, then the name in alphabetical order.
+- **Ties** go to the installed skill, then the official vendor, then the higher index score, then the name in alphabetical order.
+- **At most 5 picks to use**, installed or not. A pack counts as one pick, and the rest are optional.
 
-Example: for `stack:supabase`, a generic installed DB skill scores 4. `supabase/agent-skills` scores 8 (1 popularity, 1 list, 3 vendor, 1 maintained, 2 dedicated), so the vendor's own skill wins.
+Example: for `stack:supabase`, a generic installed DB skill scores 4. `supabase/agent-skills` scores 6 (1 popularity, 3 vendor, 2 dedicated), so the vendor's own skill wins.
 
-Installed skills that lose go on a **"Don't use here"** line in the section, so later sessions don't drift back to them.
+Installed skills that lose go on a **"Don't use here"** line in the section, so later sessions don't drift back to them. A skill that only lost a tie, or that comes from the winning pack, stays off that line.
 
 ## Install
 
@@ -128,7 +130,7 @@ claude plugin eval . --scaffold --allow-tools Write Edit
 
 The index drops forks, archived repos, repos with fewer than 100 stars or a last push more than 180 days ago, and repos with a missing or `NOASSERTION` license. It also drops names containing `awesome` and overrides that moved to a different owner. The first `SKILL.md` in the tree must have frontmatter with `name` and `description`.
 
-The score is `log10(stars) + 2*log10(1 + growth30) + 1.5*mentions + log10(1 + commits90) - risk`. Each source list that links to a repo counts as one mention. Star growth uses the newest snapshot at least 21 days old, and recent commits cover the last 90 days. Risk subtracts 1 for hooks and 0.5 for an MCP server. The generator inspects the top 6 preliminary candidates per job and keeps up to 3 per job after final scoring. A repo can fill several jobs.
+The score is `log10(stars) + 2*log10(1 + growth30) + 1.5*mentions + log10(1 + commits90) - risk`. Each source list that links to a repo counts as one mention. Star growth uses the newest snapshot at least 21 days old, and recent commits cover the last 90 days. Risk subtracts 1 for hooks and 0.5 for an MCP server that runs a local command. A hosted server (a URL only) costs nothing. The generator inspects the top 6 preliminary candidates per job and keeps up to 3 per job after final scoring. A repo can fill several jobs.
 
 Use `data/overrides.json` to replace a repo's job assignments (`add`) or exclude it (`exclude`). A GitHub Action (`.github/workflows/refresh-index.yml`) runs the generator every Monday and commits changed results or star history. To run it locally, sign in to the GitHub CLI with `gh auth login`, then run:
 

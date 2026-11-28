@@ -24,7 +24,7 @@ Scripts live in `scripts/` in this skill's folder. Run them with `node <this ski
 2. **Profile the project.** Read the README, any PRD/spec/docs, the manifest (`package.json`, `pyproject.toml`, `requirements.txt`, `go.mod`, `Cargo.toml`) and the top-level folders. Write one line: app type, stack, UI yes/no, database/auth yes/no, payments yes/no.
    If the folder has nothing to read, ask one question and stop until they answer: "What are you building, and with what stack?" Write no files first.
 
-3. **List the jobs.** Any code project needs `clarify`, `plan`, `implement`, `debug`, `review`, `verify`, `coding-style`. Add a job only when the profile names a need for it: a `stack:` job per stack item, `ui-*` jobs only with a UI, `security` when there is auth, user data or payments, and so on.
+3. **List the jobs.** Any code project needs `clarify`, `plan`, `implement`, `debug`, `review`, `verify`, `coding-style`. Add a job only when the profile names a need for it: a `stack:` job per stack item, one `ui-design` job for a UI, `security` when there is auth, user data or payments, and so on. Add `ui-art-direction` or `ui-polish` only when the spec makes them separate work (a brand identity to create, a motion or polish pass), not just because the UI should look good.
 
 4. **Score the candidates with the matrix.** Write this to a temp file and run `node <base>/scripts/pick.mjs <file>`:
    ```json
@@ -32,7 +32,9 @@ Scripts live in `scripts/` in this skill's folder. Run them with `node <this ski
      "installed": [{ "name": "superpowers:systematic-debugging", "pack": "superpowers", "jobs": ["debug"], "repo": "obra/superpowers" }],
      "drop": [] }
    ```
-   For each installed skill, set `jobs` from its description (the one judgment step), and `repo` when you know where it came from. The script applies the Scoring section below: one pick per job, or none when nothing clears the minimum bar. It prints the Use, Optional and "Don't use here" lists, plus the compact matrix for the proposal. Take them as they are.
+   For each installed skill, set `jobs` from its description (the one judgment step), and `repo` when you know where it came from.
+   Set `"locked": true` on an installed skill that the user's global instructions (`~/.claude/CLAUDE.md` or your agent's equivalent) or the project's `CLAUDE.md`/`AGENTS.md` tell sessions to use. Ignore the `## Skills for this project` section itself, so a redo can change old picks. Jobs a locked skill fills are not re-picked.
+   The script applies the Scoring section below: one pick per job, or none when nothing clears the minimum bar. It prints the compact matrix for the proposal, the locked jobs, and the Use, Optional and "Don't use here" lists. Take them as they are.
    No shell? Apply the Scoring section by hand, using the numbers on each `index.md` line, in the job order the section gives.
 
 5. **Search GitHub only for gaps.** If a `stack:` job has no candidate after step 4, run:
@@ -82,9 +84,11 @@ Signal columns come from the index. An installed skill gets them only when its `
 
 **Official vendor:** the repo owner is the stack's vendor (`supabase/…` for `stack:supabase`, `vercel-labs/…` for Next.js, `hashicorp/…` for Terraform and so on).
 
+**MCP server:** only a server that runs a local command (`command` in `.mcp.json`). A hosted server (a `url` only) costs nothing.
+
 **Minimum bar:** a missing candidate needs a total of at least **4**. Installed skills are exempt. If nothing clears the bar, leave the job empty. Don't fill it with a weak pick.
 
-**Ties:** installed first, then the higher index score, then the name in alphabetical order.
+**Ties:** installed first, then the official vendor, then the higher index score, then the name in alphabetical order.
 
 **Job order:**
 1. `clarify`, `plan`, `implement`, `debug`, `review`, `verify`
@@ -97,20 +101,24 @@ Signal columns come from the index. An installed skill gets them only when its `
 
 "Same pack" depends on this order.
 
+**Locked jobs:** a job that a locked installed skill fills is left out of the matrix. Nothing in it goes on "Don't use here", and it doesn't count as an open job. The locked skill's pack still counts as an earlier pick for "Same pack".
+
 **After scoring:**
 - A pack counts as one pick, however many jobs it fills.
-- Installed skills that lost a job go on the "Don't use here" line.
-- Installed picks always go under "Use". Of the missing picks, the first 5 in job order go under "Use" and the rest under "Optional".
+- Installed skills that lost a job go on the "Don't use here" line, unless they tied the winner's total or come from the winner's pack.
+- The first 5 picks in job order go under "Use", installed or not. The rest go under "Optional".
 
 ## Shape of the proposal (step 7)
 
 ```
 Profile: <the one line from step 2>
 
-Use (installed picks, plus at most 5 to install):
+Set by your CLAUDE.md (not re-picked): <job (skill names); ...>
+
+Use (at most 5, installed or not):
 1. <skill names> — <jobs it fills> — <one-line reason tied to the profile> — installed | missing
 ...
-Optional (max 5, add any by name):
+Optional (add any by name):
 1. <skill names> — <jobs> — <reason> — installed | missing
 
 Why these picks:
@@ -134,7 +142,7 @@ From GitHub search (unvetted, read the repo before installing):
 Rules for the proposal:
 - Installed pick: skill names exactly as the session lists them (`superpowers:brainstorming` for a plugin install, `brainstorming` for a plain skill).
 - Missing pick: the repo as `owner/repo`.
-- The caps limit new installs; they are not targets. Picks the user adds on top are fine.
+- The cap on "Use" is a limit, not a target. Picks the user adds on top are fine.
 - Install commands cover every missing pick, Use and Optional, and come from the repo's README (`gh api repos/<owner/repo>/readme --jq .content | base64 -d`), never from memory. No README command, or no shell? Write `npx skills add <owner/repo>` and say it is the generic command.
 - Leave out any block with nothing in it.
 
@@ -153,7 +161,7 @@ Don't use here (overlap the picks above): <installed skill names (job); ...>
 <!-- pick-skills deps: <output of deps.mjs> -->
 ```
 
-One row per kind of task. Only approved picks, named as in the proposal. Leave out the "Don't use here" line when it is empty. No other rules, conventions or commands in this section.
+One row per kind of task. Only approved picks, named as in the proposal. Leave out the jobs set by the user's CLAUDE.md: those instructions already cover them. Leave out the "Don't use here" line when it is empty. No other rules, conventions or commands in this section.
 
 ## Picking well
 

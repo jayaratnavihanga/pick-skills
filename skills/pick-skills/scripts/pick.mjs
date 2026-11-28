@@ -81,12 +81,20 @@ function scoreCandidate(candidate, indexed, job, { dedicated, samePack, otherJob
 function compareRows(a, b) {
   return b.total - a.total
     || Number(b.installed) - Number(a.installed)
+    || Number(b.points.official > 0) - Number(a.points.official > 0)
     || b.score - a.score
     || a.name.localeCompare(b.name, 'en');
 }
 
 export function pickAll(input, index, now = new Date()) {
-  const jobs = jobOrder(input.jobs);
+  const lockedSkills = input.installed.filter((skill) => skill.locked === true);
+  const locked = [];
+  const jobs = [];
+  for (const job of jobOrder(input.jobs)) {
+    const names = lockedSkills.filter((skill) => skill.jobs.includes(job)).map(({ name }) => name);
+    if (names.length) locked.push({ job, names });
+    else jobs.push(job);
+  }
   const dropped = new Set(input.drop.map((repo) => repo.toLowerCase()));
   const installed = input.installed.filter((skill) => !dropped.has(skill.repo?.toLowerCase()));
   const indexedByRepo = new Map();
@@ -107,7 +115,7 @@ export function pickAll(input, index, now = new Date()) {
     return repo ? `repo:${repo.toLowerCase()}` : `skill:${name.toLowerCase()}`;
   };
 
-  const earlierPacks = new Set();
+  const earlierPacks = new Set(lockedSkills.map(packKey));
   const rows = new Map();
   const picks = [];
   const groups = new Map();
@@ -149,14 +157,15 @@ export function pickAll(input, index, now = new Date()) {
     rows.set(job, candidates);
     const winner = candidates.find((row) => row.installed || row.total >= MIN_TOTAL) ?? null;
     picks.push({ job, winner, best: candidates[0] ?? null });
-    for (const row of candidates) {
-      if (!row.installed || row === winner) continue;
-      if (!losingSkills.has(row.name)) losingSkills.set(row.name, { name: row.name, jobs: [] });
-      losingSkills.get(row.name).jobs.push(job);
-    }
     if (!winner) continue;
 
     const key = packKey(winner);
+    for (const row of candidates) {
+      if (!row.installed || row.total === winner.total || packKey(row) === key) continue;
+      if (!losingSkills.has(row.name)) losingSkills.set(row.name, { name: row.name, jobs: [] });
+      losingSkills.get(row.name).jobs.push(job);
+    }
+
     earlierPacks.add(key);
     const groupKey = `${winner.installed}:${key}`;
     if (!groups.has(groupKey)) {
@@ -168,18 +177,10 @@ export function pickAll(input, index, now = new Date()) {
     group.jobs.push(job);
   }
 
-  const use = [];
-  const optional = [];
-  let missingInUse = 0;
-  for (const pick of groups.values()) {
-    if (pick.installed || missingInUse < 5) {
-      use.push(pick);
-      if (!pick.installed) missingInUse++;
-    } else {
-      optional.push(pick);
-    }
-  }
-  return { rows, picks, use, optional, dontUse: [...losingSkills.values()] };
+  const grouped = [...groups.values()];
+  const use = grouped.slice(0, 5);
+  const optional = grouped.slice(5);
+  return { rows, picks, use, optional, dontUse: [...losingSkills.values()], locked };
 }
 
 const columns = [
@@ -193,6 +194,7 @@ function decidingColumn(winner, runner) {
   if (!runner) return 'Only candidate';
   if (winner.total === runner.total) {
     if (winner.installed !== runner.installed) return 'Installed (tie-break)';
+    if ((winner.points.official > 0) !== (runner.points.official > 0)) return 'Official vendor (tie-break)';
     if (winner.score !== runner.score) return 'Raw index score (tie-break)';
     return 'Name (tie-break)';
   }
@@ -250,6 +252,10 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
         if (winner) continue;
         const description = best ? `${best.name}, ${best.total}` : '—';
         console.log(`No strong skill for ${job} (best: ${description})`);
+      }
+      if (result.locked.length) {
+        const locked = result.locked.map(({ job, names }) => `${job} (${names.join(', ')})`);
+        console.log(`\nSet by your CLAUDE.md (not re-picked): ${locked.join('; ')}`);
       }
       for (const [label, picks] of [['Use', result.use], ['Optional', result.optional]]) {
         if (picks.length === 0) continue;

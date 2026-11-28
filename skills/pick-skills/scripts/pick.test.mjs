@@ -195,7 +195,7 @@ test('10. total ties break by installed status, raw index score, then name', () 
   ]);
 });
 
-test('11. Use takes the first five missing picks and Optional takes the rest', () => {
+test('11. Use takes the first five picks in job order, installed or not', () => {
   const jobs = Object.fromEntries(['coding-style', 'verify', 'review', 'debug', 'implement', 'plan', 'clarify']
     .map((job) => [job, [repo(`x/${job}`, { stars: 10_000, mentions: 2 })]]));
   const result = pick({ ...jobs, documents: [] }, {
@@ -203,9 +203,9 @@ test('11. Use takes the first five missing picks and Optional takes the rest', (
   });
 
   assert.deepEqual(result.use.map(({ name }) => name), [
-    'x/clarify', 'x/plan', 'x/implement', 'x/debug', 'x/review', 'docx',
+    'x/clarify', 'x/plan', 'x/implement', 'x/debug', 'x/review',
   ]);
-  assert.deepEqual(result.optional.map(({ name }) => name), ['x/verify', 'x/coding-style']);
+  assert.deepEqual(result.optional.map(({ name }) => name), ['x/verify', 'x/coding-style', 'docx']);
 });
 
 test('12. requests use canonical job order regardless of input order', () => {
@@ -265,4 +265,71 @@ test('13. Scoring table and minimum bar in SKILL.md match the picker', () => {
   const minimum = section.match(/^\*\*Minimum bar:\*\* a missing candidate needs a total of at least \*\*(\d+)\*\*/m);
   assert.ok(minimum, 'missing documented minimum');
   assert.equal(MIN_TOTAL, Number(minimum[1]));
+});
+
+test('14. locked skills keep their jobs out of the matrix and seed Same pack', (t) => {
+  const result = pick({ 'coding-style': [repo('x/style', { stars: 50_000, mentions: 2, dedicated: true })] }, {
+    order: ['coding-style', 'debug', 'review'],
+    installed: [
+      { name: 'karpathy-guidelines', jobs: ['coding-style'], locked: true },
+      { name: 'code-simplification', pack: 'addy', jobs: ['coding-style'] },
+      { name: 'superpowers:systematic-debugging', pack: 'superpowers', jobs: ['debug'], locked: true },
+      { name: 'superpowers:requesting-code-review', pack: 'superpowers', jobs: ['review'] },
+    ],
+  });
+  assert.deepEqual(result.locked, [
+    { job: 'debug', names: ['superpowers:systematic-debugging'] },
+    { job: 'coding-style', names: ['karpathy-guidelines'] },
+  ]);
+  assert.deepEqual(result.picks.map(({ job }) => job), ['review']);
+  assert.equal(result.picks[0].winner.points.samePack, 2);
+  assert.deepEqual(result.dontUse, []);
+
+  const allLocked = pick({}, { order: ['debug'], installed: [{ name: 'dbg', jobs: ['debug'], locked: true }] });
+  assert.deepEqual([allLocked.picks, allLocked.use, allLocked.optional], [[], [], []]);
+
+  const fixture = mkdtempSync(join(tmpdir(), 'pick-skills-'));
+  t.after(() => rmSync(fixture, { recursive: true }));
+  const scripts = join(fixture, 'scripts');
+  mkdirSync(scripts);
+  for (const file of ['pick.mjs', 'jobs.mjs']) {
+    copyFileSync(new URL(file, import.meta.url), join(scripts, file));
+  }
+  writeFileSync(join(fixture, 'index.json'), JSON.stringify({ generated: '2026-11-28', jobs: {} }));
+  const input = join(fixture, 'input.json');
+  writeFileSync(input, JSON.stringify({ jobs: ['debug'], installed: [{ name: 'dbg', jobs: ['debug'], locked: true }], drop: [] }));
+  const output = execFileSync(process.execPath, [join(scripts, 'pick.mjs'), input], { encoding: 'utf8' });
+  assert.match(output, /Set by your CLAUDE.md \(not re-picked\): debug \(dbg\)/);
+});
+
+test('15. tie-break losers and same-pack losers stay off Don\'t use here', () => {
+  const result = pick({ debug: [repo('x/big', { stars: 50_000 })] }, {
+    order: ['implement', 'debug', 'coding-style'],
+    installed: [
+      { name: 'alpha-skill', pack: 'p', jobs: ['implement'] },
+      { name: 'beta-skill', pack: 'p', jobs: ['implement'] },
+      { name: 'omega', repo: 'x/big', jobs: ['debug'] },
+      { name: 'other', jobs: ['debug'] },
+      { name: 'gamma', jobs: ['coding-style'] },
+      { name: 'delta', pack: 'q', jobs: ['coding-style'] },
+    ],
+  });
+  assert.deepEqual(result.picks.map(({ winner }) => [winner.name, winner.total]), [
+    ['alpha-skill', 4], ['omega', 6], ['delta', 4],
+  ]);
+  assert.deepEqual(result.dontUse, [{ name: 'other', jobs: ['debug'] }]);
+  assert.match(formatMatrix(result), /implement \| alpha-skill \(4\) \| beta-skill \(4\) \| Name \(tie-break\)/);
+});
+
+test('16. on real index rows the Supabase vendor beats golive on the tie, and wins outright without the MCP point', () => {
+  const golive = repo('mikehasa/golive-skill', { stars: 1621, commits90: 92, dedicated: true, score: 5.18 });
+  const supabase = repo('supabase/agent-skills', { stars: 3150, commits90: 3, dedicated: true, mcp: true, score: 3.6 });
+  const vercel = repo('vercel-labs/agent-skills', { stars: 35_066, mentions: 1, commits90: 9, dedicated: true, score: 7.04 });
+
+  const tied = pick({ 'stack:supabase': [golive, supabase], 'stack:vercel': [vercel, golive] });
+  assert.deepEqual(ranked(tied, 'stack:supabase'), [['supabase/agent-skills', 5], ['mikehasa/golive-skill', 5]]);
+  assert.match(formatMatrix(tied), /stack:supabase \| supabase\/agent-skills \(5\) \| mikehasa\/golive-skill \(5\) \| Official vendor \(tie-break\)/);
+
+  const hosted = pick({ 'stack:supabase': [golive, { ...supabase, mcp: false }], 'stack:vercel': [vercel, golive] });
+  assert.deepEqual(ranked(hosted, 'stack:supabase'), [['supabase/agent-skills', 6], ['mikehasa/golive-skill', 5]]);
 });
