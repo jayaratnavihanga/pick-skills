@@ -37,11 +37,12 @@ test('validFrontmatter requires both keys and accepts LF and CRLF', () => {
 test('assignJobs finds jobs and stack aliases without counting React Native as React', () => {
   assert.ok(assignJobs({ ...base, repo: 'x/systematic-debugging' }).includes('debug'));
 
-  const paymentJobs = assignJobs({ ...base, description: 'Stripe payments for Next.js' });
+  const paymentJobs = assignJobs({ ...base, repo: 'x/stripe-skills', topics: ['nextjs'] });
   assert.ok(paymentJobs.includes('stack:stripe'));
   assert.ok(paymentJobs.includes('stack:nextjs'));
+  assert.deepEqual(assignJobs({ ...base, description: 'Renderers for Vue, React and Svelte' }), []);
 
-  const mobileJobs = assignJobs({ ...base, description: 'React Native skills' });
+  const mobileJobs = assignJobs({ ...base, topics: ['react-native'] });
   assert.ok(mobileJobs.includes('stack:react-native'));
   assert.ok(!mobileJobs.includes('stack:react'));
 

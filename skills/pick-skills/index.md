@@ -6,45 +6,45 @@ Install any skill repo with `npx skills add <owner>/<repo>` unless its README sa
 
 ## clarify
 
-- `obra/superpowers`: An agentic skills framework & software development methodology that works. (★328641, +0/30d, 3 lists, last push 2026-11-28, ⚠ hooks)
-- `career-ops-hq/career-ops`: Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly (★85303, +0/30d, 1 lists, last push 2026-11-28, ⚠ hooks)
-- `EricJujianZou/rederive`: Explain code that AI wrote for you, in an interview or at work. An open source Claude Code skill that asks how you would build each part of  (★1814, +0/30d, 1 lists, last push 2026-11-19)
+- `obra/superpowers`: An agentic skills framework & software development methodology that works. (★328706, +0/30d, 3 lists, last push 2026-11-28, ⚠ hooks)
+- `Kayforkind/reimagine-it`: Kayforkind Content-Derived Design CLI. HTML in, standalone HTML out from the source's own nouns, dates, numbers, and colors. Not the reimagi (★218, +0/30d, 1 lists, last push 2026-11-21)
+- `orwa-mahmoud/nightshift`: Brainstorm, compare approaches, and agree on a plan and what evidence to collect. Run it as an autonomous shift with automatic recovery. Get (★535, +0/30d, 1 lists, last push 2026-11-28, ⚠ hooks)
 
 ## plan
 
-- `tt-a1i/archify`: Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and P (★101114, +0/30d, 2 lists, last push 2026-11-28)
-- `nicobailon/visual-explainer`: Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables, and project recaps (★11323, +0/30d, 1 lists, last push 2026-11-25)
-- `backnotprop/plannotator`: The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback  (★15483, +0/30d, 1 lists, last push 2026-11-28, ⚠ hooks)
+- `obra/superpowers`: An agentic skills framework & software development methodology that works. (★328706, +0/30d, 3 lists, last push 2026-11-28, ⚠ hooks)
+- `backnotprop/plannotator`: The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback  (★15491, +0/30d, 1 lists, last push 2026-11-28, ⚠ hooks)
+- `emotixco/claude-skills-founder`: Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your termin (★947, +0/30d, 1 lists, last push 2026-11-03)
 
 ## implement
 
+- `obra/superpowers`: An agentic skills framework & software development methodology that works. (★328706, +0/30d, 3 lists, last push 2026-11-28, ⚠ hooks)
 - `mikeyobrien/ralph-orchestrator`: An improved implementation of the Ralph Wiggum technique for autonomous AI agent orchestration (★3215, +0/30d, 1 lists, last push 2026-11-13)
-- `Gentleman-Programming/gentle-shell`: Gentle Shell is a Pi-native workspace for AI-assisted development, bringing parallel coding agents, live tasks, Git diffs, persistent memory (★3042, +0/30d, 0 lists, last push 2026-11-27)
 - `gotalab/cc-sdd`: Turn approved specs into long-running autonomous implementation. A minimal, adaptable SDD harness with Agent Skills for Claude Code, Codex,  (★3783, +0/30d, 0 lists, last push 2026-10-22)
 
 ## debug
 
-- `tt-a1i/archify`: Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and P (★101114, +0/30d, 2 lists, last push 2026-11-28)
+- `obra/superpowers`: An agentic skills framework & software development methodology that works. (★328706, +0/30d, 3 lists, last push 2026-11-28, ⚠ hooks)
 - `Continuum-AI-Corp/OrcaReplay`: OrcaReplay — Time travel for AI agents. Record, replay, fork, and debug any agent run with any model. Built by the OrcaRouter.ai team. (★1246, +0/30d, 2 lists, last push 2026-10-01, MCP)
-- `muratcankoylan/Agent-Skills-for-Context-Engineering`: A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when buildi (★18446, +0/30d, 1 lists, last push 2026-11-27)
+- `szymdzum/browser-debugger-cli`: Let Claude Code and other coding agents drive and debug Chrome from the shell. DOM, network, console and raw CDP as short commands, no scree (★187, +0/30d, 1 lists, last push 2026-11-27)
 
 ## review
 
-- `wanshuiyin/Auto-claude-code-research-in-sleep`: ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, an (★20037, +0/30d, 1 lists, last push 2026-11-27)
-- `nicobailon/visual-explainer`: Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables, and project recaps (★11323, +0/30d, 1 lists, last push 2026-11-25)
-- `alibaba/open-code-review`: Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precis (★56995, +0/30d, 0 lists, last push 2026-11-26)
+- `obra/superpowers`: An agentic skills framework & software development methodology that works. (★328706, +0/30d, 3 lists, last push 2026-11-28, ⚠ hooks)
+- `alibaba/open-code-review`: Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precis (★56999, +0/30d, 0 lists, last push 2026-11-26)
+- `backnotprop/plannotator`: The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback  (★15491, +0/30d, 1 lists, last push 2026-11-28, ⚠ hooks)
 
 ## verify
 
-- `cloudflare/security-audit-skill`: A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings (★79414, +0/30d, 1 lists, last push 2026-09-14)
-- `bitjaru/styleseed`: Open-source design-method engine for Claude Code, Codex & Cursor. One agent skill with 22 internal workflows for fixed design judgment, mult (★1070, +0/30d, 1 lists, last push 2026-11-28)
-- `prompt-security/clawsec`: A complete security skill suite for OpenClaw, Hermes, PicoClaw and NanoClaw agents (and variants). Protect your SOUL.md (etc') with drift de (★1138, +0/30d, 1 lists, last push 2026-11-28)
+- `obra/superpowers`: An agentic skills framework & software development methodology that works. (★328706, +0/30d, 3 lists, last push 2026-11-28, ⚠ hooks)
+- `vaibhavarora14/job-application-agent`: JobAppAgent: open-source AI job application agent (Agent Skill + CLI). Searches wide, matches one verified résumé, applies within your rules (★179, +0/30d, 1 lists, last push 2026-11-27)
+- `federicodeponte/opendraft`: The open-source agent system that writes research papers with verified citations. Every citation checked against Crossref, OpenAlex and Sema (★547, +0/30d, 1 lists, last push 2026-11-04)
 
 ## coding-style
 
-- `Egonex-AI/Understand-Anything`: Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. (★94775, +0/30d, 1 lists, last push 2026-11-25, ⚠ hooks)
-- `AgriciDaniel/claude-obsidian`: Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowled (★16804, +0/30d, 1 lists, last push 2026-10-25, ⚠ hooks)
-- `inkeep/open-knowledge`: Beautiful, AI-native markdown IDE and LLM wiki (★4920, +0/30d, 0 lists, last push 2026-11-28)
+- `Ar9av/obsidian-wiki`: Framework for AI agents to build and maintain a digital brain through Obsidian wiki Memory System for Agents (★3830, +0/30d, 0 lists, last push 2026-11-27)
+- `atomicstrata/llm-wiki-compiler`: The knowledge compiler. Raw sources in, interlinked wiki out. Inspired by Karpathy's LLM Wiki pattern. (★2283, +0/30d, 0 lists, last push 2026-11-28)
+- `eugeniughelbur/obsidian-second-brain`: Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbo (★5487, +0/30d, 0 lists, last push 2026-11-28, ⚠ hooks)
 
 ## domain-model
 
@@ -53,129 +53,126 @@ Install any skill repo with `npx skills add <owner>/<repo>` unless its README sa
 
 ## architecture
 
-- `tt-a1i/archify`: Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and P (★101114, +0/30d, 2 lists, last push 2026-11-28)
-- `Nanako0129/sepia`: De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build,  (★3972, +0/30d, 1 lists, last push 2026-11-25)
-- `muratcankoylan/Agent-Skills-for-Context-Engineering`: A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when buildi (★18446, +0/30d, 1 lists, last push 2026-11-27)
+- `muratcankoylan/Agent-Skills-for-Context-Engineering`: A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when buildi (★18445, +0/30d, 1 lists, last push 2026-11-27)
+- `topoteretes/cognee`: Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory with small models for free (★33681, +0/30d, 0 lists, last push 2026-11-28)
+- `Qiuner/birdview`: Stop letting AI code blind. Map the architecture before every change with Birdview. (★707, +0/30d, 1 lists, last push 2026-11-19)
 
 ## security
 
-- `morluto/rea`: Reverse engineer anything with agents, from app behavior down to native binaries. (★481598, +0/30d, 1 lists, last push 2026-11-28)
-- `NVIDIA/SkillSpector`: Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and s (★28000, +0/30d, 1 lists, last push 2026-11-25)
-- `affaan-m/ECC`: The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Code (★312103, +0/30d, 1 lists, last push 2026-11-23, ⚠ hooks, MCP)
+- `Tencent/AI-Infra-Guard`: A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skills Scan, MCP scan, AI Infra scan and LLM jailbreak evaluatio (★7793, +0/30d, 1 lists, last push 2026-11-27)
+- `reactive-resume/reactive-resume`: A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try (★46173, +0/30d, 0 lists, last push 2026-11-27)
+- `snyk/agent-scan`: Security scanner for AI agents, MCP servers and agent skills. (★3286, +0/30d, 1 lists, last push 2026-11-27, MCP)
 
 ## security-audit
 
-- `NVIDIA/SkillSpector`: Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and s (★28000, +0/30d, 1 lists, last push 2026-11-25)
+- `NVIDIA/SkillSpector`: Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and s (★28007, +0/30d, 1 lists, last push 2026-11-25)
 - `Tencent/AI-Infra-Guard`: A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skills Scan, MCP scan, AI Infra scan and LLM jailbreak evaluatio (★7793, +0/30d, 1 lists, last push 2026-11-27)
-- `conorbronsdon/avoid-ai-writing`: Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Code (★6395, +0/30d, 1 lists, last push 2026-11-24)
+- `cloudflare/security-audit-skill`: A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings (★79449, +0/30d, 1 lists, last push 2026-09-14)
 
 ## performance
 
-- `tw93/Mole`: 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps. (★76485, +0/30d, 1 lists, last push 2026-11-28)
-- `coreyhaines31/marketingskills`: Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering. (★63095, +0/30d, 1 lists, last push 2026-11-26)
-- `affaan-m/ECC`: The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Code (★312103, +0/30d, 1 lists, last push 2026-11-23, ⚠ hooks, MCP)
+- `JayPokale/Chisle`: Cut your AI coding agent's token bill on three axes: terse prose, YAGNI-first code, and tool-output compression. Claude Code, Pi, Cursor, Co (★1288, +0/30d, 1 lists, last push 2026-11-27)
+- `appeeky/aso-skills`: AI agent skills for App Store Optimization (ASO) and app marketing. Built for indie developers, app marketers, and growth teams who want Cur (★2338, +0/30d, 1 lists, last push 2026-11-24)
+- `aaron-he-zhu/aaron-marketing-skills`: 120 marketing skills as an AI marketing staff — plugin, portable skills, or an 8-bot team across 7 disciplines (narrative, SEO/GEO, social,  (★3209, +0/30d, 1 lists, last push 2026-11-28, ⚠ hooks)
 
 ## ui-design
 
-- `Leonxlnx/taste-skill`: Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages (★122473, +0/30d, 1 lists, last push 2026-11-26)
-- `nextlevelbuilder/ui-ux-pro-max-skill`: An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. (★155363, +0/30d, 1 lists, last push 2026-11-27, MCP)
-- `siteboon/claudecodeui`: Use Claude Code, OpenCode, Cursor CLI, and Codex on mobile and web with CloudCLI (aka Claude Code UI). CloudCLI is a free open source webui/ (★14816, +0/30d, 1 lists, last push 2026-11-27)
+- `Leonxlnx/taste-skill`: Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages (★122495, +0/30d, 1 lists, last push 2026-11-26)
+- `nextlevelbuilder/ui-ux-pro-max-skill`: An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. (★155397, +0/30d, 1 lists, last push 2026-11-27, MCP)
+- `ibelick/ui-skills`: Skills for Design Engineers (★11485, +0/30d, 1 lists, last push 2026-11-27)
 
 ## ui-art-direction
 
-- `Leonxlnx/taste-skill`: Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages (★122473, +0/30d, 1 lists, last push 2026-11-26)
-- `superdesigndev/superdesign-skill`: The design skill for Claude Code, Cursor and any coding agent. Stop shipping AI-slop UI: turn it into shippable, tasteful frontend. Install: (★1088, +0/30d, 1 lists, last push 2026-08-21)
-- `codeswithroh/tastemaker`: A Claude Code skill that grounds AI-generated UI in real reference images and a persistent per-developer taste profile, instead of generic A (★633, +0/30d, 0 lists, last push 2026-10-11)
+- `Leonxlnx/taste-skill`: Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages (★122495, +0/30d, 1 lists, last push 2026-11-26)
+- `superdesigndev/superdesign-skill`: The design skill for Claude Code, Cursor and any coding agent. Stop shipping AI-slop UI: turn it into shippable, tasteful frontend. Install: (★1089, +0/30d, 1 lists, last push 2026-08-21)
+- `codeswithroh/tastemaker`: A Claude Code skill that grounds AI-generated UI in real reference images and a persistent per-developer taste profile, instead of generic A (★634, +0/30d, 0 lists, last push 2026-10-11)
 
 ## ui-polish
 
-- `heygen-com/hyperframes`: Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTM (★91759, +0/30d, 1 lists, last push 2026-11-28, ⚠ hooks)
-- `elithril/blender-kiln`: Claude Code plugin: describe an object or show a photo, and Claude builds a clean 3D model in Blender, for games, the web, AR or 3D printing (★239, +0/30d, 2 lists, last push 2026-11-23, MCP)
-- `nexu-io/open-design`: The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, present (★109947, +0/30d, 0 lists, last push 2026-11-28, MCP)
+- `alchaincyf/huashu-design`: Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · (★31169, +0/30d, 0 lists, last push 2026-11-23)
+- `emilkowalski/skills`: Skills for Designers and Engineers. (★60734, +0/30d, 0 lists, last push 2026-11-15)
+- `pbakaus/impeccable`: The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. (★118303, +0/30d, 0 lists, last push 2026-11-28, ⚠ hooks)
 
 ## browser-tests
 
-- `heygen-com/hyperframes`: Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTM (★91759, +0/30d, 1 lists, last push 2026-11-28, ⚠ hooks)
 - `lackeyjb/playwright-skill`: General-purpose Playwright automation for coding agents (★3330, +0/30d, 2 lists, last push 2026-11-01)
 - `SawyerHood/dev-browser`: A Claude Skill to give your agent the ability to use a web browser (★6762, +0/30d, 1 lists, last push 2026-11-03)
+- `AbubakrChan/product-launch-motion`: Claude Code skill for Dribbble-level product launch videos from code. One shape that never cuts, springs, a cursor that drives every change, (★549, +0/30d, 1 lists, last push 2026-10-21)
 
 ## documents
 
-- `yusufkaraaslan/Skill_Seekers`: Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection (★15379, +0/30d, 2 lists, last push 2026-11-27, MCP)
-- `ZeKaiNie/universal-examprep-skill`: Exam Cram Coach · 跨会话记忆与讲义溯源防幻觉的极速备考教练 AI exam-prep tutor for Claude Code, Cursor, Codex, Antigravity: teaches from slides with page citatio (★403, +0/30d, 2 lists, last push 2026-11-28)
-- `AgriciDaniel/claude-seo`: Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighth (★32956, +0/30d, 1 lists, last push 2026-11-26, ⚠ hooks)
+- `chrisryugj/kordoc`: 📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 Korean docume (★3163, +0/30d, 1 lists, last push 2026-11-28)
+- `virgiliojr94/book-to-skill`: Turn any technical book PDF into a Claude Code skill — ready to study, reference, and use while you work. (★39198, +0/30d, 0 lists, last push 2026-11-24)
+- `deusyu/translate-book`: An Agent Skill for Claude Code, Codex, Cursor, OpenClaw and other Agent Skills–compatible agents that translates entire books (PDF/DOCX/EPUB (★2488, +0/30d, 1 lists, last push 2026-11-28)
 
 ## diagrams
 
-- `tt-a1i/archify`: Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and P (★101114, +0/30d, 2 lists, last push 2026-11-28)
-- `cathrynlavery/diagram-design`: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML (★74656, +0/30d, 1 lists, last push 2026-11-26)
-- `QingYunA/answer-me-with-html`: Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。 (★6705, +0/30d, 1 lists, last push 2026-11-25)
+- `tt-a1i/archify`: Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and P (★101144, +0/30d, 2 lists, last push 2026-11-28)
+- `cathrynlavery/diagram-design`: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML (★74706, +0/30d, 1 lists, last push 2026-11-26)
+- `nicobailon/visual-explainer`: Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables, and project recaps (★11323, +0/30d, 1 lists, last push 2026-11-25)
 
 ## codebase-map
 
-- `tt-a1i/archify`: Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and P (★101114, +0/30d, 2 lists, last push 2026-11-28)
-- `Egonex-AI/Understand-Anything`: Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. (★94775, +0/30d, 1 lists, last push 2026-11-25, ⚠ hooks)
-- `AgriciDaniel/claude-obsidian`: Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowled (★16804, +0/30d, 1 lists, last push 2026-10-25, ⚠ hooks)
+- `tt-a1i/archify`: Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and P (★101144, +0/30d, 2 lists, last push 2026-11-28)
+- `Egonex-AI/Understand-Anything`: Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. (★94780, +0/30d, 1 lists, last push 2026-11-25, ⚠ hooks)
+- `oliver-zehentleitner/keep-the-why`: The why layer of repo-native project memory: the reasoning behind a codebase as Markdown in the repo, versioned by Git, for coding agents an (★240, +0/30d, 1 lists, last push 2026-11-27)
 
 ## cost
 
-- `JuliusBrussee/caveman`: why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original reco (★123411, +0/30d, 1 lists, last push 2026-11-28, ⚠ hooks)
-- `conorluddy/ios-simulator-skill`: XCode CLI & Simulator Skill. Progressive disclosure of output. Minimises context & token use. Lets AI agents build, run sim & drive iOS apps (★1343, +0/30d, 2 lists, last push 2026-11-08)
-- `getagentseal/codeburn`: Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, (★11938, +0/30d, 1 lists, last push 2026-11-27, MCP)
+- `JuliusBrussee/caveman`: why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original reco (★123430, +0/30d, 1 lists, last push 2026-11-28, ⚠ hooks)
+- `getagentseal/codeburn`: Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, (★11937, +0/30d, 1 lists, last push 2026-11-27, MCP)
+- `foryourhealth111-pixel/Vibe-Skills`: Intelligent Skill routing and workflow orchestration for AI agents — +21.12 pp reward, −29.6% tokens on SkillsBench with DeepSeekV4Flash-VE. (★3856, +0/30d, 1 lists, last push 2026-11-09)
 
 ## stack:angular
 
-- `Simon-He95/markstream-vue`: Multi-framework streaming Markdown renderers for AI apps: Vue/Nuxt, React/Next.js, Octane, SolidJS, Svelte, Angular, and Vue 2. Mermaid, KaT (★3063, +0/30d, 1 lists, last push 2026-11-27)
-- `richnologies/ngx-stripe`: Stripe for Angular: standalone components for Payment Element, Express Checkout and every Stripe Element, plus an Observable wrapper around  (★244, +0/30d, 0 lists, last push 2026-11-23)
+- `angular/skills`: No description. (★738, +0/30d, 1 lists, last push 2026-11-25)
 - `cometchat/cometchat-skills`: Add CometChat chat & messaging and voice & video calls to any React, Next.js, React Native, Angular, Android, iOS, or Flutter project throug (★182, +0/30d, 0 lists, last push 2026-11-13, MCP)
 
 ## stack:aws
 
 - `zxkane/aws-skills`: Claude Code plugins and agent skills for AWS development — IaC(CDK/SST), serverless, cost ops, and Bedrock AgentCore (★380, +0/30d, 2 lists, last push 2026-06-15)
-- `sparklabx/drawio-ai-kit`: Teach your AI to draw correct, beautiful draw.io diagrams — declarative layout engine, ground-truth stencils, structural validator, vision s (★669, +0/30d, 0 lists, last push 2026-10-12)
 - `modulestf/modulestf`: Agent skills for Claude Code and Codex that review, change and create reusable Terraform modules by the rules of terraform-aws-modules. (★384, +0/30d, 0 lists, last push 2026-11-28)
+- `itsmostafa/aws-agent-skills`: AWS Skills for Agents (★1174, +0/30d, 0 lists, last push 2026-11-23)
 
 ## stack:azure
 
-- `sanjay3290/ai-skills`: 24 cross-platform agent skills for Claude Code, Cursor, Codex & Gemini CLI — databases, messaging, research, TTS, DevOps, and Google Workspa (★459, +0/30d, 2 lists, last push 2026-11-02)
-- `sparklabx/drawio-ai-kit`: Teach your AI to draw correct, beautiful draw.io diagrams — declarative layout engine, ground-truth stencils, structural validator, vision s (★669, +0/30d, 0 lists, last push 2026-10-12)
 - `microsoft/skills`: Skills, MCP servers, Custom Agents, Agents.md for SDKs to ground Coding Agents (★3256, +0/30d, 0 lists, last push 2026-11-27, ⚠ hooks, MCP)
+- `MicrosoftDocs/Agent-Skills`: Curated Agent Skills for Microsoft & Azure – giving AI coding assistants structured, real-time expertise from Microsoft Learn docs. (★824, +0/30d, 0 lists, last push 2026-11-09)
+- `microsoft/azure-skills`: Official agent plugin providing skills and MCP server configurations for Azure scenarios. (★1682, +0/30d, 0 lists, last push 2026-11-27, ⚠ hooks, MCP)
 
 ## stack:cloudflare
 
-- `mikehasa/golive-skill`: Take your agent-built product live: hosting, database, domain, email, payments — on your own accounts. Open-source Agent Skill + zero-depend (★1629, +0/30d, 0 lists, last push 2026-10-11)
-- `AgenticsWorks/AgentPeerChat`: Private messaging for your AI agents. Free to self-host on Cloudflare. Direct chats, groups and a durable inbox. (★174, +0/30d, 0 lists, last push 2026-11-05)
-- `ethanplusai/astro-conversion-kit`: Agent Skills that convert a WordPress site (or any live site) into a static Astro site with URL, SEO, content and pixel parity, then take it (★140, +0/30d, 0 lists, last push 2026-10-31)
+- `mikehasa/golive-skill`: Take your agent-built product live: hosting, database, domain, email, payments — on your own accounts. Open-source Agent Skill + zero-depend (★1620, +0/30d, 0 lists, last push 2026-10-11)
+- `cloudflare/skills`: Skills for teaching agents how to build on Cloudflare. (★3499, +0/30d, 0 lists, last push 2026-11-25, MCP)
+- `jezweb/claude-skills`: Skills for Claude Code CLI such as full stack dev Cloudflare, React, Tailwind v4, and AI integrations. (★1132, +0/30d, 0 lists, last push 2026-10-09)
 
 ## stack:dotnet
 
 - `dotnet/skills`: Repository for skills to assist AI coding agents with .NET and C# (★6389, +0/30d, 0 lists, last push 2026-11-27)
-- `qdrant/skills`: Agent skills for Qdrant vector search: scaling, performance optimization, search quality, monitoring, deployment, model migration, version u (★270, +0/30d, 1 lists, last push 2026-11-26, MCP)
-- `LeanMeanCleanApps/CleanMinimalApi`: A dotnet new template for an ASP.NET Core Minimal API built with a streamlined Clean Architecture on .NET 10. (★401, +0/30d, 0 lists, last push 2026-11-25)
 
 ## stack:expo
 
 - `software-mansion/argent`: MCP server for AI agents to control, debug and profile iOS simulators, Android emulators, MacOS apps and TVs. Made by Software Mansion. (★3263, +0/30d, 0 lists, last push 2026-11-28)
-- `erkamyaman/unslop-anything`: Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, an (★467, +0/30d, 0 lists, last push 2026-11-28)
-- `Appllama/appllama-skills`: A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-quality mobile screens. (★5692, +0/30d, 0 lists, last push 2026-11-21, MCP)
+- `expo/skills`: A collection of AI agent skills for working with Expo projects and Expo Application Services (★4251, +0/30d, 0 lists, last push 2026-11-27, MCP)
+- `ExpoKit/ExpoKit`: Copy-paste UI components, screens and charts for Expo. (★151, +0/30d, 0 lists, last push 2026-11-26, MCP)
 
 ## stack:fastapi
 
-- `datamodel-code-generator/datamodel-code-generator`: Generate Pydantic v2 models, dataclasses, TypedDict, and msgspec.Struct from OpenAPI, JSON Schema, GraphQL, Avro, Protobuf, and raw JSON/YAM (★4066, +0/30d, 0 lists, last push 2026-11-28)
-- `Shy2593666979/AgentChat`: AgentChat 是一个基于 LLM 的智能体交流平台，内置默认 Agent 并支持用户自定义 Agent。通过多轮对话和任务协作，Agent 可以理解并协助完成复杂任务。项目集成 LangChain、Function Call、MCP 协议、RAG、Memory、HITL、S (★939, +0/30d, 0 lists, last push 2026-10-17)
-- `cuic19053-hue/stardust-agent`: 大学生申报材料（申报书、申请书、商业计划书、实践报告、个人陈述）一站式工作台。Stardust Agent 基于 Python 和 FastAPI，支持工具调用、RAG、Ollama 与 OpenAI 兼容模型，提供逐章编辑和 Word 导出。 (★177, +0/30d, 0 lists, last push 2026-11-28)
+- `dodo-reach/hermes-link-curator`: Hermes profile pack for archiving and browsing curated links + web dashboard app (★146, +0/30d, 0 lists, last push 2026-06-06)
+
+## stack:firebase
+
+- `firebase/agent-skills`: Agent Skills for Firebase (★533, +0/30d, 0 lists, last push 2026-11-09, MCP)
 
 ## stack:flutter
 
-- `erkamyaman/unslop-anything`: Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, an (★467, +0/30d, 0 lists, last push 2026-11-28)
-- `Odevio/Odevio-CLI`: Build, sign and publish iOS apps from any OS - no Mac, no Xcode. Driven by your AI agent (★426, +0/30d, 0 lists, last push 2026-11-20)
-- `evanca/flutter-ai-rules`: Flutter AI Skills and Rules for Claude, Codex, Cursor, and Other AI-Powered IDEs (★676, +0/30d, 0 lists, last push 2026-11-12)
+- `Odevio/Odevio-CLI`: Build, sign and publish iOS apps from any OS - no Mac, no Xcode. Driven by your AI agent (★425, +0/30d, 0 lists, last push 2026-11-20)
+- `flutter/agent-plugins`: No description. (★3219, +0/30d, 0 lists, last push 2026-11-19, ⚠ hooks)
+- `evanca/flutter-ai-rules`: Flutter AI Skills and Rules for Claude, Codex, Cursor, and Other AI-Powered IDEs (★675, +0/30d, 0 lists, last push 2026-11-12)
 
 ## stack:gcp
 
-- `sparklabx/drawio-ai-kit`: Teach your AI to draw correct, beautiful draw.io diagrams — declarative layout engine, ground-truth stencils, structural validator, vision s (★669, +0/30d, 0 lists, last push 2026-10-12)
-- `useapi/google-flow-api`: Node.js and Python examples for the third-party Google Flow API by useapi.net: Veo 3.1, Omni 1.2 and Omni 1.1 Flash video with extend, Nano  (★112, +0/30d, 0 lists, last push 2026-11-27)
-- `LukasNiessen/terrashark`: Terraform Skill for Claude Code and Codex. LLMs hallucinate a lot with Terraform - TerraShark fixes this. It eliminates hallucinations, is d (★534, +0/30d, 0 lists, last push 2026-11-23)
+- `google/skills`: Agent Skills for Google products and technologies (★24973, +0/30d, 1 lists, last push 2026-11-27, MCP)
 
 ## stack:laravel
 
@@ -183,23 +180,23 @@ Install any skill repo with `npx skills add <owner>/<repo>` unless its README sa
 
 ## stack:mongodb
 
-- `ystemsrx/sql-to-ER`: 【在线免费使用】 简单快速将SQL或DBML转换为美观的ER图（支持 Agent Skill）/ The best SQL to ER Diagram converter (Support Agent Skill). (★196, +0/30d, 0 lists, last push 2026-10-31)
+- `mongodb/agent-skills`: Use the official MongoDB Skills with your favorite coding agent to build faster. (★209, +0/30d, 0 lists, last push 2026-11-27)
 
 ## stack:netlify
 
-- `mikehasa/golive-skill`: Take your agent-built product live: hosting, database, domain, email, payments — on your own accounts. Open-source Agent Skill + zero-depend (★1629, +0/30d, 0 lists, last push 2026-10-11)
+- `mikehasa/golive-skill`: Take your agent-built product live: hosting, database, domain, email, payments — on your own accounts. Open-source Agent Skill + zero-depend (★1620, +0/30d, 0 lists, last push 2026-10-11)
 
 ## stack:nextjs
 
-- `Simon-He95/markstream-vue`: Multi-framework streaming Markdown renderers for AI apps: Vue/Nuxt, React/Next.js, Octane, SolidJS, Svelte, Angular, and Vue 2. Mermaid, KaT (★3063, +0/30d, 1 lists, last push 2026-11-27)
-- `bitjaru/styleseed`: Open-source design-method engine for Claude Code, Codex & Cursor. One agent skill with 22 internal workflows for fixed design judgment, mult (★1070, +0/30d, 1 lists, last push 2026-11-28)
-- `datopian/portaljs`: 🌀 AI-native framework for building data portals. Scaffold a full portal from a brief and load datasets in minutes with agentic skills — any  (★2372, +0/30d, 0 lists, last push 2026-10-28)
+- `vercel-labs/agent-skills`: Vercel's official collection of agent skills (★35067, +0/30d, 1 lists, last push 2026-11-20)
+- `juliobsz/skills`: An agent skill that builds award-caliber websites from one line (★1437, +0/30d, 0 lists, last push 2026-10-26)
+- `raintree-technology/hig-doctor`: Apple HIG reference and cross-framework UI audit tooling for agents. (★159, +0/30d, 1 lists, last push 2026-11-17, MCP)
 
 ## stack:postgres
 
-- `sanjay3290/ai-skills`: 24 cross-platform agent skills for Claude Code, Cursor, Codex & Gemini CLI — databases, messaging, research, TTS, DevOps, and Google Workspa (★459, +0/30d, 2 lists, last push 2026-11-02)
-- `activeloopai/hivemind`: Hivemind turns your traces into reusable skills across agents (★1661, +0/30d, 1 lists, last push 2026-11-11, ⚠ hooks)
 - `timescale/pg-aiguide`: MCP server and Claude plugin for Postgres skills and documentation. Helps AI coding tools generate better PostgreSQL code. (★1889, +0/30d, 0 lists, last push 2026-11-26)
+- `galiprandi/job-seeker`: Automate your job search with your favorite coding agent. Skills, guides, and scripts that any agent (Devin, Claude, Cursor, opencode) consu (★147, +0/30d, 0 lists, last push 2026-11-23)
+- `supabase/agent-skills`: Agent Skills to help developers using AI agents with Supabase (★3150, +0/30d, 0 lists, last push 2026-11-12, MCP)
 
 ## stack:rails
 
@@ -207,15 +204,15 @@ Install any skill repo with `npx skills add <owner>/<repo>` unless its README sa
 
 ## stack:react
 
-- `morluto/rea`: Reverse engineer anything with agents, from app behavior down to native binaries. (★481598, +0/30d, 1 lists, last push 2026-11-28)
-- `nextlevelbuilder/ui-ux-pro-max-skill`: An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. (★155363, +0/30d, 1 lists, last push 2026-11-27, MCP)
-- `siteboon/claudecodeui`: Use Claude Code, OpenCode, Cursor CLI, and Codex on mobile and web with CloudCLI (aka Claude Code UI). CloudCLI is a free open source webui/ (★14816, +0/30d, 1 lists, last push 2026-11-27)
+- `vercel-labs/agent-skills`: Vercel's official collection of agent skills (★35067, +0/30d, 1 lists, last push 2026-11-20)
+- `reactive-resume/reactive-resume`: A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try (★46173, +0/30d, 0 lists, last push 2026-11-27)
+- `MartinDelophy/ai-video-editor`: Open-source, local-first video editor where creators and AI agents edit the same real timeline. (★1016, +0/30d, 1 lists, last push 2026-11-28)
 
 ## stack:react-native
 
 - `software-mansion/argent`: MCP server for AI agents to control, debug and profile iOS simulators, Android emulators, MacOS apps and TVs. Made by Software Mansion. (★3263, +0/30d, 0 lists, last push 2026-11-28)
-- `erkamyaman/unslop-anything`: Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, an (★467, +0/30d, 0 lists, last push 2026-11-28)
-- `Appllama/appllama-skills`: A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-quality mobile screens. (★5692, +0/30d, 0 lists, last push 2026-11-21, MCP)
+- `expo/skills`: A collection of AI agent skills for working with Expo projects and Expo Application Services (★4251, +0/30d, 0 lists, last push 2026-11-27, MCP)
+- `ExpoKit/ExpoKit`: Copy-paste UI components, screens and charts for Expo. (★151, +0/30d, 0 lists, last push 2026-11-26, MCP)
 
 ## stack:redis
 
@@ -223,53 +220,43 @@ Install any skill repo with `npx skills add <owner>/<repo>` unless its README sa
 
 ## stack:shopify
 
-- `feichanggege/ecommerce-visual-copywriting-skill`: 电商视觉文案设计SOP Skill - 让电商设计小白也能一键做出5年资深设计经验的商品图片.兼容 Claude / Codex / Cursor / Workbuddy 等 SKILL.md Agent. AI-powered e-commerce visual strateg (★1528, +0/30d, 0 lists, last push 2026-10-30)
 - `hookdeck/webhook-skills`: Webhook integration skills for AI coding agents (Claude Code, Cursor, Copilot). Step-by-step guidance for setting up webhook receivers, sign (★104, +0/30d, 0 lists, last push 2026-11-27)
-- `kangise/ecommerce-ai-skills`: Cross-border e-commerce AI knowledge base, read by people and installed by agents: 69 trilingual guides, 878 prompts, a 100-entity / 322-con (★124, +0/30d, 0 lists, last push 2026-11-23)
+- `motiful/product-shots`: Open-source Claude Code skills that turn one product photo into a full set of e-commerce visuals — main images, A+ detail pages, multi-angle (★160, +0/30d, 0 lists, last push 2026-06-08)
 
 ## stack:stripe
 
-- `richnologies/ngx-stripe`: Stripe for Angular: standalone components for Payment Element, Express Checkout and every Stripe Element, plus an Observable wrapper around  (★244, +0/30d, 0 lists, last push 2026-11-23)
 - `hookdeck/webhook-skills`: Webhook integration skills for AI coding agents (Claude Code, Cursor, Copilot). Step-by-step guidance for setting up webhook receivers, sign (★104, +0/30d, 0 lists, last push 2026-11-27)
-- `Akxan/ppt-agent-skill`: 🎨 World-class AI presentation generator · 26 styles · 18 charts · benchmarked against Linear/Anthropic/Stripe/Apple/NYT — a Claude Code Skil (★234, +0/30d, 0 lists, last push 2026-11-18)
+- `stripe/ai`: One-stop shop for building AI-powered products and businesses with Stripe. (★2101, +0/30d, 0 lists, last push 2026-11-25, ⚠ hooks, MCP)
 
 ## stack:supabase
 
-- `mikehasa/golive-skill`: Take your agent-built product live: hosting, database, domain, email, payments — on your own accounts. Open-source Agent Skill + zero-depend (★1629, +0/30d, 0 lists, last push 2026-10-11)
-- `Leon-Drq/openagentskill`: The skill layer for AI agents: npm for AI Agent Skills. (★373, +0/30d, 0 lists, last push 2026-11-25)
-- `TechNomadCode/AI-Product-Development-Toolkit`: Plan, build and launch products with AI: guided planning prompts, an AI App Starter for Next.js, Supabase and Vercel, and agent configuratio (★1066, +0/30d, 0 lists, last push 2026-10-17)
-
-## stack:svelte
-
-- `Simon-He95/markstream-vue`: Multi-framework streaming Markdown renderers for AI apps: Vue/Nuxt, React/Next.js, Octane, SolidJS, Svelte, Angular, and Vue 2. Mermaid, KaT (★3063, +0/30d, 1 lists, last push 2026-11-27)
-- `tinyplex/tinybase`: A reactive data store & sync engine. (★5221, +0/30d, 0 lists, last push 2026-11-18)
-- `AgnosticUI/agnosticui`: AgnosticUI Local (v2) is a CLI-based UI component library that copies components directly into your project. Works with AI tools, agent-driv (★831, +0/30d, 0 lists, last push 2026-11-27)
+- `mikehasa/golive-skill`: Take your agent-built product live: hosting, database, domain, email, payments — on your own accounts. Open-source Agent Skill + zero-depend (★1620, +0/30d, 0 lists, last push 2026-10-11)
+- `supabase/agent-skills`: Agent Skills to help developers using AI agents with Supabase (★3150, +0/30d, 0 lists, last push 2026-11-12, MCP)
 
 ## stack:swift
 
-- `daveebbelaar/bama`: BAMA: Build Any Mac App. Agent skills to research, clone, design, build, optimize, and test native macOS apps with Swift and SwiftUI. (★1994, +0/30d, 0 lists, last push 2026-11-05)
-- `Sushegaad/Claude-Skills-Governance-Risk-and-Compliance`: Claude Skills for Governance, Risk, & Compliance (GRC): Expert-level compliance guidance for ISO 27001, SOC 2, FedRAMP, GDPR, HIPAA, NIST CS (★1112, +0/30d, 0 lists, last push 2026-11-15)
+- `conorluddy/ios-simulator-skill`: XCode CLI & Simulator Skill. Progressive disclosure of output. Minimises context & token use. Lets AI agents build, run sim & drive iOS apps (★1343, +0/30d, 2 lists, last push 2026-11-08)
+- `daveebbelaar/bama`: BAMA: Build Any Mac App. Agent skills to research, clone, design, build, optimize, and test native macOS apps with Swift and SwiftUI. (★1995, +0/30d, 0 lists, last push 2026-11-05)
 - `signerlabs/ShipSwift`: Agent skills and an AI-native SwiftUI component library for iOS apps: animations, Metal shaders, charts, components and full-stack modules y (★3282, +0/30d, 0 lists, last push 2026-11-12)
 
 ## stack:terraform
 
-- `Agents365-ai/drawio-skill`: Agent skill that turns natural language, code, Terraform/K8s, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL sources into editable, tested dra (★10968, +0/30d, 0 lists, last push 2026-11-26)
 - `modulestf/modulestf`: Agent skills for Claude Code and Codex that review, change and create reusable Terraform modules by the rules of terraform-aws-modules. (★384, +0/30d, 0 lists, last push 2026-11-28)
 - `LukasNiessen/terrashark`: Terraform Skill for Claude Code and Codex. LLMs hallucinate a lot with Terraform - TerraShark fixes this. It eliminates hallucinations, is d (★534, +0/30d, 0 lists, last push 2026-11-23)
+- `hashicorp/agent-skills`: A collection of Agent skills and Claude Code plugins for HashiCorp products. (★942, +0/30d, 0 lists, last push 2026-11-04)
 
 ## stack:vercel
 
-- `mikehasa/golive-skill`: Take your agent-built product live: hosting, database, domain, email, payments — on your own accounts. Open-source Agent Skill + zero-depend (★1629, +0/30d, 0 lists, last push 2026-10-11)
-- `Leon-Drq/openagentskill`: The skill layer for AI agents: npm for AI Agent Skills. (★373, +0/30d, 0 lists, last push 2026-11-25)
-- `TechNomadCode/AI-Product-Development-Toolkit`: Plan, build and launch products with AI: guided planning prompts, an AI App Starter for Next.js, Supabase and Vercel, and agent configuratio (★1066, +0/30d, 0 lists, last push 2026-10-17)
+- `vercel-labs/agent-skills`: Vercel's official collection of agent skills (★35067, +0/30d, 1 lists, last push 2026-11-20)
+- `mikehasa/golive-skill`: Take your agent-built product live: hosting, database, domain, email, payments — on your own accounts. Open-source Agent Skill + zero-depend (★1620, +0/30d, 0 lists, last push 2026-10-11)
 
 ## stack:vue
 
-- `Simon-He95/markstream-vue`: Multi-framework streaming Markdown renderers for AI apps: Vue/Nuxt, React/Next.js, Octane, SolidJS, Svelte, Angular, and Vue 2. Mermaid, KaT (★3063, +0/30d, 1 lists, last push 2026-11-27)
-- `YunYouJun/valaxy`: 🌌 为表达而生的静态博客框架 · A static blog framework for your voice. Vue 3 + Vite, AI-ready (Skills / MCP / llms.txt) (★1131, +0/30d, 0 lists, last push 2026-11-26)
-- `AgnosticUI/agnosticui`: AgnosticUI Local (v2) is a CLI-based UI component library that copies components directly into your project. Works with AI tools, agent-driv (★831, +0/30d, 0 lists, last push 2026-11-27)
+- `w8123/EnterpriseAgentFramework`: ReachAI企业级智能体开发平台：快速、安全完成已有业务系统智能化改造，让 AI 在 OA、ERP、CRM 等原系统中查数据、填表单、办业务。ReachAI: Quickly and securely bring AI to existing enterprise system (★1069, +0/30d, 0 lists, last push 2026-11-23)
+- `vueuse/skills`: Agent Skills for VueUse (★410, +0/30d, 0 lists, last push 2026-11-25)
 
 ## stack:wordpress
 
+- `WordPress/agent-skills`: Expert-level WordPress knowledge for AI coding assistants - blocks, themes, plugins, and best practices (★2412, +0/30d, 0 lists, last push 2026-11-25)
 - `ethanplusai/astro-conversion-kit`: Agent Skills that convert a WordPress site (or any live site) into a static Astro site with URL, SEO, content and pixel parity, then take it (★140, +0/30d, 0 lists, last push 2026-10-31)
 - `amElnagdy/guard-skills`: Guard skills for coding agents, quality gates that catch AI-generated failure modes in code, tests, and docs (★1324, +0/30d, 0 lists, last push 2026-11-24)

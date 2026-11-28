@@ -12,7 +12,7 @@ const dayMs = 24 * 60 * 60 * 1000;
 const starsFile = new URL('../data/stars.json', import.meta.url);
 const indexFile = new URL('../skills/pick-skills/index.md', import.meta.url);
 
-function gh(args, optional = false) {
+function gh(args, optional = false, attempt = 1) {
   let output;
   try {
     output = execFileSync('gh', ['api', ...args], {
@@ -20,6 +20,8 @@ function gh(args, optional = false) {
     });
   } catch (error) {
     const detail = error.stderr?.trim() || error.message;
+    // Network drops (no HTTP status) are retried twice; HTTP errors are not.
+    if (attempt < 3 && !/\bHTTP \d{3}\b/.test(detail)) return gh(args, optional, attempt + 1);
     const rateLimited = /rate limit|\bHTTP 429\b/i.test(detail);
     if (optional && !rateLimited && /\bHTTP (403|404|409|451)\b/.test(detail)) return null;
     throw new Error(`${args[0]}: ${detail}`);
@@ -46,11 +48,14 @@ function lookupMany(repos) {
       return `r${j}:repository(owner:${JSON.stringify(owner)},name:${JSON.stringify(name)}){nameWithOwner owner{login} description stargazerCount pushedAt isArchived isFork licenseInfo{spdxId} repositoryTopics(first:20){nodes{topic{name}}}}`;
     }).join(' ') + '}';
     let res;
-    try {
-      res = execFileSync('gh', ['api', 'graphql', '-f', `query=${query}`], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 16 * 1024 * 1024 });
-    } catch (error) {
-      res = error.stdout; // missing repos come back as partial data plus errors
-      if (!res) throw new Error(`graphql: ${error.stderr?.trim() || error.message}`);
+    for (let attempt = 1; !res; attempt++) {
+      try {
+        res = execFileSync('gh', ['api', 'graphql', '-f', `query=${query}`], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 16 * 1024 * 1024 });
+      } catch (error) {
+        res = error.stdout; // missing repos come back as partial data plus errors
+        // Empty stdout means a network drop: retry twice, like gh().
+        if (!res && attempt >= 3) throw new Error(`graphql: ${error.stderr?.trim() || error.message}`);
+      }
     }
     const data = JSON.parse(res).data || {};
     chunk.forEach((repo, j) => {
@@ -167,7 +172,9 @@ function main() {
   const preliminary = [];
 
   for (const { row, excluded, overrideJobs } of rows) {
-    if (excluded || metadataGate(row, now)) continue;
+    // Hand-picked overrides skip only the license gate (official vendor repos often ship without one).
+    const reason = metadataGate(row, now);
+    if (excluded || (reason && !(overrideJobs && reason === 'no license'))) continue;
     stars[row.repo] = row.stars;
 
     const jobs = overrideJobs ?? assignJobs(row);

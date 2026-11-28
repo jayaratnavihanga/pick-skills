@@ -67,8 +67,10 @@ export function assignJobs(r) {
   const name = r.repo.split('/')[1].replace(/[-_]/g, ' ');
   const text = `${name} ${r.description ?? ''} ${r.topics.join(' ')}`.toLowerCase();
   const jobs = JOBS.filter((job) => jobPatterns[job].test(text));
+  // Stacks only from name and topics: descriptions list every framework a tool touches.
+  const stackText = `${name} ${r.topics.join(' ')}`.toLowerCase();
   for (const [term, pattern] of stackPatterns) {
-    if (pattern.test(text)) jobs.push(`stack:${term}`);
+    if (pattern.test(stackText)) jobs.push(`stack:${term}`);
   }
   return jobs;
 }
