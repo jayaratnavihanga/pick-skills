@@ -5,7 +5,8 @@ import { pathToFileURL } from 'node:url';
 import { promisify } from 'node:util';
 import { contentFlags } from '../skills/pick-skills/scripts/inspect-repos.mjs';
 import {
-  assignJobs, growth30, linkedRepos, metadataGate, renderIndex, score, topPerJob, validFrontmatter,
+  assignJobs, dedicatedJobs, growth30, linkedRepos, metadataGate, renderIndex, score, topPerJob,
+  validFrontmatter,
 } from './curate.mjs';
 
 const topics = ['agent-skills', 'claude-skills', 'claude-code-skills'];
@@ -13,6 +14,7 @@ const starBands = ['100..300', '301..1000', '>1000'];
 const dayMs = 24 * 60 * 60 * 1000;
 const starsFile = new URL('../data/stars.json', import.meta.url);
 const indexFile = new URL('../skills/pick-skills/index.md', import.meta.url);
+const jsonIndexFile = new URL('../skills/pick-skills/index.json', import.meta.url);
 const execFileAsync = promisify(execFile);
 const ghOptions = { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 16 * 1024 * 1024 };
 
@@ -212,18 +214,27 @@ async function main() {
     const jobs = overrideJobs ?? assignJobs(row);
     if (!jobs.length) continue;
     row.growth = growth30(row.repo, row.stars, history, now);
-    preliminary.push({ ...row, jobs, score: score(row) });
+    preliminary.push({ ...row, jobs, overrideJobs, score: score(row) });
   }
 
   const shortlisted = new Set([...topPerJob(preliminary, 6).values()].flat());
   const inspected = (await mapLimit([...shortlisted], 8, (row) => inspectCandidate(row, commitsSince))).filter(Boolean);
   const byJob = topPerJob(inspected, 3);
+  for (const [job, ranked] of byJob) {
+    byJob.set(job, ranked.map((row) => {
+      const { repo, description, stars, growth, mentions, commits90, pushedAt, hooks, mcp, score } = row;
+      const dedicated = dedicatedJobs(row).includes(job) || (row.overrideJobs?.includes(job) ?? false);
+      return { repo, description, stars, growth, mentions, commits90, pushedAt, hooks, mcp, score, dedicated };
+    }));
+  }
   const indexRows = [...byJob.values()].flat();
   const distinctRepos = new Set(indexRows.map((row) => row.repo));
 
   const snapshots = [...history.filter((snapshot) => snapshot.date !== date), { date, stars }]
     .sort((a, b) => a.date.localeCompare(b.date)).slice(-8);
   writeFileSync(indexFile, renderIndex(byJob, date));
+  const index = { generated: date, jobs: Object.fromEntries(byJob) };
+  writeFileSync(jsonIndexFile, `${JSON.stringify(index, null, 2)}\n`);
   writeFileSync(starsFile, `${JSON.stringify(snapshots, null, 2)}\n`);
   console.log(`index.md: ${indexRows.length} repos in ${byJob.size} jobs from ${candidateCount} candidates; dropped ${candidateCount - distinctRepos.size}`);
 }

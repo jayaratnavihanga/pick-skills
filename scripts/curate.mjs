@@ -1,43 +1,6 @@
-const jobPatterns = {
-  clarify: /brainstorm|clarif|interview|grill|requirement|\bprd\b/,
-  plan: /\bplan(s|ning)?\b|roadmap|task breakdown/,
-  implement: /\btdd\b|test-driven|implementation/,
-  debug: /debug|root cause|diagnos/,
-  review: /review/,
-  verify: /verif/,
-  'coding-style': /karpathy|coding style|coding guidelines|clean code/,
-  'domain-model': /domain model|\bddd\b/,
-  architecture: /architect/,
-  security: /secur|harden|owasp/,
-  'security-audit': /audit|pentest|vulnerab/,
-  performance: /performance|optimi[sz]/,
-  'ui-design': /\bui\b|\bux\b|design system|frontend design/,
-  'ui-art-direction': /taste|art direction|aesthetic/,
-  'ui-polish': /polish|animation|motion/,
-  'browser-tests': /playwright|puppeteer|\be2e\b|browser test/,
-  documents: /\bdocx\b|\bpdf\b|\bxlsx\b|\bpptx\b/,
-  diagrams: /diagram|mermaid|excalidraw/,
-  'codebase-map': /codebase|knowledge graph/,
-  cost: /\btokens?\b|\bcost\b/,
-};
+import { JOBS, STACKS, jobsInText, stackJobsInText } from '../skills/pick-skills/scripts/jobs.mjs';
 
-export const JOBS = Object.keys(jobPatterns);
-export const STACKS = [
-  'nextjs', 'react', 'vue', 'svelte', 'angular', 'supabase', 'postgres', 'mongodb',
-  'redis', 'firebase', 'stripe', 'expo', 'react-native', 'flutter', 'swift',
-  'cloudflare', 'vercel', 'netlify', 'aws', 'azure', 'gcp', 'terraform', 'django',
-  'fastapi', 'rails', 'laravel', 'wordpress', 'shopify', 'dotnet',
-];
-
-const stackAliases = {
-  nextjs: /next\.?js/,
-  react: /\breact\b(?![- ]native)/,
-  'react-native': /react.native/,
-  dotnet: /\.net\b|dotnet/,
-  gcp: /\bgcp\b|google cloud/,
-  postgres: /postgres/,
-};
-const stackPatterns = STACKS.map((term) => [term, stackAliases[term] ?? new RegExp(`\\b${term}\\b`)]);
+export { JOBS, STACKS };
 
 const dayMs = 24 * 60 * 60 * 1000;
 
@@ -63,16 +26,21 @@ export function validFrontmatter(text) {
     && frontmatter.some((line) => line.startsWith('description:'));
 }
 
+function repoName(r) {
+  return r.repo.split('/')[1].replace(/[-_]/g, ' ');
+}
+
 export function assignJobs(r) {
-  const name = r.repo.split('/')[1].replace(/[-_]/g, ' ');
-  const text = `${name} ${r.description ?? ''} ${r.topics.join(' ')}`.toLowerCase();
-  const jobs = JOBS.filter((job) => jobPatterns[job].test(text));
+  const name = repoName(r);
+  const topics = r.topics.join(' ');
+  const jobs = jobsInText(`${name} ${r.description ?? ''} ${topics}`);
   // Stacks only from name and topics: descriptions list every framework a tool touches.
-  const stackText = `${name} ${r.topics.join(' ')}`.toLowerCase();
-  for (const [term, pattern] of stackPatterns) {
-    if (pattern.test(stackText)) jobs.push(`stack:${term}`);
-  }
-  return jobs;
+  return [...jobs, ...stackJobsInText(`${name} ${topics}`)];
+}
+
+export function dedicatedJobs(r) {
+  const text = `${repoName(r)} ${r.topics.join(' ')}`;
+  return [...jobsInText(text), ...stackJobsInText(text)];
 }
 
 export function growth30(repo, stars, history, now) {
@@ -145,8 +113,8 @@ export function renderIndex(byJob, date) {
       const cleaned = (r.description ?? '').replace(/[|\s]+/g, ' ').trim();
       const description = [...cleaned].slice(0, 140).join('') || 'No description.';
       const lastPush = r.pushedAt.slice(0, 10);
-      const flags = `${r.hooks ? ', ⚠ hooks' : ''}${r.mcp ? ', MCP' : ''}`;
-      lines.push(`- \`${r.repo}\`: ${description} (★${r.stars}, +${r.growth}/30d, ${r.mentions} lists, last push ${lastPush}${flags})`);
+      const flags = `${r.dedicated ? ', dedicated' : ''}${r.hooks ? ', ⚠ hooks' : ''}${r.mcp ? ', MCP' : ''}`;
+      lines.push(`- \`${r.repo}\`: ${description} (★${r.stars}, +${r.growth}/30d, ${r.mentions} lists, ${r.commits90} commits/90d, last push ${lastPush}${flags})`);
     }
   }
   return `${lines.join('\n')}\n`;

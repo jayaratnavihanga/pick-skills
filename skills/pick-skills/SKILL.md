@@ -26,15 +26,14 @@ Scripts live in `scripts/` in this skill's folder. Run them with `node <this ski
 
 3. **List the jobs.** Any code project needs `clarify`, `plan`, `implement`, `debug`, `review`, `verify`, `coding-style`. Add a job only when the profile names a need for it: a `stack:` job per stack item, `ui-*` jobs only with a UI, `security` when there is auth, user data or payments, and so on.
 
-4. **Fill exactly one skill per job.** Go through the jobs in this order: `clarify`, `plan`, `implement`, `debug`, `review`, `verify`; then `stack:` jobs for database, auth and payments; then `security`; then `ui-*`; then `coding-style`; then the other `stack:` jobs (framework, hosting); then the rest.
-   Candidates for a job: installed skills whose description does that job; the repos under that job's heading in `index.md`.
-   Several candidates? The first rule that separates them decides:
-   1. A skill from a pack already picked for an earlier job.
-   2. Installed beats missing.
-   3. `index.md` beats GitHub search.
-   4. In `index.md`, the higher line in the job's section wins.
-   A pack counts as one pick however many jobs it fills. Installed skills that lost a job go on the "Don't use here" line.
-   Installed picks always go under "Use". Missing picks: the first 5 in the job order above go under "Use", the rest under "Optional".
+4. **Score the candidates with the matrix.** Write this to a temp file and run `node <base>/scripts/pick.mjs <file>`:
+   ```json
+   { "jobs": ["clarify", "...", "stack:supabase"],
+     "installed": [{ "name": "superpowers:systematic-debugging", "pack": "superpowers", "jobs": ["debug"], "repo": "obra/superpowers" }],
+     "drop": [] }
+   ```
+   For each installed skill, set `jobs` from its description (the one judgment step), and `repo` when you know where it came from. The script applies the Scoring section below: one pick per job, or none when nothing clears the minimum bar. It prints the Use, Optional and "Don't use here" lists, plus the compact matrix for the proposal. Take them as they are.
+   No shell? Apply the Scoring section by hand, using the numbers on each `index.md` line, in the job order the section gives.
 
 5. **Search GitHub only for gaps.** If a `stack:` job has no candidate after step 4, run:
    `gh api "search/repositories?q=topic:agent-skills+<term>&sort=stars&order=desc&per_page=10" --jq '.items[] | "\(.full_name)  \(.stargazers_count)  \(.pushed_at[:10])  \(.description)"'`
@@ -43,7 +42,7 @@ Scripts live in `scripts/` in this skill's folder. Run them with `node <this ski
 
 6. **Inspect every missing pick.** One call for all of them, using the repo named in the index line:
    `node <base>/scripts/inspect-repos.mjs owner/repo owner/repo ...`
-   Each output line is that pick's trust line. Drop a pick whose line says `NOT FOUND`, `ARCHIVED` or `(different owner)`, and say so in one line. `⚠ hooks` means code that runs every session; `MCP` means a server process; say both plainly.
+   Each output line is that pick's trust line. Drop a pick whose line says `NOT FOUND`, `ARCHIVED` or `(different owner)`, and say so in one line. Add it to `drop` and rerun `pick.mjs`, so the next candidate gets its chance. `⚠ hooks` means code that runs every session; `MCP` means a server process; say both plainly.
    Check for the scanner with `skill-scanner --version`.
 
 7. **Present, then wait.** Show the proposal in the shape below. Do not write, download or install anything before the user answers.
@@ -52,6 +51,56 @@ Scripts live in `scripts/` in this skill's folder. Run them with `node <this ski
 8. **Write the section** after the yes. A plain "yes" approves the "Use" list; an "Optional" pick goes in only if the user names it. Add the CLAUDE.md section in the shape below (create CLAUDE.md if missing; replace the old section on a redo). Get the deps line from `node <base>/scripts/deps.mjs <project folder>`. Change nothing else in the file.
 
 9. **Hand over installs.** List the install commands for the approved picks that are missing. The user runs them. Then tell them to start a new session: skills installed mid-session usually load only in the next one.
+
+## Scoring
+
+`scripts/pick.mjs` applies exactly this, and a test keeps the two in sync.
+
+**Gate:** a candidate must do the job. That means it is under the job's heading in the index, or it is an installed skill whose `jobs` include it. Repos in `drop` are out.
+
+Signal columns come from the index. An installed skill gets them only when its `repo` is in the index; otherwise it gets the neutral value in brackets.
+
+| Group | Column | Points |
+|---|---|---|
+| **Popularity** | Stars | ≥50k **+3**; ≥10k **+2**; ≥1k **+1**; less, 0 (installed, unknown: +1) |
+| **Growth** | Stars gained in 30 days | ≥10% of stars or ≥1,000 **+2**; ≥2% or ≥100 **+1**; less, 0 (unknown: 0) |
+| **Credibility** | Curated-list mentions | +1 per list, max **+2** (unknown: 0) |
+| | Official vendor (stack jobs) | **+3** |
+| | Maintained: ≥10 commits in 90 days | **+1** (unknown: 0) |
+| **Fit** | Dedicated to this job | **+2** (the description only mentions it: 0) |
+| | Installed | **+3** (no install cost, already trusted) |
+| | Same pack as an earlier pick | **+2** |
+| | Fills another open job | **+1** |
+| **Risk** (missing picks only) | Hooks | −1 |
+| | MCP server | −1 |
+| | Stale: no push in 90 days | −1 |
+
+**Dedicated:**
+- the job keyword is in the repo name or topics, or the repo is pinned to the job;
+- for an installed skill, the keyword is in the skill's name, such as `systematic-debugging` for debug;
+- stack jobs are always dedicated.
+
+**Official vendor:** the repo owner is the stack's vendor (`supabase/…` for `stack:supabase`, `vercel-labs/…` for Next.js, `hashicorp/…` for Terraform and so on).
+
+**Minimum bar:** a missing candidate needs a total of at least **4**. Installed skills are exempt. If nothing clears the bar, leave the job empty. Don't fill it with a weak pick.
+
+**Ties:** installed first, then the higher index score, then the name in alphabetical order.
+
+**Job order:**
+1. `clarify`, `plan`, `implement`, `debug`, `review`, `verify`
+2. The `stack:` jobs for data and payments (supabase, postgres, mongodb, redis, firebase, stripe)
+3. `security`, `security-audit`
+4. `ui-*`
+5. `coding-style`
+6. The other `stack:` jobs, in alphabetical order
+7. Everything else
+
+"Same pack" depends on this order.
+
+**After scoring:**
+- A pack counts as one pick, however many jobs it fills.
+- Installed skills that lost a job go on the "Don't use here" line.
+- Installed picks always go under "Use". Of the missing picks, the first 5 in job order go under "Use" and the rest under "Optional".
 
 ## Shape of the proposal (step 7)
 
@@ -63,6 +112,10 @@ Use (installed picks, plus at most 5 to install):
 ...
 Optional (max 5, add any by name):
 1. <skill names> — <jobs> — <reason> — installed | missing
+
+Why these picks:
+<compact matrix from pick.mjs: Job | Pick (total) | Runner-up (total) | Deciding column>
+<one line per job left empty: No strong skill for <job> (best: <name>, <total>)>
 
 Missing picks, checked:
 - <trust line from inspect-repos.mjs>

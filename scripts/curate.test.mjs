@@ -1,7 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  assignJobs, growth30, linkedRepos, metadataGate, renderIndex, score, topPerJob, validFrontmatter,
+  assignJobs, dedicatedJobs, growth30, linkedRepos, metadataGate, renderIndex, score, topPerJob,
+  validFrontmatter,
 } from './curate.mjs';
 
 const base = {
@@ -47,6 +48,14 @@ test('assignJobs finds jobs and stack aliases without counting React Native as R
   assert.ok(!mobileJobs.includes('stack:react'));
 
   assert.deepEqual(assignJobs({ ...base, repo: 'x/foo', description: 'cooking recipes' }), []);
+});
+
+test('dedicatedJobs uses the repo name and topics without description matches', () => {
+  assert.deepEqual(dedicatedJobs({ ...base, repo: 'x/systematic-debugging' }), ['debug']);
+  assert.deepEqual(dedicatedJobs({ ...base, description: 'debug' }), []);
+  assert.deepEqual(dedicatedJobs({ ...base, topics: ['debugging', 'react-native'] }), [
+    'debug', 'stack:react-native',
+  ]);
 });
 
 test('growth30 uses the newest qualifying snapshot and floors drops at zero', () => {
@@ -96,7 +105,7 @@ test('renderIndex writes the specified Markdown and cleans descriptions', () => 
     '',
     '## debug',
     '',
-    '- `a/b`: a b c (★500, +0/30d, 0 lists, last push 2026-11-01, ⚠ hooks)',
+    '- `a/b`: a b c (★500, +0/30d, 0 lists, 0 commits/90d, last push 2026-11-01, ⚠ hooks)',
     '',
   ].join('\n'));
 });

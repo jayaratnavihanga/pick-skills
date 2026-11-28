@@ -22,12 +22,21 @@ It never installs anything by itself.
 
 ## How it chooses between skills that do the same job
 
-Many skill packs overlap: three test-driven-development skills, four debugging skills, five review skills. pick-skills uses fixed rules, so the same project gets the same picks for everyone. The first rule that separates two candidates decides:
+Many skill packs overlap: three test-driven-development skills, four debugging skills, five review skills. pick-skills scores every candidate with a fixed matrix (`skills/pick-skills/scripts/pick.mjs`), so the same project gets the same picks from every agent, and the proposal shows why each one won.
 
-1. A skill from a pack already picked for an earlier job (one consistent workflow beats a mix).
-2. Installed beats missing.
-3. The index beats GitHub search.
-4. In the index, the higher line in the job's section (the higher score) wins.
+| Group | Points |
+|---|---|
+| **Popularity** | stars: ≥50k +3, ≥10k +2, ≥1k +1 |
+| **Growth** | stars gained in 30 days: ≥10% or ≥1,000 +2, ≥2% or ≥100 +1 |
+| **Credibility** | +1 per curated list that links it (max +2), +3 official vendor for a stack, +1 for ≥10 commits in 90 days |
+| **Fit** | +2 built for this job (not just a word in its description), +3 already installed, +2 same pack as an earlier pick, +1 fills another open job |
+| **Risk** | −1 each for hooks, an MCP server, and no push in 90 days (missing picks only) |
+
+- **Signals weigh most.** A popular, credible skill built for the job can beat a little-known installed one, but among equals the installed skill wins.
+- **Minimum bar.** A missing pick needs a total of at least 4. If nothing clears it, the job stays empty: "no strong skill found" beats a weak pick.
+- **Ties** go to the installed skill, then the higher index score, then the name in alphabetical order.
+
+Example: for `stack:supabase`, a generic installed DB skill scores 4. `supabase/agent-skills` scores 8 (1 popularity, 1 list, 3 vendor, 1 maintained, 2 dedicated), so the vendor's own skill wins.
 
 Installed skills that lose go on a **"Don't use here"** line in the section, so later sessions don't drift back to them.
 

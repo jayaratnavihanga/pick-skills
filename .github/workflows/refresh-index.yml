@@ -18,8 +18,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
       - name: Commit if the index or star history changed
         run: |
-          git add skills/pick-skills/index.md data/stars.json
-          if git diff --cached --quiet -I '^Generated ' -- skills/pick-skills/index.md data/stars.json; then
+          git add skills/pick-skills/index.md skills/pick-skills/index.json data/stars.json
+          if git diff --cached --quiet -I '^Generated ' -I '^  "generated": ' -- skills/pick-skills/index.md skills/pick-skills/index.json data/stars.json; then
             echo "No real changes."; exit 0
           fi
           git config user.name "github-actions[bot]"
