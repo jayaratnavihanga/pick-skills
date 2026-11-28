@@ -9,8 +9,7 @@ Pick one skill for each job this project needs, check the ones not yet installed
 
 Sources, in this order:
 1. Skills already installed (this session's available-skills list).
-2. `catalog.md` in this skill's folder: curated packs with *Jobs*, pick/skip rules and checked install commands. Order in the file is preference.
-3. `index.md` in this skill's folder: the top 3 skill repos per job, found and scored weekly. Grep it for the job heading; don't read it whole.
+2. `index.md` in this skill's folder: the top 3 skill repos per job, found and scored weekly. Grep it for the job heading; don't read it whole.
 
 Scripts live in `scripts/` in this skill's folder. Run them with `node <this skill's base directory>/scripts/<name>.mjs`. No shell available? Read the manifests yourself for the deps line, and write "not checked (no shell)" as the trust line of each missing pick.
 
@@ -28,12 +27,12 @@ Scripts live in `scripts/` in this skill's folder. Run them with `node <this ski
 3. **List the jobs.** Any code project needs `clarify`, `plan`, `implement`, `debug`, `review`, `verify`, `coding-style`. Add a job only when the profile names a need for it: a `stack:` job per stack item, `ui-*` jobs only with a UI, `security` when there is auth, user data or payments, and so on.
 
 4. **Fill exactly one skill per job.** Go through the jobs in this order: `clarify`, `plan`, `implement`, `debug`, `review`, `verify`; then `stack:` jobs for database, auth and payments; then `security`; then `ui-*`; then `coding-style`; then the other `stack:` jobs (framework, hosting); then the rest.
-   Candidates for a job: installed skills whose description does that job; catalog entries listing it under *Jobs* (obey *Skip when*); `index.md` repos only for jobs no catalog entry covers.
+   Candidates for a job: installed skills whose description does that job; the repos under that job's heading in `index.md`.
    Several candidates? The first rule that separates them decides:
    1. A skill from a pack already picked for an earlier job.
    2. Installed beats missing.
-   3. `catalog.md` beats `index.md`, which beats GitHub search.
-   4. Earlier in `catalog.md` wins; in `index.md`, the higher line in the job's section wins.
+   3. `index.md` beats GitHub search.
+   4. In `index.md`, the higher line in the job's section wins.
    A pack counts as one pick however many jobs it fills. Installed skills that lost a job go on the "Don't use here" line.
    Installed picks always go under "Use". Missing picks: the first 5 in the job order above go under "Use", the rest under "Optional".
 
@@ -42,7 +41,7 @@ Scripts live in `scripts/` in this skill's folder. Run them with `node <this ski
    Without `gh`: `curl -s "https://api.github.com/search/repositories?q=topic:agent-skills+<term>&sort=stars&order=desc&per_page=10"`.
    `<term>` is a generic tech word (`supabase`, `fastapi`), never the project's name. Keep at most 3 relevant results pushed in the last 90 days. None relevant? Say so in one line and leave the block out.
 
-6. **Inspect every missing pick.** One call for all of them, using the repo named in the catalog heading or index line:
+6. **Inspect every missing pick.** One call for all of them, using the repo named in the index line:
    `node <base>/scripts/inspect-repos.mjs owner/repo owner/repo ...`
    Each output line is that pick's trust line. Drop a pick whose line says `NOT FOUND`, `ARCHIVED` or `(different owner)`, and say so in one line. `⚠ hooks` means code that runs every session; `MCP` means a server process; say both plainly.
    Check for the scanner with `skill-scanner --version`.
@@ -68,7 +67,7 @@ Optional (max 5, add any by name):
 Missing picks, checked:
 - <trust line from inspect-repos.mjs>
 Install commands:
-<command, copied from catalog.md or the repo's README>
+<command, copied from the repo's README>
 
 Don't use here (overlap the picks above): <installed skill names (job); ...>
 
@@ -81,9 +80,9 @@ From GitHub search (unvetted, read the repo before installing):
 
 Rules for the proposal:
 - Installed pick: skill names exactly as the session lists them (`superpowers:brainstorming` for a plugin install, `brainstorming` for a plain skill).
-- Missing pick: the skill names in backticks on its catalog *Gives* line; if it has none, the repo as `owner/repo`.
+- Missing pick: the repo as `owner/repo`.
 - The caps limit new installs; they are not targets. Picks the user adds on top are fine.
-- Install commands cover every missing pick, Use and Optional, and come from `catalog.md` or the repo's README, never from memory. If you have neither, write `see <repo URL>`.
+- Install commands cover every missing pick, Use and Optional, and come from the repo's README (`gh api repos/<owner/repo>/readme --jq .content | base64 -d`), never from memory. No README command, or no shell? Write `npx skills add <owner/repo>` and say it is the generic command.
 - Leave out any block with nothing in it.
 
 ## Shape of the CLAUDE.md section (step 8)

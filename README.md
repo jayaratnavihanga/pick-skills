@@ -12,8 +12,7 @@ Stop spending the first hour of every project choosing agent skills.
 2. Lists the **jobs** the project needs (clarify, plan, implement, debug, review, verify, coding style, plus stack, UI, security and so on, only when the profile calls for them).
 3. Fills **exactly one skill per job** from:
    - the skills you already have installed,
-   - a **curated catalog** of about 24 proven skill packs, with the jobs each one fills, pick/skip rules and install commands copied from each repo's README,
-   - an **index of the top 3 GitHub skill repos per job**, rebuilt weekly.
+   - an **index of the top 3 GitHub skill repos per job**, scored from public signals and rebuilt weekly. No hand-picked favourites.
 4. Searches GitHub's `agent-skills` topic only when a stack item has no match yet.
 5. **Checks every pick you don't have yet**: stars, last push, license, renamed or archived repos, and whether it ships hooks, scripts or an MCP server. It can also scan them locally first.
 6. Shows at most 5 core picks and 5 optional ones and waits for your yes.
@@ -27,8 +26,8 @@ Many skill packs overlap: three test-driven-development skills, four debugging s
 
 1. A skill from a pack already picked for an earlier job (one consistent workflow beats a mix).
 2. Installed beats missing.
-3. The curated catalog beats the index, which beats GitHub search.
-4. Earlier in the catalog wins (catalog order is preference). In the index, the higher line in the job's section wins.
+3. The index beats GitHub search.
+4. In the index, the higher line in the job's section (the higher score) wins.
 
 Installed skills that lose go on a **"Don't use here"** line in the section, so later sessions don't drift back to them.
 
@@ -116,7 +115,6 @@ claude plugin eval . --scaffold --allow-tools Write Edit
 
 ## How the lists are kept up to date
 
-- `skills/pick-skills/catalog.md` is hand-curated. Edit it when a better pack appears. Order within a job is preference.
 - `skills/pick-skills/index.md` is generated from live GitHub data. Discovery uses GitHub topics and the repos linked from VoltAgent/awesome-agent-skills, hesreallyhim/awesome-claude-code and ComposioHQ/awesome-claude-skills.
 
 The index drops forks, archived repos, repos with fewer than 100 stars or a last push more than 180 days ago, and repos with a missing or `NOASSERTION` license. It also drops names containing `awesome` and overrides that moved to a different owner. The first `SKILL.md` in the tree must have frontmatter with `name` and `description`.
