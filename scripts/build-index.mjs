@@ -1,6 +1,8 @@
 #!/usr/bin/env node
-import { execFileSync } from 'node:child_process';
+import { execFile } from 'node:child_process';
 import { readFileSync, writeFileSync } from 'node:fs';
+import { pathToFileURL } from 'node:url';
+import { promisify } from 'node:util';
 import { contentFlags } from '../skills/pick-skills/scripts/inspect-repos.mjs';
 import {
   assignJobs, growth30, linkedRepos, metadataGate, renderIndex, score, topPerJob, validFrontmatter,
@@ -11,13 +13,31 @@ const starBands = ['100..300', '301..1000', '>1000'];
 const dayMs = 24 * 60 * 60 * 1000;
 const starsFile = new URL('../data/stars.json', import.meta.url);
 const indexFile = new URL('../skills/pick-skills/index.md', import.meta.url);
+const execFileAsync = promisify(execFile);
+const ghOptions = { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 16 * 1024 * 1024 };
 
-function gh(args, optional = false, attempt = 1) {
+export async function mapLimit(items, limit, fn) {
+  const results = new Array(items.length);
+  let next = 0;
+  await Promise.all(Array.from({ length: Math.min(limit, items.length) }, async () => {
+    while (next < items.length) {
+      const index = next++;
+      results[index] = await fn(items[index]);
+    }
+  })).catch((error) => {
+    next = items.length;
+    throw error;
+  });
+  return results;
+}
+
+async function gh(args, optional = false, attempt = 1) {
   let output;
   try {
-    output = execFileSync('gh', ['api', ...args], {
-      encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 16 * 1024 * 1024,
-    });
+    const request = execFileAsync('gh', ['api', ...args], ghOptions);
+    // Async execFile always pipes stdin, so send EOF to preserve ignored input.
+    request.child.stdin.end();
+    ({ stdout: output } = await request);
   } catch (error) {
     const detail = error.stderr?.trim() || error.message;
     // Network drops (no HTTP status) are retried twice; HTTP errors are not.
@@ -39,10 +59,12 @@ function readHistory() {
 }
 
 // One GraphQL call per 50 repos, mapped to the REST search-item shape; one REST call each would exhaust the Action token.
-function lookupMany(repos) {
-  const found = new Map();
+async function lookupMany(repos) {
+  const chunks = [];
   for (let i = 0; i < repos.length; i += 50) {
-    const chunk = repos.slice(i, i + 50);
+    chunks.push(repos.slice(i, i + 50));
+  }
+  const responses = await mapLimit(chunks, 4, async (chunk) => {
     const query = 'query{' + chunk.map((repo, j) => {
       const [owner, name] = repo.split('/');
       return `r${j}:repository(owner:${JSON.stringify(owner)},name:${JSON.stringify(name)}){nameWithOwner owner{login} description stargazerCount pushedAt isArchived isFork licenseInfo{spdxId} repositoryTopics(first:20){nodes{topic{name}}}}`;
@@ -50,14 +72,21 @@ function lookupMany(repos) {
     let res;
     for (let attempt = 1; !res; attempt++) {
       try {
-        res = execFileSync('gh', ['api', 'graphql', '-f', `query=${query}`], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 16 * 1024 * 1024 });
+        const request = execFileAsync('gh', ['api', 'graphql', '-f', `query=${query}`], ghOptions);
+        request.child.stdin.end();
+        ({ stdout: res } = await request);
       } catch (error) {
         res = error.stdout; // missing repos come back as partial data plus errors
         // Empty stdout means a network drop: retry twice, like gh().
         if (!res && attempt >= 3) throw new Error(`graphql: ${error.stderr?.trim() || error.message}`);
       }
     }
-    const data = JSON.parse(res).data || {};
+    return JSON.parse(res).data || {};
+  });
+
+  const found = new Map();
+  for (const [index, chunk] of chunks.entries()) {
+    const data = responses[index];
     chunk.forEach((repo, j) => {
       const r = data[`r${j}`];
       if (!r) return;
@@ -72,7 +101,7 @@ function lookupMany(repos) {
   return found;
 }
 
-function discover(sources, overrides, since) {
+async function discover(sources, overrides, since) {
   const candidates = new Map();
   function candidate(repo) {
     const key = repo.toLowerCase();
@@ -84,24 +113,27 @@ function discover(sources, overrides, since) {
     for (const band of starBands) {
       for (let page = 1; page <= 10; page++) {
         const query = `topic:${topic}+stars:${band}+pushed:>=${since}+fork:false`;
-        const { items } = gh([`search/repositories?q=${query}&per_page=100&page=${page}`]);
+        const { items } = await gh([`search/repositories?q=${query}&per_page=100&page=${page}`]);
         for (const item of items) candidate(item.full_name).metadata ??= item;
         if (items.length < 100) break;
       }
     }
   }
 
-  for (const source of sources) {
-    const { content } = gh([`repos/${source}/readme`]);
+  const linksBySource = await mapLimit(sources, 3, async (source) => {
+    const { content } = await gh([`repos/${source}/readme`]);
     const markdown = Buffer.from(content, 'base64').toString('utf8');
-    for (const repo of linkedRepos(markdown)) candidate(repo).sources.add(source);
+    return linkedRepos(markdown);
+  });
+  for (const [index, source] of sources.entries()) {
+    for (const repo of linksBySource[index]) candidate(repo).sources.add(source);
   }
   for (const repo of Object.keys(overrides.add)) candidate(repo);
 
   const resolved = new Map();
   const excluded = new Set(overrides.exclude.map((repo) => repo.toLowerCase()));
   const jobsByRepo = new Map(Object.entries(overrides.add).map(([repo, jobs]) => [repo.toLowerCase(), jobs]));
-  const looked = lookupMany([...candidates.values()].filter((entry) => !entry.metadata).map((entry) => entry.repo));
+  const looked = await lookupMany([...candidates.values()].filter((entry) => !entry.metadata).map((entry) => entry.repo));
   let unavailable = 0;
   for (const [requestedKey, entry] of candidates) {
     const metadata = entry.metadata ?? looked.get(requestedKey);
@@ -141,17 +173,17 @@ function discover(sources, overrides, since) {
   return { rows, candidateCount: resolved.size + unavailable };
 }
 
-function inspectCandidate(row, commitsSince) {
+async function inspectCandidate(row, commitsSince) {
   const endpoint = `repos/${row.repo}`;
-  const tree = gh([`${endpoint}/git/trees/HEAD?recursive=1`], true);
+  const tree = await gh([`${endpoint}/git/trees/HEAD?recursive=1`], true);
   const skill = tree?.tree.find((entry) => entry.type === 'blob' && /(^|\/)SKILL\.md$/.test(entry.path));
   if (!skill) return null;
 
   const path = skill.path.split('/').map(encodeURIComponent).join('/');
-  const file = gh([`${endpoint}/contents/${path}`], true);
+  const file = await gh([`${endpoint}/contents/${path}`], true);
   if (!file?.content || !validFrontmatter(Buffer.from(file.content, 'base64').toString('utf8'))) return null;
 
-  const commits = gh([`${endpoint}/commits?since=${commitsSince}&per_page=100`], true);
+  const commits = await gh([`${endpoint}/commits?since=${commitsSince}&per_page=100`], true);
   if (!commits) return null;
 
   const { hooks, mcp } = contentFlags(tree);
@@ -159,7 +191,7 @@ function inspectCandidate(row, commitsSince) {
   return { ...enriched, score: score(enriched) };
 }
 
-function main() {
+async function main() {
   const sources = JSON.parse(readFileSync(new URL('../data/sources.json', import.meta.url), 'utf8'));
   const overrides = JSON.parse(readFileSync(new URL('../data/overrides.json', import.meta.url), 'utf8'));
   const history = readHistory();
@@ -167,7 +199,7 @@ function main() {
   const date = now.toISOString().slice(0, 10);
   const pushedSince = new Date(now - 180 * dayMs).toISOString().slice(0, 10);
   const commitsSince = new Date(now - 90 * dayMs).toISOString();
-  const { rows, candidateCount } = discover(sources, overrides, pushedSince);
+  const { rows, candidateCount } = await discover(sources, overrides, pushedSince);
   const stars = {};
   const preliminary = [];
 
@@ -184,7 +216,7 @@ function main() {
   }
 
   const shortlisted = new Set([...topPerJob(preliminary, 6).values()].flat());
-  const inspected = [...shortlisted].map((row) => inspectCandidate(row, commitsSince)).filter(Boolean);
+  const inspected = (await mapLimit([...shortlisted], 8, (row) => inspectCandidate(row, commitsSince))).filter(Boolean);
   const byJob = topPerJob(inspected, 3);
   const indexRows = [...byJob.values()].flat();
   const distinctRepos = new Set(indexRows.map((row) => row.repo));
@@ -196,9 +228,9 @@ function main() {
   console.log(`index.md: ${indexRows.length} repos in ${byJob.size} jobs from ${candidateCount} candidates; dropped ${candidateCount - distinctRepos.size}`);
 }
 
-try {
-  main();
-} catch (error) {
-  console.error(`build-index: ${error.message}`);
-  process.exitCode = 1;
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  main().catch((error) => {
+    console.error(`build-index: ${error.message}`);
+    process.exitCode = 1;
+  });
 }
