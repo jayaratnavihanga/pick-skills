@@ -1,5 +1,7 @@
 # pick-skills
 
+[![test](https://github.com/jayaratnavihanga/pick-skills/actions/workflows/test.yml/badge.svg)](https://github.com/jayaratnavihanga/pick-skills/actions/workflows/test.yml) [![refresh-index](https://github.com/jayaratnavihanga/pick-skills/actions/workflows/refresh-index.yml/badge.svg)](https://github.com/jayaratnavihanga/pick-skills/actions/workflows/refresh-index.yml)
+
 Stop spending the first hour of every project choosing agent skills.
 
 `pick-skills` is a Claude Code skill. When you start a new project, it reads what you're building, picks one skill for each job the project needs, checks the ones you don't have yet, asks you to confirm, and writes the picks into the project's `CLAUDE.md`. Every later session then knows which skill to use for which job, and which installed skills to leave alone.
@@ -121,7 +123,7 @@ claude plugin eval . --scaffold --allow-tools Write Edit
   node scripts/build-index.js
   ```
 
-  It needs the GitHub CLI, signed in (`gh auth login`).
+  It needs the GitHub CLI, signed in (`gh auth login`). A GitHub Action (`.github/workflows/refresh-index.yml`) runs it every Monday and commits the result when something changed.
 
 The repo list in `data/repos.json` is based on the [Broch Builds skills database](https://brochbuilds.com/skills) and [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills).
 
