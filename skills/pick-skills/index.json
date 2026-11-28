@@ -5,14 +5,14 @@
       {
         "repo": "obra/superpowers",
         "description": "An agentic skills framework & software development methodology that works.",
-        "stars": 328770,
+        "stars": 328773,
         "growth": 0,
         "mentions": 3,
         "commits90": 6,
         "pushedAt": "2026-11-28T05:13:56Z",
         "hooks": true,
         "mcp": false,
-        "score": 9.861990221665499,
+        "score": 9.86199418454989,
         "dedicated": true
       },
       {
@@ -46,27 +46,27 @@
       {
         "repo": "obra/superpowers",
         "description": "An agentic skills framework & software development methodology that works.",
-        "stars": 328770,
+        "stars": 328773,
         "growth": 0,
         "mentions": 3,
         "commits90": 6,
         "pushedAt": "2026-11-28T05:13:56Z",
         "hooks": true,
         "mcp": false,
-        "score": 9.861990221665499,
+        "score": 9.86199418454989,
         "dedicated": true
       },
       {
         "repo": "backnotprop/plannotator",
         "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
-        "stars": 15502,
+        "stars": 15504,
         "growth": 0,
         "mentions": 1,
         "commits90": 100,
         "pushedAt": "2026-11-28T13:58:00Z",
         "hooks": true,
         "mcp": false,
-        "score": 6.694709106335555,
+        "score": 6.694765133489332,
         "dedicated": true
       },
       {
@@ -87,14 +87,14 @@
       {
         "repo": "obra/superpowers",
         "description": "An agentic skills framework & software development methodology that works.",
-        "stars": 328770,
+        "stars": 328773,
         "growth": 0,
         "mentions": 3,
         "commits90": 6,
         "pushedAt": "2026-11-28T05:13:56Z",
         "hooks": true,
         "mcp": false,
-        "score": 9.861990221665499,
+        "score": 9.86199418454989,
         "dedicated": true
       },
       {
@@ -128,14 +128,14 @@
       {
         "repo": "obra/superpowers",
         "description": "An agentic skills framework & software development methodology that works.",
-        "stars": 328770,
+        "stars": 328773,
         "growth": 0,
         "mentions": 3,
         "commits90": 6,
         "pushedAt": "2026-11-28T05:13:56Z",
         "hooks": true,
         "mcp": false,
-        "score": 9.861990221665499,
+        "score": 9.86199418454989,
         "dedicated": true
       },
       {
@@ -169,14 +169,14 @@
       {
         "repo": "obra/superpowers",
         "description": "An agentic skills framework & software development methodology that works.",
-        "stars": 328770,
+        "stars": 328773,
         "growth": 0,
         "mentions": 3,
         "commits90": 6,
         "pushedAt": "2026-11-28T05:13:56Z",
         "hooks": true,
         "mcp": false,
-        "score": 9.861990221665499,
+        "score": 9.86199418454989,
         "dedicated": true
       },
       {
@@ -195,14 +195,14 @@
       {
         "repo": "backnotprop/plannotator",
         "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
-        "stars": 15502,
+        "stars": 15504,
         "growth": 0,
         "mentions": 1,
         "commits90": 100,
         "pushedAt": "2026-11-28T13:58:00Z",
         "hooks": true,
         "mcp": false,
-        "score": 6.694709106335555,
+        "score": 6.694765133489332,
         "dedicated": true
       }
     ],
@@ -210,14 +210,14 @@
       {
         "repo": "obra/superpowers",
         "description": "An agentic skills framework & software development methodology that works.",
-        "stars": 328770,
+        "stars": 328773,
         "growth": 0,
         "mentions": 3,
         "commits90": 6,
         "pushedAt": "2026-11-28T05:13:56Z",
         "hooks": true,
         "mcp": false,
-        "score": 9.861990221665499,
+        "score": 9.86199418454989,
         "dedicated": true
       },
       {
@@ -262,19 +262,6 @@
         "dedicated": false
       },
       {
-        "repo": "Dodaios/ste80-humanizer",
-        "description": "STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared.",
-        "stars": 1173,
-        "growth": 0,
-        "mentions": 0,
-        "commits90": 14,
-        "pushedAt": "2026-11-24T17:04:48Z",
-        "hooks": false,
-        "mcp": false,
-        "score": 4.245389271171211,
-        "dedicated": true
-      },
-      {
         "repo": "sohaibt/product-mode",
         "description": "The most expensive bug in AI-assisted building is shipping the wrong thing, well. A drop-in CLAUDE.md / AGENTS.md for PM + eng teams using Claude Code, Cursor, or Codex: 7 principles for problem framing, scope, tradeoffs, and outcome measurement. Built on @karpathy's observations.",
         "stars": 162,
@@ -285,6 +272,19 @@
         "hooks": false,
         "mcp": false,
         "score": 3.7008767083769034,
+        "dedicated": false
+      },
+      {
+        "repo": "Encod3d-Sec/TORCH",
+        "description": "Karpathy LLM based claude harness for PenetrationTesting / Bugbounty using obsidian",
+        "stars": 344,
+        "growth": 0,
+        "mentions": 0,
+        "commits90": 3,
+        "pushedAt": "2026-09-01T07:41:52Z",
+        "hooks": false,
+        "mcp": false,
+        "score": 3.1386184338994925,
         "dedicated": false
       }
     ],
@@ -320,14 +320,14 @@
       {
         "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
         "description": "A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when building, optimizing, or debugging agent systems that require effective context management.",
-        "stars": 18447,
+        "stars": 18446,
         "growth": 0,
         "mentions": 1,
         "commits90": 19,
         "pushedAt": "2026-11-27T00:05:25Z",
         "hooks": false,
         "mcp": false,
-        "score": 7.066955743428292,
+        "score": 7.066932199965738,
         "dedicated": true
       },
       {
@@ -428,14 +428,14 @@
       {
         "repo": "cloudflare/security-audit-skill",
         "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-        "stars": 79465,
+        "stars": 79467,
         "growth": 0,
         "mentions": 1,
         "commits90": 3,
         "pushedAt": "2026-09-14T19:29:02Z",
         "hooks": false,
         "mcp": false,
-        "score": 7.002235879055773,
+        "score": 7.00224680937772,
         "dedicated": true
       }
     ],
@@ -454,19 +454,6 @@
         "dedicated": false
       },
       {
-        "repo": "Illyism/seo-skills",
-        "description": "30 open-source SEO skills (SKILL.md) for Claude Code, Cursor, Codex & AI agents: technical SEO roasts, Ahrefs & DataForSEO SERP workflows, first-hand proof KBs, backlinks & GEO.",
-        "stars": 2199,
-        "growth": 0,
-        "mentions": 1,
-        "commits90": 22,
-        "pushedAt": "2026-11-27T14:36:34Z",
-        "hooks": false,
-        "mcp": true,
-        "score": 5.703953065378384,
-        "dedicated": true
-      },
-      {
         "repo": "zxkane/aws-skills",
         "description": "Claude Code plugins and agent skills for AWS development — IaC(CDK/SST), serverless, cost ops, and Bedrock AgentCore",
         "stars": 380,
@@ -478,20 +465,33 @@
         "mcp": false,
         "score": 5.57978359661681,
         "dedicated": true
+      },
+      {
+        "repo": "everyinfra/seo-skills",
+        "description": "Free global SEO/GEO skill for Claude Code, Codex & 10 agent hosts — 18 market portals, 56 stdlib scripts, 672 golden tests, self-update intel loop, monitoring daemon, CI gates. Multilingual GEO, pSEO, CWV, penalty recovery.",
+        "stars": 726,
+        "growth": 0,
+        "mentions": 1,
+        "commits90": 100,
+        "pushedAt": "2026-11-28T11:43:35Z",
+        "hooks": true,
+        "mcp": false,
+        "score": 5.365257994482736,
+        "dedicated": true
       }
     ],
     "ui-design": [
       {
         "repo": "Leonxlnx/taste-skill",
         "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-        "stars": 122518,
+        "stars": 122517,
         "growth": 0,
         "mentions": 1,
         "commits90": 100,
         "pushedAt": "2026-11-26T23:58:12Z",
         "hooks": false,
         "mcp": false,
-        "score": 8.592521272494608,
+        "score": 8.592517727739924,
         "dedicated": true
       },
       {
@@ -525,14 +525,14 @@
       {
         "repo": "Leonxlnx/taste-skill",
         "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-        "stars": 122518,
+        "stars": 122517,
         "growth": 0,
         "mentions": 1,
         "commits90": 100,
         "pushedAt": "2026-11-26T23:58:12Z",
         "hooks": false,
         "mcp": false,
-        "score": 8.592521272494608,
+        "score": 8.592517727739924,
         "dedicated": true
       },
       {
@@ -566,14 +566,14 @@
       {
         "repo": "alchaincyf/huashu-design",
         "description": "Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent",
-        "stars": 31170,
+        "stars": 31171,
         "growth": 0,
         "mentions": 0,
         "commits90": 58,
         "pushedAt": "2026-11-23T06:13:20Z",
         "hooks": false,
         "mcp": false,
-        "score": 6.264588813918984,
+        "score": 6.264602746787624,
         "dedicated": true
       },
       {
@@ -592,14 +592,14 @@
       {
         "repo": "pbakaus/impeccable",
         "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-        "stars": 118342,
+        "stars": 118345,
         "growth": 0,
         "mentions": 0,
         "commits90": 100,
         "pushedAt": "2026-11-28T03:53:52Z",
         "hooks": true,
         "mcp": false,
-        "score": 6.077460278436531,
+        "score": 6.0774712877732995,
         "dedicated": false
       }
     ],
@@ -661,14 +661,14 @@
       {
         "repo": "alchaincyf/huashu-design",
         "description": "Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent",
-        "stars": 31170,
+        "stars": 31171,
         "growth": 0,
         "mentions": 0,
         "commits90": 58,
         "pushedAt": "2026-11-23T06:13:20Z",
         "hooks": false,
         "mcp": false,
-        "score": 6.264588813918984,
+        "score": 6.264602746787624,
         "dedicated": true
       },
       {
@@ -702,14 +702,14 @@
       {
         "repo": "cathrynlavery/diagram-design",
         "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-        "stars": 74738,
+        "stars": 74740,
         "growth": 0,
         "mentions": 1,
         "commits90": 100,
         "pushedAt": "2026-11-26T19:48:58Z",
         "hooks": false,
         "mcp": false,
-        "score": 8.377862845666806,
+        "score": 8.37787446729626,
         "dedicated": true
       },
       {
@@ -1075,14 +1075,14 @@
       {
         "repo": "google/skills",
         "description": "Agent Skills for Google products and technologies",
-        "stars": 25009,
+        "stars": 25011,
         "growth": 0,
         "mentions": 1,
         "commits90": 100,
         "pushedAt": "2026-11-27T22:22:41Z",
         "hooks": false,
         "mcp": true,
-        "score": 7.402417700332636,
+        "score": 7.4024524299993395,
         "dedicated": true
       }
     ],
@@ -1245,14 +1245,14 @@
       {
         "repo": "yikart/AiToEarn",
         "description": "Let's use AI to Earn!",
-        "stars": 28828,
+        "stars": 28827,
         "growth": 0,
         "mentions": 0,
         "commits90": 50,
         "pushedAt": "2026-11-27T13:58:30Z",
         "hooks": false,
         "mcp": true,
-        "score": 5.66738468948534,
+        "score": 5.667369624201083,
         "dedicated": true
       }
     ],

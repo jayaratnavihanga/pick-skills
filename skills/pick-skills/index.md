@@ -6,45 +6,45 @@ Install any skill repo with `npx skills add <owner>/<repo>` unless its README sa
 
 ## clarify
 
-- `obra/superpowers`: An agentic skills framework & software development methodology that works. (★328770, +0/30d, 3 lists, 6 commits/90d, last push 2026-11-28, dedicated, ⚠ hooks)
+- `obra/superpowers`: An agentic skills framework & software development methodology that works. (★328773, +0/30d, 3 lists, 6 commits/90d, last push 2026-11-28, dedicated, ⚠ hooks)
 - `orwa-mahmoud/nightshift`: Brainstorm, compare approaches, and agree on a plan and what evidence to collect. Run it as an autonomous shift with automatic recovery. Get (★535, +0/30d, 1 lists, 100 commits/90d, last push 2026-11-28, ⚠ hooks)
 - `Paramchoudhary/ResumeSkills`: A collection of AI agent skills focused on resume optimization, job applications, and career development. Built for job seekers, career chan (★3376, +0/30d, 1 lists, 0 commits/90d, last push 2026-06-19)
 
 ## plan
 
-- `obra/superpowers`: An agentic skills framework & software development methodology that works. (★328770, +0/30d, 3 lists, 6 commits/90d, last push 2026-11-28, dedicated, ⚠ hooks)
-- `backnotprop/plannotator`: The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback  (★15502, +0/30d, 1 lists, 100 commits/90d, last push 2026-11-28, dedicated, ⚠ hooks)
+- `obra/superpowers`: An agentic skills framework & software development methodology that works. (★328773, +0/30d, 3 lists, 6 commits/90d, last push 2026-11-28, dedicated, ⚠ hooks)
+- `backnotprop/plannotator`: The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback  (★15504, +0/30d, 1 lists, 100 commits/90d, last push 2026-11-28, dedicated, ⚠ hooks)
 - `emotixco/claude-skills-founder`: Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your termin (★948, +0/30d, 1 lists, 44 commits/90d, last push 2026-11-03)
 
 ## implement
 
-- `obra/superpowers`: An agentic skills framework & software development methodology that works. (★328770, +0/30d, 3 lists, 6 commits/90d, last push 2026-11-28, dedicated, ⚠ hooks)
+- `obra/superpowers`: An agentic skills framework & software development methodology that works. (★328773, +0/30d, 3 lists, 6 commits/90d, last push 2026-11-28, dedicated, ⚠ hooks)
 - `mikeyobrien/ralph-orchestrator`: An improved implementation of the Ralph Wiggum technique for autonomous AI agent orchestration (★3215, +0/30d, 1 lists, 21 commits/90d, last push 2026-11-13)
 - `gotalab/cc-sdd`: Turn approved specs into long-running autonomous implementation. A minimal, adaptable SDD harness with Agent Skills for Claude Code, Codex,  (★3783, +0/30d, 0 lists, 25 commits/90d, last push 2026-10-22)
 
 ## debug
 
-- `obra/superpowers`: An agentic skills framework & software development methodology that works. (★328770, +0/30d, 3 lists, 6 commits/90d, last push 2026-11-28, dedicated, ⚠ hooks)
+- `obra/superpowers`: An agentic skills framework & software development methodology that works. (★328773, +0/30d, 3 lists, 6 commits/90d, last push 2026-11-28, dedicated, ⚠ hooks)
 - `Continuum-AI-Corp/OrcaReplay`: OrcaReplay — Time travel for AI agents. Record, replay, fork, and debug any agent run with any model. Built by the OrcaRouter.ai team. (★1247, +0/30d, 2 lists, 100 commits/90d, last push 2026-10-01, dedicated, MCP)
 - `szymdzum/browser-debugger-cli`: Let Claude Code and other coding agents drive and debug Chrome from the shell. DOM, network, console and raw CDP as short commands, no scree (★187, +0/30d, 1 lists, 100 commits/90d, last push 2026-11-27, dedicated)
 
 ## review
 
-- `obra/superpowers`: An agentic skills framework & software development methodology that works. (★328770, +0/30d, 3 lists, 6 commits/90d, last push 2026-11-28, dedicated, ⚠ hooks)
+- `obra/superpowers`: An agentic skills framework & software development methodology that works. (★328773, +0/30d, 3 lists, 6 commits/90d, last push 2026-11-28, dedicated, ⚠ hooks)
 - `alibaba/open-code-review`: Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precis (★57019, +0/30d, 0 lists, 100 commits/90d, last push 2026-11-26, dedicated)
-- `backnotprop/plannotator`: The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback  (★15502, +0/30d, 1 lists, 100 commits/90d, last push 2026-11-28, dedicated, ⚠ hooks)
+- `backnotprop/plannotator`: The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback  (★15504, +0/30d, 1 lists, 100 commits/90d, last push 2026-11-28, dedicated, ⚠ hooks)
 
 ## verify
 
-- `obra/superpowers`: An agentic skills framework & software development methodology that works. (★328770, +0/30d, 3 lists, 6 commits/90d, last push 2026-11-28, dedicated, ⚠ hooks)
+- `obra/superpowers`: An agentic skills framework & software development methodology that works. (★328773, +0/30d, 3 lists, 6 commits/90d, last push 2026-11-28, dedicated, ⚠ hooks)
 - `GanyuanRan/Aegis`: Make AI coding agents architecture-aware: baseline-first, evidence-verified, drift-checked, and safe across long tasks. (★1458, +0/30d, 1 lists, 100 commits/90d, last push 2026-11-22, ⚠ hooks)
 - `voygr-tech/placecall`: The phone is your last API. Give your agent a voice to call any US business - reservations, inquiries, quotes. Verified outcome + transcript (★122, +0/30d, 1 lists, 100 commits/90d, last push 2026-11-25)
 
 ## coding-style
 
 - `ciembor/agent-rules-books`: AGENTS.md rules / skills for AI coding agents: Codex, Cursor & Claude Code. Inspired by Clean Code, Refactoring, DDD, Clean Architecture and (★3380, +0/30d, 0 lists, 10 commits/90d, last push 2026-09-10)
-- `Dodaios/ste80-humanizer`: STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method (★1173, +0/30d, 0 lists, 14 commits/90d, last push 2026-11-24, dedicated)
 - `sohaibt/product-mode`: The most expensive bug in AI-assisted building is shipping the wrong thing, well. A drop-in CLAUDE.md / AGENTS.md for PM + eng teams using C (★162, +0/30d, 0 lists, 30 commits/90d, last push 2026-11-21)
+- `Encod3d-Sec/TORCH`: Karpathy LLM based claude harness for PenetrationTesting / Bugbounty using obsidian (★344, +0/30d, 0 lists, 3 commits/90d, last push 2026-09-01)
 
 ## domain-model
 
@@ -53,7 +53,7 @@ Install any skill repo with `npx skills add <owner>/<repo>` unless its README sa
 
 ## architecture
 
-- `muratcankoylan/Agent-Skills-for-Context-Engineering`: A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when buildi (★18447, +0/30d, 1 lists, 19 commits/90d, last push 2026-11-27, dedicated)
+- `muratcankoylan/Agent-Skills-for-Context-Engineering`: A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when buildi (★18446, +0/30d, 1 lists, 19 commits/90d, last push 2026-11-27, dedicated)
 - `Qiuner/birdview`: Stop letting AI code blind. Map the architecture before every change with Birdview. (★707, +0/30d, 1 lists, 100 commits/90d, last push 2026-11-19, dedicated)
 - `pascalorg/editor`: Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI. (★25855, +0/30d, 0 lists, 100 commits/90d, last push 2026-11-28, MCP)
 
@@ -67,31 +67,31 @@ Install any skill repo with `npx skills add <owner>/<repo>` unless its README sa
 
 - `NVIDIA/SkillSpector`: Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and s (★28016, +0/30d, 1 lists, 100 commits/90d, last push 2026-11-28, dedicated)
 - `Tencent/AI-Infra-Guard`: A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skills Scan, MCP scan, AI Infra scan and LLM jailbreak evaluatio (★7793, +0/30d, 1 lists, 100 commits/90d, last push 2026-11-27, dedicated)
-- `cloudflare/security-audit-skill`: A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings (★79465, +0/30d, 1 lists, 3 commits/90d, last push 2026-09-14, dedicated)
+- `cloudflare/security-audit-skill`: A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings (★79467, +0/30d, 1 lists, 3 commits/90d, last push 2026-09-14, dedicated)
 
 ## performance
 
 - `rampstackco/claude-skills`: Stack-agnostic Claude Skills covering the full website lifecycle: brand, design, content, SEO, dev, ops, growth, and research. Build, ship,  (★1131, +0/30d, 1 lists, 14 commits/90d, last push 2026-11-16)
-- `Illyism/seo-skills`: 30 open-source SEO skills (SKILL.md) for Claude Code, Cursor, Codex & AI agents: technical SEO roasts, Ahrefs & DataForSEO SERP workflows, f (★2199, +0/30d, 1 lists, 22 commits/90d, last push 2026-11-27, dedicated, MCP)
 - `zxkane/aws-skills`: Claude Code plugins and agent skills for AWS development — IaC(CDK/SST), serverless, cost ops, and Bedrock AgentCore (★380, +0/30d, 2 lists, 0 commits/90d, last push 2026-06-15, dedicated)
+- `everyinfra/seo-skills`: Free global SEO/GEO skill for Claude Code, Codex & 10 agent hosts — 18 market portals, 56 stdlib scripts, 672 golden tests, self-update inte (★726, +0/30d, 1 lists, 100 commits/90d, last push 2026-11-28, dedicated, ⚠ hooks)
 
 ## ui-design
 
-- `Leonxlnx/taste-skill`: Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages (★122518, +0/30d, 1 lists, 100 commits/90d, last push 2026-11-26, dedicated)
+- `Leonxlnx/taste-skill`: Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages (★122517, +0/30d, 1 lists, 100 commits/90d, last push 2026-11-26, dedicated)
 - `nextlevelbuilder/ui-ux-pro-max-skill`: An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. (★155423, +0/30d, 1 lists, 99 commits/90d, last push 2026-11-27, dedicated, MCP)
 - `ibelick/ui-skills`: Skills for Design Engineers (★11486, +0/30d, 1 lists, 100 commits/90d, last push 2026-11-27, dedicated)
 
 ## ui-art-direction
 
-- `Leonxlnx/taste-skill`: Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages (★122518, +0/30d, 1 lists, 100 commits/90d, last push 2026-11-26, dedicated)
+- `Leonxlnx/taste-skill`: Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages (★122517, +0/30d, 1 lists, 100 commits/90d, last push 2026-11-26, dedicated)
 - `superdesigndev/superdesign-skill`: The design skill for Claude Code, Cursor and any coding agent. Stop shipping AI-slop UI: turn it into shippable, tasteful frontend. Install: (★1089, +0/30d, 1 lists, 0 commits/90d, last push 2026-08-21)
 - `codeswithroh/tastemaker`: A Claude Code skill that grounds AI-generated UI in real reference images and a persistent per-developer taste profile, instead of generic A (★635, +0/30d, 0 lists, 22 commits/90d, last push 2026-10-11, dedicated)
 
 ## ui-polish
 
-- `alchaincyf/huashu-design`: Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · (★31170, +0/30d, 0 lists, 58 commits/90d, last push 2026-11-23, dedicated)
+- `alchaincyf/huashu-design`: Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · (★31171, +0/30d, 0 lists, 58 commits/90d, last push 2026-11-23, dedicated)
 - `emilkowalski/skills`: Skills for Designers and Engineers. (★60759, +0/30d, 0 lists, 19 commits/90d, last push 2026-11-15, dedicated)
-- `pbakaus/impeccable`: The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. (★118342, +0/30d, 0 lists, 100 commits/90d, last push 2026-11-28, ⚠ hooks)
+- `pbakaus/impeccable`: The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. (★118345, +0/30d, 0 lists, 100 commits/90d, last push 2026-11-28, ⚠ hooks)
 
 ## browser-tests
 
@@ -102,13 +102,13 @@ Install any skill repo with `npx skills add <owner>/<repo>` unless its README sa
 ## documents
 
 - `chrisryugj/kordoc`: 📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 Korean docume (★3163, +0/30d, 1 lists, 100 commits/90d, last push 2026-11-28, dedicated)
-- `alchaincyf/huashu-design`: Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · (★31170, +0/30d, 0 lists, 58 commits/90d, last push 2026-11-23, dedicated)
+- `alchaincyf/huashu-design`: Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · (★31171, +0/30d, 0 lists, 58 commits/90d, last push 2026-11-23, dedicated)
 - `tw93/Kami`: 👩‍🚒 Good content deserves good paper. Layout rules and templates that let AI agents export PDF, PNG and editable PowerPoint. (★12653, +0/30d, 0 lists, 100 commits/90d, last push 2026-11-25, dedicated)
 
 ## diagrams
 
 - `tt-a1i/archify`: Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and P (★101159, +0/30d, 2 lists, 100 commits/90d, last push 2026-11-28, dedicated)
-- `cathrynlavery/diagram-design`: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML (★74738, +0/30d, 1 lists, 100 commits/90d, last push 2026-11-26, dedicated)
+- `cathrynlavery/diagram-design`: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML (★74740, +0/30d, 1 lists, 100 commits/90d, last push 2026-11-26, dedicated)
 - `nicobailon/visual-explainer`: Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables, and project recaps (★11324, +0/30d, 1 lists, 43 commits/90d, last push 2026-11-25, dedicated)
 
 ## codebase-map
@@ -168,7 +168,7 @@ Install any skill repo with `npx skills add <owner>/<repo>` unless its README sa
 
 ## stack:gcp
 
-- `google/skills`: Agent Skills for Google products and technologies (★25009, +0/30d, 1 lists, 100 commits/90d, last push 2026-11-27, dedicated, MCP)
+- `google/skills`: Agent Skills for Google products and technologies (★25011, +0/30d, 1 lists, 100 commits/90d, last push 2026-11-27, dedicated, MCP)
 
 ## stack:laravel
 
@@ -201,7 +201,7 @@ Install any skill repo with `npx skills add <owner>/<repo>` unless its README sa
 
 - `vercel-labs/agent-skills`: Vercel's official collection of agent skills (★35066, +0/30d, 1 lists, 9 commits/90d, last push 2026-11-20, dedicated)
 - `alinaqi/maggy`: What started as an opinionated Claude Code setup kit is now an autonomous AI engineering command center (★712, +0/30d, 1 lists, 90 commits/90d, last push 2026-11-27, dedicated)
-- `yikart/AiToEarn`: Let's use AI to Earn! (★28828, +0/30d, 0 lists, 50 commits/90d, last push 2026-11-27, dedicated, MCP)
+- `yikart/AiToEarn`: Let's use AI to Earn! (★28827, +0/30d, 0 lists, 50 commits/90d, last push 2026-11-27, dedicated, MCP)
 
 ## stack:react-native
 
