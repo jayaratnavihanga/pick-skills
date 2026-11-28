@@ -1,0 +1,15 @@
+{
+  "name": "pick-skills",
+  "description": "Pick the right agent skills for a new project and record them in CLAUDE.md.",
+  "owner": {
+    "name": "jayaratnavihanga",
+    "url": "https://github.com/jayaratnavihanga"
+  },
+  "plugins": [
+    {
+      "name": "pick-skills",
+      "source": "./",
+      "description": "At the start of a project, picks the agent skills that fit it and records them in CLAUDE.md."
+    }
+  ]
+}
