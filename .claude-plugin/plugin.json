@@ -1,7 +1,7 @@
 {
   "name": "pick-skills",
   "description": "At the start of a project, picks the agent skills that fit it and records them in CLAUDE.md.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": {
     "name": "jayaratnavihanga"
   },

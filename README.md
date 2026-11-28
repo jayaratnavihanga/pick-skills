@@ -104,11 +104,13 @@ A clean scan is not proof of safety. The scanner's own README says its rules alo
 node --test "skills/pick-skills/scripts/*.test.mjs" "hooks/*.test.mjs"
 ```
 
-Behaviour tests for the skill itself live in `evals/` and run with Claude Code's built-in eval runner. It also runs a no-plugin baseline, so you can see what the skill changes:
+Behaviour tests for the skill itself live in `evals/` (8 cases: web app, CLI, empty folder, existing section, auto-trigger, overlapping skills, writing the section, new dependency). They run with Claude Code's built-in eval runner, which also runs a no-plugin baseline so you can see what the skill changes:
 
 ```
-claude plugin eval .
+claude plugin eval . --scaffold --allow-tools Write Edit
 ```
+
+`--scaffold` runs each case's `scaffold.sh`, which writes the fixture project. The cases grant no shell tool, because the runner refuses unsandboxed shells on Windows, so they test the no-shell path of the skill. The runner uses your Claude login (`claude auth login`).
 
 ## How the lists are kept up to date
 

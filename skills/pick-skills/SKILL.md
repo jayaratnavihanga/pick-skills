@@ -12,7 +12,7 @@ Sources, in this order:
 2. `catalog.md` in this skill's folder: curated packs with *Jobs*, pick/skip rules and checked install commands. Order in the file is preference.
 3. `index.md` in this skill's folder: 300+ more skill repos, by category. Grep it; don't read it whole.
 
-Scripts live in `scripts/` in this skill's folder. Run them with `node <this skill's base directory>/scripts/<name>.mjs`.
+Scripts live in `scripts/` in this skill's folder. Run them with `node <this skill's base directory>/scripts/<name>.mjs`. No shell available? Read the manifests yourself for the deps line, and write "not checked (no shell)" as the trust line of each missing pick.
 
 ## Jobs
 
