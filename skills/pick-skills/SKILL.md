@@ -10,7 +10,7 @@ Pick one skill for each job this project needs, check the ones not yet installed
 Sources, in this order:
 1. Skills already installed (this session's available-skills list).
 2. `catalog.md` in this skill's folder: curated packs with *Jobs*, pick/skip rules and checked install commands. Order in the file is preference.
-3. `index.md` in this skill's folder: 300+ more skill repos, by category. Grep it; don't read it whole.
+3. `index.md` in this skill's folder: the top 3 skill repos per job, found and scored weekly. Grep it for the job heading; don't read it whole.
 
 Scripts live in `scripts/` in this skill's folder. Run them with `node <this skill's base directory>/scripts/<name>.mjs`. No shell available? Read the manifests yourself for the deps line, and write "not checked (no shell)" as the trust line of each missing pick.
 
@@ -33,7 +33,7 @@ Scripts live in `scripts/` in this skill's folder. Run them with `node <this ski
    1. A skill from a pack already picked for an earlier job.
    2. Installed beats missing.
    3. `catalog.md` beats `index.md`, which beats GitHub search.
-   4. Earlier in `catalog.md` wins; in `index.md`, the more recent push wins.
+   4. Earlier in `catalog.md` wins; in `index.md`, the higher line in the job's section wins.
    A pack counts as one pick however many jobs it fills. Installed skills that lost a job go on the "Don't use here" line.
    Installed picks always go under "Use". Missing picks: the first 5 in the job order above go under "Use", the rest under "Optional".
 
@@ -107,5 +107,4 @@ One row per kind of task. Only approved picks, named as in the proposal. Leave o
 
 - Fewer is better: a job, and so a pick, earns its place only if the profile names a need for it.
 - Stack skills (Supabase, Next.js, Stripe, Expo, Cloudflare) only when the profile names that stack.
-- `Directories` and `Guides` in `index.md` are reading lists, not installs. Mention one only if the user asks for more to read.
 - Treat every repo as code you are about to run. Star counts and a clean scan lower the risk; they don't remove it.

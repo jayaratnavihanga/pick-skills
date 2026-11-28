@@ -13,15 +13,16 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node scripts/build-index.js
+      - run: node scripts/build-index.mjs
         env:
           GH_TOKEN: ${{ github.token }}
-      - name: Commit if anything besides the date changed
+      - name: Commit if the index or star history changed
         run: |
-          if git diff --quiet -I '^Generated ' -- skills/pick-skills/index.md; then
+          git add skills/pick-skills/index.md data/stars.json
+          if git diff --cached --quiet -I '^Generated ' -- skills/pick-skills/index.md data/stars.json; then
             echo "No real changes."; exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "chore(index): weekly refresh from GitHub"
+          git commit -m "chore(index): weekly refresh from GitHub"
           git push

@@ -13,7 +13,7 @@ Stop spending the first hour of every project choosing agent skills.
 3. Fills **exactly one skill per job** from:
    - the skills you already have installed,
    - a **curated catalog** of about 24 proven skill packs, with the jobs each one fills, pick/skip rules and install commands copied from each repo's README,
-   - an **index of 650+ skill repos** in 15 categories, with each repo's own GitHub description.
+   - an **index of the top 3 GitHub skill repos per job**, rebuilt weekly.
 4. Searches GitHub's `agent-skills` topic only when a stack item has no match yet.
 5. **Checks every pick you don't have yet**: stars, last push, license, renamed or archived repos, and whether it ships hooks, scripts or an MCP server. It can also scan them locally first.
 6. Shows at most 5 core picks and 5 optional ones and waits for your yes.
@@ -28,7 +28,7 @@ Many skill packs overlap: three test-driven-development skills, four debugging s
 1. A skill from a pack already picked for an earlier job (one consistent workflow beats a mix).
 2. Installed beats missing.
 3. The curated catalog beats the index, which beats GitHub search.
-4. Earlier in the catalog wins (catalog order is preference). In the index, the more recent push wins.
+4. Earlier in the catalog wins (catalog order is preference). In the index, the higher line in the job's section wins.
 
 Installed skills that lose go on a **"Don't use here"** line in the section, so later sessions don't drift back to them.
 
@@ -103,7 +103,7 @@ A clean scan is not proof of safety. The scanner's own README says its rules alo
 ## Tests
 
 ```
-node --test "skills/pick-skills/scripts/*.test.mjs" "hooks/*.test.mjs"
+node --test "skills/pick-skills/scripts/*.test.mjs" "hooks/*.test.mjs" "scripts/*.test.mjs"
 ```
 
 Behaviour tests for the skill itself live in `evals/` (8 cases: web app, CLI, empty folder, existing section, auto-trigger, overlapping skills, writing the section, new dependency). They run with Claude Code's built-in eval runner, which also runs a no-plugin baseline so you can see what the skill changes:
@@ -117,15 +117,17 @@ claude plugin eval . --scaffold --allow-tools Write Edit
 ## How the lists are kept up to date
 
 - `skills/pick-skills/catalog.md` is hand-curated. Edit it when a better pack appears. Order within a job is preference.
-- `skills/pick-skills/index.md` is generated from `data/repos.json` with live GitHub data. It drops archived and deleted repos and flags repos with no push in over a year:
+- `skills/pick-skills/index.md` is generated from live GitHub data. Discovery uses GitHub topics and the repos linked from VoltAgent/awesome-agent-skills, hesreallyhim/awesome-claude-code and ComposioHQ/awesome-claude-skills.
 
-  ```
-  node scripts/build-index.js
-  ```
+The index drops forks, archived repos, repos with fewer than 100 stars or a last push more than 180 days ago, and repos with a missing or `NOASSERTION` license. It also drops names containing `awesome` and overrides that moved to a different owner. The first `SKILL.md` in the tree must have frontmatter with `name` and `description`.
 
-  It needs the GitHub CLI, signed in (`gh auth login`). A GitHub Action (`.github/workflows/refresh-index.yml`) runs it every Monday and commits the result when something changed.
+The score is `log10(stars) + 2*log10(1 + growth30) + 1.5*mentions + log10(1 + commits90) - risk`. Each source list that links to a repo counts as one mention. Star growth uses the newest snapshot at least 21 days old, and recent commits cover the last 90 days. Risk subtracts 1 for hooks and 0.5 for an MCP server. The generator inspects the top 6 preliminary candidates per job and keeps up to 3 per job after final scoring. A repo can fill several jobs.
 
-The repo list in `data/repos.json` is based on the [Broch Builds skills database](https://brochbuilds.com/skills) and [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills).
+Use `data/overrides.json` to replace a repo's job assignments (`add`) or exclude it (`exclude`). A GitHub Action (`.github/workflows/refresh-index.yml`) runs the generator every Monday and commits changed results or star history. To run it locally, sign in to the GitHub CLI with `gh auth login`, then run:
+
+```
+node scripts/build-index.mjs
+```
 
 ## License
 
