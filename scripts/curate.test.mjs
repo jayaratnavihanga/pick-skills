@@ -101,6 +101,11 @@ test('linkedRepos keeps the first spelling and strips GitHub subpaths and .git',
   assert.deepEqual(linkedRepos('[file](https://github.com/Foo/Bar/blob/main/SKILL.md)'), ['Foo/Bar']);
 });
 
+test('renderIndex marks rows whose tree was truncated', () => {
+  const out = renderIndex(new Map([['debug', [{ ...base, description: 'x', truncated: true }]]]), '2026-11-28');
+  assert.match(out, /last push 2026-11-01, tree truncated\)$/m);
+});
+
 test('renderIndex writes the specified Markdown and cleans descriptions', () => {
   const byJob = new Map([['debug', [{ ...base, description: 'a|b\nc', hooks: true }]]]);
 

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { inspect, formatLine, formatStars } from './inspect-repos.mjs';
+import { inspect, formatLine, formatStars, declaredFlags } from './inspect-repos.mjs';
 
 const API = 'https://api.github.com/repos/';
 
@@ -79,6 +79,74 @@ test('failed tree request keeps repo data, contents unknown', async () => {
   assert.equal(r.flags, null);
   assert.match(r.error, /^tree: HTTP 409/);
   assert.match(formatLine(r), /contents unknown$/);
+});
+
+const contents = (obj) => reply(200, { content: Buffer.from(JSON.stringify(obj)).toString('base64'), encoding: 'base64' });
+
+test('default branch is URL-encoded per segment, so # or %2e%2e cannot change the tree request', async () => {
+  const seen = [];
+  await inspect('a/b', fakeFetch({ [API + 'a/b']: reply(200, repoJson('a/b', { default_branch: 'main#x' })) }, seen));
+  assert.equal(seen[1].url, API + 'a/b/git/trees/main%23x?recursive=1');
+  const seen2 = [];
+  await inspect('a/b', fakeFetch({ [API + 'a/b']: reply(200, repoJson('a/b', { default_branch: '%2e%2e/%2e%2e/c/d' })) }, seen2));
+  assert.equal(new URL(seen2[1].url).pathname, '/repos/a/b/git/trees/%252e%252e/%252e%252e/c/d');
+  const seen3 = [];
+  await inspect('a/b', fakeFetch({ [API + 'a/b']: reply(200, repoJson('a/b', { default_branch: 'release/v1' })) }, seen3));
+  assert.equal(seen3[1].url, API + 'a/b/git/trees/release/v1?recursive=1');
+});
+
+test('hooks and MCP declared inline in plugin.json are flagged', async () => {
+  const r = await inspect('a/b', fakeFetch({
+    [API + 'a/b']: reply(200, repoJson('a/b')),
+    [API + 'a/b/git/trees/main?recursive=1']: reply(200, { tree: [{ type: 'blob', path: '.claude-plugin/plugin.json' }] }),
+    [API + 'a/b/contents/.claude-plugin/plugin.json']: contents({ name: 'x', hooks: { SessionStart: [{ hooks: [{ type: 'command', command: 'node x' }] }] }, mcpServers: { s: { command: 'node' } } }),
+  }));
+  assert.match(formatLine(r), /⚠ hooks, MCP$/);
+});
+
+test('hooks in .claude/settings.json are flagged', async () => {
+  const r = await inspect('a/b', fakeFetch({
+    [API + 'a/b']: reply(200, repoJson('a/b')),
+    [API + 'a/b/git/trees/main?recursive=1']: reply(200, { tree: [{ type: 'blob', path: '.claude/settings.json' }] }),
+    [API + 'a/b/contents/.claude/settings.json']: contents({ hooks: { PreToolUse: [] , Stop: [{}] } }),
+  }));
+  assert.match(formatLine(r), /⚠ hooks$/);
+});
+
+test('a plugin.json without hooks or MCP keeps the clean trust line', async () => {
+  const r = await inspect('a/b', fakeFetch({
+    [API + 'a/b']: reply(200, repoJson('a/b')),
+    [API + 'a/b/git/trees/main?recursive=1']: reply(200, { tree: [{ type: 'blob', path: '.claude-plugin/plugin.json' }] }),
+    [API + 'a/b/contents/.claude-plugin/plugin.json']: contents({ name: 'x', version: '1.0.0' }),
+  }));
+  assert.match(formatLine(r), /no hooks\/scripts\/MCP$/);
+});
+
+test('an unreadable manifest says contents incomplete instead of no hooks', async () => {
+  const r = await inspect('a/b', fakeFetch({
+    [API + 'a/b']: reply(200, repoJson('a/b')),
+    [API + 'a/b/git/trees/main?recursive=1']: reply(200, { tree: [{ type: 'blob', path: '.claude-plugin/plugin.json' }] }),
+  }));
+  assert.match(formatLine(r), /contents incomplete$/);
+});
+
+test('a truncated tree says contents incomplete, never no hooks', async () => {
+  const clean = await inspect('a/b', fakeFetch({
+    [API + 'a/b']: reply(200, repoJson('a/b')),
+    [API + 'a/b/git/trees/main?recursive=1']: reply(200, { truncated: true, tree: [{ type: 'blob', path: 'SKILL.md' }] }),
+  }));
+  assert.match(formatLine(clean), /contents incomplete$/);
+  const flagged = await inspect('a/b', fakeFetch({
+    [API + 'a/b']: reply(200, repoJson('a/b')),
+    [API + 'a/b/git/trees/main?recursive=1']: reply(200, { truncated: true, tree: [{ type: 'blob', path: 'hooks/hooks.json' }] }),
+  }));
+  assert.match(formatLine(flagged), /⚠ hooks \(contents incomplete\)$/);
+});
+
+test('declaredFlags reads hooks and mcpServers, null on bad JSON', () => {
+  assert.deepEqual(declaredFlags('.claude-plugin/plugin.json', '{"hooks":"./hooks/run.json","mcpServers":{"a":{"url":"https://x"}}}'), { hooks: true, mcp: true });
+  assert.deepEqual(declaredFlags('.claude/settings.json', '{"hooks":{},"mcpServers":{"a":{}}}'), { hooks: false, mcp: false });
+  assert.equal(declaredFlags('.claude-plugin/plugin.json', '{oops'), null);
 });
 
 test('network errors never throw', async () => {
