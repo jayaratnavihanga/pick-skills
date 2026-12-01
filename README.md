@@ -105,7 +105,8 @@ some/repo  ·  renamed → other/name (different owner)  ·  4.8k★  ·  ...
 ```
 
 - Picks that are deleted, archived, or renamed to a different owner (a common sign of a hijacked name) are dropped.
-- `⚠ hooks` means code that runs every session. `MCP` means a server process. The proposal says both plainly.
+- `⚠ hooks` means code that runs every session. `MCP` means a server process. The proposal says both plainly. They come from `hooks.json`, `.mcp.json`, and hooks or MCP servers declared in `.claude-plugin/plugin.json` or `.claude/settings.json`.
+- `contents incomplete` or `contents unknown` means GitHub returned a partial file list or a manifest could not be read, so the repo was not fully checked.
 - If [cisco-ai-defense/skill-scanner](https://github.com/cisco-ai-defense/skill-scanner) is installed (`uv tool install cisco-ai-skill-scanner`), you can answer "scan first". pick-skills clones each missing pick to a temp folder, runs `skill-scanner scan-all <dir> --recursive --use-behavioral`, shows the findings and deletes the clones. Nothing leaves your machine unless you have configured the scanner's AI judge.
 
 A clean scan is not proof of safety. The scanner's own README says its rules alone catch only a small share of known-malicious skills, and that its AI judge is needed for real coverage.

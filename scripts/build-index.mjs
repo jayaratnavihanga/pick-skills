@@ -3,7 +3,7 @@ import { execFile } from 'node:child_process';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { promisify } from 'node:util';
-import { contentFlags } from '../skills/pick-skills/scripts/inspect-repos.mjs';
+import { contentFlags, declaredFlags, encodePath, manifestPaths } from '../skills/pick-skills/scripts/inspect-repos.mjs';
 import {
   assignJobs, dedicatedJobs, growth30, linkedRepos, localMcp, metadataGate, renderIndex, score, topPerJob,
   validFrontmatter,
@@ -188,17 +188,30 @@ async function inspectCandidate(row, commitsSince) {
   const commits = await gh([`${endpoint}/commits?since=${commitsSince}&per_page=100`], true);
   if (!commits) return null;
 
-  const { hooks, mcp: hasMcpFile } = contentFlags(tree);
-  let mcp = hasMcpFile;
+  const { hooks: hasHooksFile, mcp: hasMcpFile, truncated } = contentFlags(tree);
+  let hooks = hasHooksFile;
+  let mcp = false;
+  // Inline declarations in plugin.json or .claude/settings.json; an unreadable manifest counts as risk, like .mcp.json below.
+  const manifests = await Promise.all(manifestPaths(tree).slice(0, 5).map(async (manifestPath) => {
+    const file = await gh([`${endpoint}/contents/${encodePath(manifestPath)}`], true);
+    const text = file?.content ? Buffer.from(file.content, 'base64').toString('utf8') : null;
+    const found = text === null ? null : declaredFlags(manifestPath, text);
+    // A string mcpServers points at a file not read here, so it counts as local.
+    return found && { hooks: found.hooks, mcp: found.mcp && (typeof JSON.parse(text).mcpServers === 'string' || localMcp(text)) };
+  }));
+  for (const found of manifests) {
+    hooks ||= found?.hooks ?? true;
+    mcp ||= found?.mcp ?? true;
+  }
   if (hasMcpFile) {
     const mcpFiles = tree.tree.filter((entry) => entry.type === 'blob' && /(^|\/)\.mcp\.json$/.test(entry.path));
     const files = await Promise.all(mcpFiles.map((entry) => {
       const mcpPath = entry.path.split('/').map(encodeURIComponent).join('/');
       return gh([`${endpoint}/contents/${mcpPath}`], true);
     }));
-    mcp = files.some((mcpFile) => !mcpFile?.content || localMcp(Buffer.from(mcpFile.content, 'base64').toString('utf8')));
+    mcp ||= files.some((mcpFile) => !mcpFile?.content || localMcp(Buffer.from(mcpFile.content, 'base64').toString('utf8')));
   }
-  const enriched = { ...row, hooks, mcp, commits90: Math.min(100, commits.length) };
+  const enriched = { ...row, hooks, mcp, truncated, commits90: Math.min(100, commits.length) };
   return { ...enriched, score: score(enriched) };
 }
 
@@ -231,9 +244,9 @@ async function main() {
   const byJob = topPerJob(inspected, 3);
   for (const [job, ranked] of byJob) {
     byJob.set(job, ranked.map((row) => {
-      const { repo, description, stars, growth, mentions, commits90, pushedAt, hooks, mcp, score } = row;
+      const { repo, description, stars, growth, mentions, commits90, pushedAt, hooks, mcp, truncated, score } = row;
       const dedicated = dedicatedJobs(row).includes(job) || (row.overrideJobs?.includes(job) ?? false);
-      return { repo, description, stars, growth, mentions, commits90, pushedAt, hooks, mcp, score, dedicated };
+      return { repo, description, stars, growth, mentions, commits90, pushedAt, hooks, mcp, truncated, score, dedicated };
     }));
   }
   const indexRows = [...byJob.values()].flat();

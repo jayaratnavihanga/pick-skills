@@ -123,7 +123,7 @@ export function renderIndex(byJob, date) {
       const cleaned = (r.description ?? '').replace(/[|\s]+/g, ' ').trim();
       const description = [...cleaned].slice(0, 140).join('') || 'No description.';
       const lastPush = r.pushedAt.slice(0, 10);
-      const flags = `${r.dedicated ? ', dedicated' : ''}${r.hooks ? ', ⚠ hooks' : ''}${r.mcp ? ', MCP' : ''}`;
+      const flags = `${r.dedicated ? ', dedicated' : ''}${r.hooks ? ', ⚠ hooks' : ''}${r.mcp ? ', MCP' : ''}${r.truncated ? ', tree truncated' : ''}`;
       lines.push(`- \`${r.repo}\`: ${description} (★${r.stars}, +${r.growth}/30d, ${r.mentions} lists, ${r.commits90} commits/90d, last push ${lastPush}${flags})`);
     }
   }

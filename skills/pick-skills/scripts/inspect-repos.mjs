@@ -26,10 +26,29 @@ function isScript(path) {
   return !parts.some((dir) => SKIP_DIR.has(dir.toLowerCase()));
 }
 
+// Files that can declare hooks or MCP servers without a hooks.json or .mcp.json beside them.
+const MANIFEST = /(^|\/)(\.claude-plugin\/plugin\.json|\.claude\/settings(\.local)?\.json)$/;
+const MAX_MANIFESTS = 5;
+const declared = (v) => (typeof v === 'string' ? v.length > 0 : Boolean(v) && typeof v === 'object' && Object.keys(v).length > 0);
+export const encodePath = (path) => path.split('/').map(encodeURIComponent).join('/');
+
+export function manifestPaths(tree) {
+  return (tree.tree || []).filter((e) => e.type === 'blob' && MANIFEST.test(e.path)).map((e) => e.path);
+}
+
+// Hooks or MCP servers a manifest declares inline; null when it is not valid JSON.
+export function declaredFlags(path, text) {
+  try {
+    const j = JSON.parse(text);
+    return { hooks: declared(j?.hooks), mcp: /plugin\.json$/.test(path) && declared(j?.mcpServers) };
+  } catch {
+    return null;
+  }
+}
+
 export function contentFlags(tree) {
   const blobs = (tree.tree || []).filter((e) => e.type === 'blob').map((e) => e.path);
   return {
-    // shortcut: hooks declared inside plugin.json or .claude/settings.json are not detected; read those files if this matters.
     hooks: blobs.some((p) => /(^|\/)hooks\.json$/.test(p)),
     scripts: blobs.filter(isScript).length,
     mcp: blobs.some((p) => /(^|\/)\.mcp\.json$/.test(p)),
@@ -57,9 +76,23 @@ export async function inspect(repo, fetchFn = fetch) {
       license: !license ? null : license === 'NOASSERTION' ? 'other' : license,
       flags: null,
     };
-    const tres = await fetchFn(`${API}${fullName}/git/trees/${j.default_branch}?recursive=1`, { headers: headers() });
+    const tres = await fetchFn(`${API}${fullName}/git/trees/${encodePath(j.default_branch)}?recursive=1`, { headers: headers() });
     if (!tres.ok) return { ...out, error: `tree: ${httpError(tres)}` };
-    return { ...out, flags: contentFlags(await tres.json()) };
+    const tree = await tres.json();
+    const flags = contentFlags(tree);
+    const paths = manifestPaths(tree);
+    if (paths.length > MAX_MANIFESTS) flags.unreadable = true;
+    for (const path of paths.slice(0, MAX_MANIFESTS)) {
+      const mres = await fetchFn(`${API}${fullName}/contents/${encodePath(path)}`, { headers: headers() });
+      const file = mres.ok ? await mres.json() : null;
+      const found = file?.content ? declaredFlags(path, Buffer.from(file.content, 'base64').toString('utf8')) : null;
+      if (!found) flags.unreadable = true;
+      else {
+        flags.hooks ||= found.hooks;
+        flags.mcp ||= found.mcp;
+      }
+    }
+    return { ...out, flags };
   } catch (e) {
     return { repo, exists: null, error: e.message };
   }
@@ -82,7 +115,10 @@ export function formatLine(r) {
     parts.push('contents unknown');
   } else {
     const found = [r.flags.hooks && 'hooks', r.flags.scripts > 0 && `${r.flags.scripts} scripts`, r.flags.mcp && 'MCP'].filter(Boolean);
-    parts.push((found.length ? `⚠ ${found.join(', ')}` : 'no hooks/scripts/MCP') + (r.flags.truncated ? ' (tree truncated)' : ''));
+    // A partial tree or an unread manifest cannot prove absence.
+    const incomplete = r.flags.truncated || r.flags.unreadable;
+    if (found.length) parts.push(`⚠ ${found.join(', ')}${incomplete ? ' (contents incomplete)' : ''}`);
+    else parts.push(incomplete ? 'contents incomplete' : 'no hooks/scripts/MCP');
   }
   return parts.join('  ·  ');
 }

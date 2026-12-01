@@ -44,7 +44,7 @@ Scripts live in `scripts/` in this skill's folder. Run them with `node <this ski
 
 6. **Inspect every missing pick.** One call for all of them, using the repo named in the index line:
    `node <base>/scripts/inspect-repos.mjs owner/repo owner/repo ...`
-   Each output line is that pick's trust line. Drop a pick whose line says `NOT FOUND`, `ARCHIVED` or `(different owner)`, and say so in one line. Add it to `drop` and rerun `pick.mjs`, so the next candidate gets its chance. `⚠ hooks` means code that runs every session; `MCP` means a server process; say both plainly.
+   Each output line is that pick's trust line. Drop a pick whose line says `NOT FOUND`, `ARCHIVED` or `(different owner)`, and say so in one line. Add it to `drop` and rerun `pick.mjs`, so the next candidate gets its chance. `⚠ hooks` means code that runs every session; `MCP` means a server process; say both plainly. `contents incomplete` or `contents unknown` means the check could not finish: say the repo was not fully checked, never that it is clean. `no hooks/scripts/MCP` covers only hooks.json, .mcp.json, plugin.json, .claude/settings.json and common script types.
    Check for the scanner with `skill-scanner --version`.
 
 7. **Present, then wait.** Show the proposal in the shape below. Do not write, download or install anything before the user answers.
